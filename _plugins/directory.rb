@@ -92,6 +92,8 @@ module FBAPrepList
 
   MIN_SERVICE_COUNT = 5
   EMAIL_RE = /\A[A-Z0-9._%+\-]+@[A-Z0-9.\-]+\.[A-Z]{2,}\z/i
+  # Website-builder defaults such as info@mysite.com. Not a published contact.
+  PLACEHOLDER_EMAIL_DOMAINS = %w[mysite.com].freeze
 
   class GeneratedPage < Jekyll::Page
     def initialize(site, permalink, layout, data, content = "")
@@ -388,14 +390,12 @@ module FBAPrepList
         crumbs << { "label" => center["state_name"], "url" => center["state_url"] }
       end
       crumbs << { "label" => center["name"], "url" => center["url"] }
-      graph = [breadcrumb_ld(site, crumbs), local_business(site, center)]
       GeneratedPage.new(site, center["url"], "center", {
         "title" => title,
         "description" => description,
         "section" => "centers",
         "center" => center,
         "crumbs" => crumbs,
-        "json_ld" => ld_graph(graph),
         "lastmod" => center["checked_iso"]
       })
     end
@@ -420,7 +420,6 @@ module FBAPrepList
         { "label" => "States", "url" => "/fba-prep-centers/" },
         { "label" => state["name"], "url" => url }
       ]
-      graph = [breadcrumb_ld(site, crumbs), item_list(site, title, state["centers"])]
       GeneratedPage.new(site, url, "listing", {
         "title" => title,
         "h1" => title,
@@ -430,7 +429,6 @@ module FBAPrepList
         "section" => "states",
         "centers" => state["centers"],
         "crumbs" => crumbs,
-        "json_ld" => ld_graph(graph),
         "lastmod" => checked_iso
       })
     end
@@ -444,19 +442,6 @@ module FBAPrepList
         { "label" => "Home", "url" => "/" },
         { "label" => "States", "url" => url }
       ]
-      list = {
-        "@type" => "ItemList",
-        "name" => title,
-        "numberOfItems" => directory["states"].size,
-        "itemListElement" => directory["states"].each_with_index.map do |state, idx|
-          {
-            "@type" => "ListItem",
-            "position" => idx + 1,
-            "name" => state["name"],
-            "url" => absolute(site, state["url"])
-          }
-        end
-      }
       GeneratedPage.new(site, url, "listing", {
         "title" => title,
         "h1" => title,
@@ -466,7 +451,6 @@ module FBAPrepList
         "section" => "states",
         "states" => directory["states"],
         "crumbs" => crumbs,
-        "json_ld" => ld_graph([breadcrumb_ld(site, crumbs), list]),
         "lastmod" => checked_iso
       })
     end
@@ -492,7 +476,6 @@ module FBAPrepList
         "section" => "services",
         "centers" => service["centers"],
         "crumbs" => crumbs,
-        "json_ld" => ld_graph([breadcrumb_ld(site, crumbs), item_list(site, title, service["centers"])]),
         "lastmod" => checked_iso
       })
     end
@@ -506,19 +489,6 @@ module FBAPrepList
         { "label" => "Home", "url" => "/" },
         { "label" => "Services", "url" => url }
       ]
-      list = {
-        "@type" => "ItemList",
-        "name" => title,
-        "numberOfItems" => services.size,
-        "itemListElement" => services.each_with_index.map do |service, idx|
-          {
-            "@type" => "ListItem",
-            "position" => idx + 1,
-            "name" => service["title"],
-            "url" => absolute(site, service["url"])
-          }
-        end
-      }
       GeneratedPage.new(site, url, "listing", {
         "title" => title,
         "h1" => title,
@@ -528,7 +498,6 @@ module FBAPrepList
         "section" => "services",
         "services" => services,
         "crumbs" => crumbs,
-        "json_ld" => ld_graph([breadcrumb_ld(site, crumbs), list]),
         "lastmod" => checked_iso
       })
     end
@@ -554,8 +523,8 @@ module FBAPrepList
         "kind" => "tax",
         "section" => "tax",
         "groups" => groups,
+        "centers" => centers,
         "crumbs" => crumbs,
-        "json_ld" => ld_graph([breadcrumb_ld(site, crumbs), item_list(site, title, centers)]),
         "lastmod" => checked_iso
       })
     end
@@ -569,18 +538,6 @@ module FBAPrepList
       home.data["title"] = "#{count} Amazon FBA prep centers in the US"
       home.data["description"] = "Directory of #{count} Amazon FBA prep centers in #{states} US states. Search by name, state, and service. Listings are compiled from each center's public website, checked #{label}."
       home.data["lastmod"] = directory["checked_iso"]
-      home.data["json_ld"] = JSON.generate(
-        "@context" => "https://schema.org",
-        "@type" => "WebSite",
-        "name" => site.config["title"],
-        "url" => absolute(site, "/"),
-        "description" => home.data["description"],
-        "potentialAction" => {
-          "@type" => "SearchAction",
-          "target" => "#{site.config['url'].to_s.sub(%r{/\z}, '')}/?q={search_term_string}",
-          "query-input" => "required name=search_term_string"
-        }
-      ).gsub("<", "\\u003c")
     end
 
     def warn_formspree(site)
@@ -632,68 +589,6 @@ module FBAPrepList
       }, content)
     end
 
-    def local_business(site, center)
-      data = {
-        "@type" => "LocalBusiness",
-        "@id" => absolute(site, center["url"]),
-        "name" => center["name"]
-      }
-      data["url"] = center["website"] if center["website"]
-      phones = center["phones"].map { |phone| phone["text"] }
-      data["telephone"] = phones.size == 1 ? phones.first : phones if phones.any?
-      emails = center["emails"].map { |email| email["text"] }
-      data["email"] = emails.size == 1 ? emails.first : emails if emails.any?
-      if center["show_address"]
-        data["address"] = {
-          "@type" => "PostalAddress",
-          "addressLocality" => center["hq_city"],
-          "addressRegion" => center["hq_state"],
-          "addressCountry" => "US"
-        }
-      elsif center["state_basis"] == "own site" && center["state_code"]
-        data["address"] = {
-          "@type" => "PostalAddress",
-          "addressRegion" => center["state_code"],
-          "addressCountry" => "US"
-        }
-      end
-      data
-    end
-
-    def item_list(site, name, centers)
-      {
-        "@type" => "ItemList",
-        "name" => name,
-        "numberOfItems" => centers.size,
-        "itemListElement" => centers.each_with_index.map do |center, idx|
-          {
-            "@type" => "ListItem",
-            "position" => idx + 1,
-            "name" => center["name"],
-            "url" => absolute(site, center["url"])
-          }
-        end
-      }
-    end
-
-    def breadcrumb_ld(site, crumbs)
-      {
-        "@type" => "BreadcrumbList",
-        "itemListElement" => crumbs.each_with_index.map do |crumb, idx|
-          {
-            "@type" => "ListItem",
-            "position" => idx + 1,
-            "name" => crumb["label"],
-            "item" => absolute(site, crumb["url"])
-          }
-        end
-      }
-    end
-
-    def ld_graph(nodes)
-      JSON.generate("@context" => "https://schema.org", "@graph" => nodes).gsub("<", "\\u003c")
-    end
-
     def absolute(site, path)
       base = site.config["url"].to_s.sub(%r{/\z}, "")
       return "#{base}/" if path.nil? || path == "/"
@@ -708,6 +603,7 @@ module FBAPrepList
         next unless token.match?(EMAIL_RE)
         key = token.downcase
         next if seen[key]
+        next if PLACEHOLDER_EMAIL_DOMAINS.include?(key.split("@", 2).last)
         seen[key] = true
         { "text" => token, "href" => "mailto:#{token}" }
       end

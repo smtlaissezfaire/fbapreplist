@@ -1,0 +1,33 @@
+{% comment %}
+  Organization and WebSite, rendered once on the home page.
+  SearchAction targets the home page query param the search form and site.js actually use.
+{% endcomment %}
+{%- assign home_url = "/" | absolute_url -%}
+{%- assign logo_url = "/favicon.svg" | absolute_url -%}
+{%- capture search_target -%}{{ home_url }}?q={search_term_string}{%- endcapture -%}
+{
+  "@type": "Organization",
+  "@id": {{ home_url | append: "#organization" | jsonify }},
+  "name": {{ site.title | jsonify }},
+  "url": {{ home_url | jsonify }},
+  "description": {{ site.description | jsonify }},
+  "logo": {{ logo_url | jsonify }}
+},
+{
+  "@type": "WebSite",
+  "@id": {{ home_url | append: "#website" | jsonify }},
+  "name": {{ site.title | jsonify }},
+  "url": {{ home_url | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "publisher": {
+    "@id": {{ home_url | append: "#organization" | jsonify }}
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": {{ search_target | jsonify }}
+    },
+    "query-input": {{ "required name=search_term_string" | jsonify }}
+  }
+}

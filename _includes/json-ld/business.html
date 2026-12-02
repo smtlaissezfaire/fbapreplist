@@ -1,0 +1,98 @@
+{% comment %}
+  Prep-center LocalBusiness. ProfessionalService is the closest subtype; it is
+  deprecated on schema.org, so LocalBusiness stays in the @type array for Google.
+  Omitted on purpose when the CSV has no value: streetAddress, postalCode, geo,
+  priceRange (excerpts are fragments, not a range), aggregateRating, review, image.
+{% endcomment %}
+{
+  "@type": ["LocalBusiness", "ProfessionalService"],
+  "@id": {{ page.center.url | append: "#business" | absolute_url | jsonify }},
+  "name": {{ page.center.name | jsonify }},
+  "url": {{ page.center.url | absolute_url | jsonify }},
+  "description": {{ page.description | jsonify }}
+  {%- if page.center.website -%}
+  ,"sameAs": {{ page.center.website | jsonify }}
+  {%- endif -%}
+  {%- if page.center.phones.size > 0 -%}
+  ,"telephone":
+    {%- if page.center.phones.size == 1 -%}
+      {%- assign only_phone = page.center.phones | first -%}
+      {{ only_phone.text | jsonify }}
+    {%- else -%}
+      [
+        {%- for phone in page.center.phones -%}
+        {{ phone.text | jsonify }}{%- unless forloop.last -%},{%- endunless -%}
+        {%- endfor -%}
+      ]
+    {%- endif -%}
+  {%- endif -%}
+  {%- if page.center.emails.size > 0 -%}
+  ,"email":
+    {%- if page.center.emails.size == 1 -%}
+      {%- assign only_email = page.center.emails | first -%}
+      {{ only_email.text | jsonify }}
+    {%- else -%}
+      [
+        {%- for email in page.center.emails -%}
+        {{ email.text | jsonify }}{%- unless forloop.last -%},{%- endunless -%}
+        {%- endfor -%}
+      ]
+    {%- endif -%}
+  {%- endif -%}
+  {%- if page.center.show_address -%}
+  ,"address": {
+    "@type": "PostalAddress",
+    "addressLocality": {{ page.center.hq_city | jsonify }},
+    "addressRegion": {{ page.center.hq_state | jsonify }},
+    "addressCountry": "US"
+  }
+  {%- elsif page.center.state_basis == "own site" and page.center.state_code -%}
+  ,"address": {
+    "@type": "PostalAddress",
+    "addressRegion": {{ page.center.state_code | jsonify }},
+    "addressCountry": "US"
+  }
+  {%- endif -%}
+  {%- if page.center.show_address or page.center.state_basis == "own site" -%}
+    {%- if page.center.warehouse_states.size > 0 -%}
+    ,"areaServed": [
+      {%- for area in page.center.warehouse_states -%}
+      {
+        "@type": "State",
+        "name": {{ area | jsonify }}
+      }{%- unless forloop.last -%},{%- endunless -%}
+      {%- endfor -%}
+    ]
+    {%- elsif page.center.state_name -%}
+    ,"areaServed": {
+      "@type": "State",
+      "name": {{ page.center.state_name | jsonify }}
+    }
+    {%- elsif page.center.hq_state -%}
+    ,"areaServed": {
+      "@type": "State",
+      "name": {{ page.center.hq_state | jsonify }}
+    }
+    {%- endif -%}
+  {%- endif -%}
+  {%- if page.center.services.size > 0 -%}
+  ,"hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": {{ "Services mentioned on this center's website" | jsonify }},
+    "itemListElement": [
+      {%- for service in page.center.services -%}
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": {{ service.name | jsonify }}
+          {%- if service.url -%}
+          ,"url": {{ service.url | absolute_url | jsonify }}
+          {%- endif -%}
+        }
+      }{%- unless forloop.last -%},{%- endunless -%}
+      {%- endfor -%}
+    ]
+  }
+  {%- endif -%}
+}
