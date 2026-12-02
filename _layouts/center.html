@@ -39,6 +39,7 @@ layout: default
       {% endif %}
       <p class="basis">Published by the center.{% if page.center.contact_source_url %} {% include business-link.html href=page.center.contact_source_url text="Contact source" name=outbound_name slug=outbound_slug location=outbound_location rel="nofollow noopener" new_tab=true %}.{% endif %}</p>
       <p><a href="{{ page.center.correction_url | escape }}">Report a correction</a></p>
+      <p><a href="/submit/?type=update_existing&amp;center={{ page.center.name | uri_escape }}&amp;listing={{ page.center.url | uri_escape }}">Update this listing</a></p>
     </aside>
 
     <article class="center-main">

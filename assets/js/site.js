@@ -126,7 +126,15 @@
     }
     if (center) {
       if (!nameField.value) nameField.value = center;
-      if (messageField && !messageField.value) messageField.value = "Correction for " + center + ": ";
+      if (messageField && !messageField.value && type === "correction") {
+        messageField.value = "Correction for " + center + ": ";
+      }
+    }
+    var listingField = document.getElementById("existing-listing");
+    var listing = request.get("listing");
+    if (listingField && listing && !listingField.value) {
+      if (listing.charAt(0) === "/") listing = window.location.origin + listing;
+      listingField.value = listing;
     }
   }
 

@@ -5,7 +5,8 @@ baseurl: ""
 lang: en
 permalink: pretty
 markdown: kramdown
-# Replace this placeholder before launch. The list-your-prep-center page warns visitors until you do.
+# Forms on /submit/ and /list-your-prep-center/ post here.
+# Those pages warn visitors while this value contains REPLACE_ME.
 formspree_endpoint: "https://formspree.io/f/xeagvnrb"
 kramdown:
   input: GFM
