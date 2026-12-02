@@ -1,0 +1,105 @@
+---
+layout: page
+title: Add or update your prep center
+description: Ask FBA Prep List to add a US prep center, update a listing, or register interest in a free featured placement.
+permalink: /submit/
+section: submit
+wide: true
+crumbs:
+  - label: Home
+    url: /
+  - label: Add your center
+    url: /submit/
+---
+{% if site.formspree_endpoint contains "REPLACE_ME" %}
+<p class="banner" role="status">This form is not live yet. The Formspree endpoint is still the placeholder in the site config. Submitting it will not deliver your message.</p>
+{% endif %}
+
+<p>Use this form to add a US prep center, update a listing that is already on the site, or say you want a featured placement. Featured placement is free for now. We are not charging for it. The options are on <a href="/advertise/">Advertise</a>.</p>
+<ul>
+  <li>A new listing needs the center's name and website. We check the public pages before we add it.</li>
+  <li>To update a listing, paste the page address on this site if you have it.</li>
+  <li>For a feature, choose Feature interest. That is a request, not a paid order and not a promise of placement.</li>
+</ul>
+
+<form class="form-grid" action="{{ site.formspree_endpoint | escape }}" method="POST" accept-charset="UTF-8">
+  <div class="hp" aria-hidden="true">
+    <!-- Honeypot. Humans should leave this field empty. -->
+    <label for="gotcha">Leave this field empty</label>
+    <input id="gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+  </div>
+  <input type="hidden" name="_subject" value="FBA Prep List: add, update, or feature a prep center">
+
+  <div>
+    <label for="request-type">Request type</label>
+    <select id="request-type" name="type" required>
+      <option value="">Select a request</option>
+      <option value="new_listing">New listing</option>
+      <option value="update_existing">Update existing</option>
+      <option value="feature_interest">Feature interest</option>
+    </select>
+  </div>
+  <div>
+    <label for="business-name">Center name</label>
+    <input id="business-name" name="center_name" type="text" required autocomplete="organization">
+  </div>
+  <div>
+    <label for="website">Website</label>
+    <input id="website" name="website" type="url" placeholder="https://" autocomplete="url">
+  </div>
+  <div>
+    <label for="contact-name">Contact name</label>
+    <input id="contact-name" name="contact_name" type="text" autocomplete="name">
+  </div>
+  <div>
+    <label for="email">Contact email</label>
+    <input id="email" name="email" type="email" required autocomplete="email">
+  </div>
+  <div>
+    <label for="phone">Phone</label>
+    <input id="phone" name="phone" type="tel" autocomplete="tel">
+  </div>
+  <div>
+    <label for="street">Street address</label>
+    <input id="street" name="address" type="text" autocomplete="street-address">
+  </div>
+  <div>
+    <label for="city">City</label>
+    <input id="city" name="city" type="text" autocomplete="address-level2">
+  </div>
+  <div>
+    <label for="biz-state">State</label>
+    <select id="biz-state" name="state">
+      <option value="">Select a state</option>
+      {% for state in site.data.directory.all_states %}
+        <option value="{{ state.code }}">{{ state.name | escape }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div>
+    <label for="zip">ZIP</label>
+    <input id="zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="10">
+  </div>
+  <fieldset>
+    <legend>Services offered</legend>
+    <div class="checks">
+      {% for service in site.data.directory.services %}
+        <label class="check"><input type="checkbox" name="services" value="{{ service.slug }}"> {{ service.name | escape }}</label>
+      {% endfor %}
+    </div>
+  </fieldset>
+  <div>
+    <label for="pricing-notes">Pricing notes</label>
+    <textarea id="pricing-notes" name="pricing_notes"></textarea>
+  </div>
+  <div>
+    <label for="existing-listing">Existing listing URL</label>
+    <input id="existing-listing" name="existing_listing_url" type="url" placeholder="https://fbapreplist.com/prep-centers/" autocomplete="off">
+  </div>
+  <div>
+    <label for="message">Message</label>
+    <textarea id="message" name="message"></textarea>
+  </div>
+  <p class="basis">When Formspree accepts the form, it shows its own confirmation page. The <a href="/list-your-prep-center/">list your prep center</a> form ends the same way. This site does not send a separate receipt. Do not include customer lists, passwords, or payment information. See the <a href="/privacy/">privacy</a> note.</p>
+  <button class="button" type="submit">Send</button>
+</form>

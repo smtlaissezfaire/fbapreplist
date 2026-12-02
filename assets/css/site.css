@@ -472,6 +472,16 @@ h2 { font-size: 1.35rem; letter-spacing: -0.02em; line-height: 1.25; }
 
 .link-index p { margin: 0.3rem 0 0; color: var(--muted); }
 
+.link-index h3 {
+  margin: 0.45rem 0 0;
+  font-size: 1.05rem;
+  letter-spacing: -0.02em;
+}
+
+.prose .banner { margin-top: 0; }
+
+.prose .cta h2 { margin-top: 0; }
+
 .form-grid { display: grid; gap: 0.85rem; margin-top: 1rem; }
 
 fieldset {

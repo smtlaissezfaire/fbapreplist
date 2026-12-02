@@ -21,6 +21,6 @@ Unit pricing, minimums, setup fees, and turnaround lines are copied as fragments
 
 We did not call the centers, place test orders, or review quality. A listing is not an endorsement. [Read the disclaimer](/disclaimer/).
 
-To correct a listing, or to ask for a center to be added, use [List your prep center](/list-your-prep-center/). The form on that page is a placeholder until a Formspree endpoint is connected.
+To add a center, correct a listing, or ask about featured placement, use [Add your center](/submit/). Placement options are free for now and are described on [Advertise](/advertise/). The older [list your prep center](/list-your-prep-center/) form posts to the same place.
 
 To refresh the directory, replace `_data/centers.csv` with rows whose `url_status` is `ok`, keep the column values and source URLs intact, then rebuild. Column notes are in `_data/centers-README.md`.
