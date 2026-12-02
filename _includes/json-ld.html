@@ -1,0 +1,37 @@
+{% comment %}
+  One schema.org @graph per page. Values are JSON-escaped with jsonify.
+  Absolute URLs come from the absolute_url filter (site.url + site.baseurl).
+  Optional properties are omitted when the directory data has no value.
+{% endcomment %}
+{% if page.section == "home" or page.crumbs %}
+<script type="application/ld+json">
+{% capture schema %}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {% if page.section == "home" %}
+      {% include json-ld/site.html %}
+      ,
+      {% include json-ld/item-list.html name=page.title items=site.data.directory.centers %}
+    {% else %}
+      {% include json-ld/breadcrumb.html %}
+      {% if page.center %}
+        ,
+        {% include json-ld/business.html %}
+      {% elsif page.kind == "states" %}
+        ,
+        {% include json-ld/item-list.html name=page.title items=page.states %}
+      {% elsif page.kind == "services-index" %}
+        ,
+        {% include json-ld/item-list.html name=page.title items=page.services label="title" %}
+      {% elsif page.centers %}
+        ,
+        {% include json-ld/item-list.html name=page.title items=page.centers %}
+      {% endif %}
+    {% endif %}
+  ]
+}
+{% endcapture %}
+{{ schema | strip | replace: '<', '\u003c' }}
+</script>
+{% endif %}

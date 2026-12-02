@@ -49,6 +49,162 @@ def fail(message)
   ERRORS << message
 end
 
+def schema_types(node)
+  return [] unless node.is_a?(Hash)
+  Array(node["@type"]).map(&:to_s)
+end
+
+FORBIDDEN_LD_KEYS = %w[aggregateRating review ratingValue reviewCount].freeze
+
+def walk_ld(node, relative)
+  case node
+  when Hash
+    node.each do |key, value|
+      fail "Forbidden #{key} in JSON-LD at #{relative}" if FORBIDDEN_LD_KEYS.include?(key.to_s)
+      fail "Empty string in JSON-LD at #{relative}" if value.is_a?(String) && value.strip.empty?
+      walk_ld(value, relative)
+    end
+  when Array
+    node.each { |value| walk_ld(value, relative) }
+  when String
+    fail "Empty string in JSON-LD at #{relative}" if node.strip.empty?
+  end
+end
+
+def check_breadcrumb(nodes, relative, expected)
+  node = nodes.find { |item| schema_types(item).include?("BreadcrumbList") }
+  fail "Missing BreadcrumbList in #{relative}" unless node
+  return unless node
+  items = node["itemListElement"]
+  fail "Breadcrumb empty in #{relative}" unless items.is_a?(Array) && items.size >= 2
+  return unless items.is_a?(Array) && items.size >= 2
+  items.each_with_index do |item, idx|
+    fail "Breadcrumb position in #{relative}" unless item["position"] == idx + 1
+    fail "Breadcrumb name in #{relative}" unless item["name"].is_a?(String) && !item["name"].strip.empty?
+    fail "Breadcrumb item in #{relative}" unless item["item"].to_s.start_with?("#{HOST}/")
+  end
+  fail "Breadcrumb does not start at Home in #{relative}" unless items[0]["name"] == "Home" && items[0]["item"] == "#{HOST}/"
+  fail "Breadcrumb last item #{items[-1]['item']} != #{expected} in #{relative}" unless items[-1]["item"] == expected
+end
+
+def check_item_list(nodes, relative, prefix, body = nil)
+  list = nodes.find { |item| schema_types(item).include?("ItemList") }
+  fail "Missing ItemList in #{relative}" unless list
+  return unless list
+  fail "ItemList name in #{relative}" unless list["name"].is_a?(String) && !list["name"].strip.empty?
+  elements = list["itemListElement"]
+  fail "ItemList has no elements in #{relative}" unless elements.is_a?(Array) && !elements.empty?
+  return unless elements.is_a?(Array)
+  fail "numberOfItems mismatch in #{relative}" unless list["numberOfItems"] == elements.size
+  elements.each_with_index do |item, idx|
+    fail "ListItem position in #{relative} at #{idx}" unless item.is_a?(Hash) && item["position"] == idx + 1 && schema_types(item).include?("ListItem")
+    fail "ListItem name in #{relative} at #{idx}" unless item["name"].is_a?(String) && !item["name"].strip.empty?
+    fail "ListItem url #{item['url']} in #{relative}" unless item["url"].to_s.start_with?(prefix)
+  end
+  return unless body&.include?('class="card"')
+  cards = body.scan('class="card"').size
+  fail "#{relative} ItemList has #{elements.size} items but #{cards} cards" unless elements.size == cards
+end
+
+def check_business(nodes, relative, expected)
+  node = nodes.find { |item| schema_types(item).include?("LocalBusiness") }
+  fail "Center page missing LocalBusiness in #{relative}" unless node
+  return unless node
+  fail "Center page missing ProfessionalService in #{relative}" unless schema_types(node).include?("ProfessionalService")
+  fail "Center name missing in #{relative}" unless node["name"].is_a?(String) && !node["name"].strip.empty?
+  fail "Center url #{node['url']} != #{expected} in #{relative}" unless node["url"] == expected
+  fail "Center description missing in #{relative}" unless node["description"].is_a?(String) && !node["description"].strip.empty?
+  if node["sameAs"]
+    fail "sameAs is not an http URL in #{relative}" unless node["sameAs"].to_s.start_with?("http://", "https://")
+    fail "sameAs repeats the directory URL in #{relative}" if node["sameAs"] == expected
+  end
+  if node["address"]
+    address = node["address"]
+    fail "address type in #{relative}" unless address.is_a?(Hash) && schema_types(address).include?("PostalAddress")
+    fail "addressCountry in #{relative}" unless address.is_a?(Hash) && address["addressCountry"] == "US"
+    if address.is_a?(Hash) && address["addressLocality"].nil? && address["addressRegion"].nil?
+      fail "address has neither locality nor region in #{relative}"
+    end
+  end
+  if node["hasOfferCatalog"]
+    offers = node.dig("hasOfferCatalog", "itemListElement")
+    fail "empty offer catalog in #{relative}" unless offers.is_a?(Array) && !offers.empty?
+    Array(offers).each do |offer|
+      name = offer.dig("itemOffered", "name")
+      fail "offer missing service name in #{relative}" unless name.is_a?(String) && !name.strip.empty?
+    end
+  end
+  if node["areaServed"]
+    areas = node["areaServed"]
+    areas = [areas] unless areas.is_a?(Array)
+    areas.each do |area|
+      fail "areaServed type in #{relative}" unless schema_types(area).include?("State")
+      fail "areaServed name in #{relative}" unless area.is_a?(Hash) && area["name"].is_a?(String) && !area["name"].strip.empty?
+    end
+  end
+  %w[geo priceRange aggregateRating review].each do |key|
+    fail "Center JSON-LD includes #{key} in #{relative}" if node.key?(key)
+  end
+end
+
+def check_home_ld(nodes, relative, body)
+  org = nodes.find { |item| schema_types(item).include?("Organization") }
+  website = nodes.find { |item| schema_types(item).include?("WebSite") }
+  fail "Home missing Organization" unless org
+  fail "Home missing WebSite" unless website
+  if org
+    fail "Organization name missing" unless org["name"] == "FBA Prep List"
+    fail "Organization url #{org['url']}" unless org["url"] == "#{HOST}/"
+    fail "Organization logo #{org['logo']}" unless org["logo"] == "#{HOST}/favicon.svg"
+  end
+  if website
+    action = website["potentialAction"]
+    fail "Home missing SearchAction" unless action.is_a?(Hash) && schema_types(action).include?("SearchAction")
+    if action.is_a?(Hash)
+      target = action["target"]
+      template = target.is_a?(Hash) ? target["urlTemplate"].to_s : target.to_s
+      fail "SearchAction target #{template}" unless template == "#{HOST}/?q={search_term_string}"
+      fail "SearchAction query-input missing" unless action["query-input"] == "required name=search_term_string"
+    end
+  end
+  check_item_list(nodes, relative, "#{HOST}/prep-centers/", body)
+end
+
+def check_json_ld(relative, body, file)
+  blocks = body.scan(%r{<script type="application/ld\+json">(.*?)</script>}m).flatten
+  fail "Missing JSON-LD in #{relative}" if blocks.empty?
+  nodes = []
+  blocks.each do |block|
+    parsed = JSON.parse(block)
+    walk_ld(parsed, relative)
+    if parsed.is_a?(Hash) && parsed["@graph"].is_a?(Array)
+      fail "JSON-LD @graph empty in #{relative}" if parsed["@graph"].empty?
+      nodes.concat(parsed["@graph"])
+    else
+      nodes << parsed
+    end
+  rescue JSON::ParserError => e
+    fail "Invalid JSON-LD in #{relative}: #{e.message}"
+  end
+  return if nodes.empty? && !ERRORS.empty?
+
+  expected = public_url(file) || "#{HOST}/404.html"
+  if relative == "index.html"
+    check_home_ld(nodes, relative, body)
+  else
+    check_breadcrumb(nodes, relative, expected)
+    if relative.start_with?("prep-centers/")
+      check_business(nodes, relative, expected)
+    elsif relative == "fba-prep-centers/index.html"
+      check_item_list(nodes, relative, "#{HOST}/fba-prep-centers/", body)
+    elsif relative == "services/index.html"
+      check_item_list(nodes, relative, "#{HOST}/services/", body)
+    elsif relative.start_with?("fba-prep-centers/", "services/")
+      check_item_list(nodes, relative, "#{HOST}/prep-centers/", body)
+    end
+  end
+end
+
 def slugify(text)
   text.to_s.downcase.gsub(/[^a-z0-9]+/, "-").gsub(/\A-|-\z/, "")
 end
@@ -246,35 +402,7 @@ pages.each do |file|
   fail "Banned literal in #{relative}" if body.match?(BANNED)
   fail "Unrendered Liquid in #{relative}" if body.include?("{{") || body.include?("{%")
 
-  body.scan(%r{<script type="application/ld\+json">(.*?)</script>}m) do |block|
-    parsed = JSON.parse(block[0])
-    walker = lambda do |node|
-      case node
-      when Hash
-        node.each_value { |value| walker.call(value) }
-      when Array
-        node.each { |value| walker.call(value) }
-      when String
-        fail "Empty string in JSON-LD at #{relative}" if node.strip.empty?
-      end
-    end
-    walker.call(parsed)
-  rescue JSON::ParserError => e
-    fail "Invalid JSON-LD in #{relative}: #{e.message}"
-  end
-
-  if relative == "index.html"
-    fail "Home missing SearchAction" unless body.include?("SearchAction")
-  elsif !body.include?("BreadcrumbList")
-    fail "Missing BreadcrumbList in #{relative}"
-  end
-  fail "Center page missing LocalBusiness: #{relative}" if relative.start_with?("prep-centers/") && !body.include?('"@type":"LocalBusiness"')
-  if relative.start_with?("fba-prep-centers/") && relative != "fba-prep-centers/index.html" && !relative.end_with?("sales-tax-free-states/index.html")
-    fail "State page missing ItemList: #{relative}" unless body.include?('"@type":"ItemList"')
-  end
-  if relative.start_with?("services/") && relative != "services/index.html"
-    fail "Service page missing ItemList: #{relative}" unless body.include?('"@type":"ItemList"')
-  end
+  check_json_ld(relative, body, file)
 
   body.scan(/<a\b[^>]*>/i).each do |tag|
     href = tag[/href="([^"]*)"/, 1]
@@ -307,6 +435,7 @@ text_files = Dir[SITE.join("**/*.{html,js,css,xml,json,txt,svg}")].map { |file| 
 text_files.each do |file|
   body = read(file)
   fail "Banned literal in #{rel(file)}" if body.match?(BANNED)
+  fail "Placeholder email in #{rel(file)}" if body.include?("@mysite.com")
 end
 
 rows.each do |row|

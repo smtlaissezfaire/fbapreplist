@@ -1,0 +1,16 @@
+{%- assign label = include.label | default: "name" -%}
+{
+  "@type": "ItemList",
+  "name": {{ include.name | jsonify }},
+  "numberOfItems": {{ include.items.size }},
+  "itemListElement": [
+    {%- for item in include.items -%}
+    {
+      "@type": "ListItem",
+      "position": {{ forloop.index }},
+      "name": {{ item[label] | jsonify }},
+      "url": {{ item.url | absolute_url | jsonify }}
+    }{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor -%}
+  ]
+}

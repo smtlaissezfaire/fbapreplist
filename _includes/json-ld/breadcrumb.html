@@ -1,0 +1,14 @@
+{
+  "@type": "BreadcrumbList",
+  "@id": {{ page.url | append: "#breadcrumb" | absolute_url | jsonify }},
+  "itemListElement": [
+    {%- for crumb in page.crumbs -%}
+    {
+      "@type": "ListItem",
+      "position": {{ forloop.index }},
+      "name": {{ crumb.label | jsonify }},
+      "item": {{ crumb.url | absolute_url | jsonify }}
+    }{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor -%}
+  ]
+}
