@@ -78,16 +78,61 @@ end
 
 FORBIDDEN_LD_KEYS = %w[aggregateRating review ratingValue reviewCount].freeze
 
-def walk_ld(node, relative)
+# Newest date first. The same date keeps later CSV rows first, matching directory.rb.
+def load_seller_reviews_by_id
+  path = ROOT.join("_data/reviews.csv")
+  groups = {}
+  return groups unless path.file?
+  CSV.foreach(path, headers: true, encoding: "bom|utf-8").with_index do |row, index|
+    id = row["center_id"].to_s.strip
+    rating = row["rating"].to_s.strip
+    next if id.empty?
+    next unless rating.match?(/\A\d+(?:\.\d+)?\z/)
+    value = Float(rating)
+    next unless value >= 1 && value <= 5
+    rounded = value.round(1)
+    display = (rounded - rounded.to_i).abs < 0.001 ? rounded.to_i.to_s : format("%.1f", rounded)
+    reviewer = row["reviewer"].to_s.strip
+    (groups[id] ||= []) << {
+      "rating" => display,
+      "title" => row["title"].to_s.strip,
+      "body" => row["body"].to_s.strip,
+      "author" => reviewer.empty? ? "A seller" : reviewer,
+      "date" => row["date"].to_s.strip,
+      "index" => index
+    }
+  end
+  groups.each_value do |list|
+    list.sort_by! { |review| [review["date"], review["index"]] }
+    list.reverse!
+    list.each { |review| review.delete("index") }
+  end
+  groups
+end
+
+SELLER_REVIEWS_BY_ID = load_seller_reviews_by_id
+
+def seller_rating_label(reviews)
+  return nil if reviews.empty?
+  average = reviews.sum { |review| Float(review["rating"]) } / reviews.size
+  rounded = average.round(1)
+  display = (rounded - rounded.to_i).abs < 0.001 ? rounded.to_i.to_s : format("%.1f", rounded)
+  noun = reviews.size == 1 ? "seller review" : "seller reviews"
+  "#{display} (#{reviews.size} #{noun})"
+end
+
+def walk_ld(node, relative, allow_seller_reviews: false)
   case node
   when Hash
     node.each do |key, value|
-      fail "Forbidden #{key} in JSON-LD at #{relative}" if FORBIDDEN_LD_KEYS.include?(key.to_s)
+      if FORBIDDEN_LD_KEYS.include?(key.to_s) && !allow_seller_reviews
+        fail "Forbidden #{key} in JSON-LD at #{relative}"
+      end
       fail "Empty string in JSON-LD at #{relative}" if value.is_a?(String) && value.strip.empty?
-      walk_ld(value, relative)
+      walk_ld(value, relative, allow_seller_reviews: allow_seller_reviews)
     end
   when Array
-    node.each { |value| walk_ld(value, relative) }
+    node.each { |value| walk_ld(value, relative, allow_seller_reviews: allow_seller_reviews) }
   when String
     fail "Empty string in JSON-LD at #{relative}" if node.strip.empty?
   end
@@ -128,7 +173,51 @@ def check_item_list(nodes, relative, prefix, body = nil)
   fail "#{relative} ItemList has #{elements.size} items but #{cards} cards" unless elements.size == cards
 end
 
-def check_business(nodes, relative, expected)
+def numeric_rating(value)
+  Float(value)
+rescue ArgumentError, TypeError
+  nil
+end
+
+def check_seller_review_ld(node, reviews, relative)
+  aggregate = node["aggregateRating"]
+  fail "Seller reviews missing aggregateRating in #{relative}" unless aggregate.is_a?(Hash)
+  return unless aggregate.is_a?(Hash)
+  fail "aggregateRating type in #{relative}" unless schema_types(aggregate).include?("AggregateRating")
+  expected_rating = seller_rating_label(reviews).split(" ", 2).first
+  actual = numeric_rating(aggregate["ratingValue"])
+  actual_display = actual && ((actual.round(1) - actual.round(1).to_i).abs < 0.001 ? actual.round(1).to_i.to_s : format("%.1f", actual.round(1)))
+  fail "aggregateRating ratingValue #{aggregate['ratingValue'].inspect} != #{expected_rating} in #{relative}" unless actual_display == expected_rating
+  fail "aggregateRating reviewCount in #{relative}" unless aggregate["reviewCount"].to_i == reviews.size
+  fail "aggregateRating bestRating in #{relative}" unless aggregate["bestRating"].to_i == 5
+  fail "aggregateRating worstRating in #{relative}" unless aggregate["worstRating"].to_i == 1
+  listed = node["review"]
+  listed = [listed] if listed.is_a?(Hash)
+  fail "Seller review list missing in #{relative}" unless listed.is_a?(Array) && listed.size == reviews.size
+  return unless listed.is_a?(Array) && listed.size == reviews.size
+  listed.each_with_index do |item, idx|
+    expected_review = reviews[idx]
+    fail "Review type in #{relative}" unless item.is_a?(Hash) && schema_types(item).include?("Review")
+    next unless item.is_a?(Hash)
+    rating = item["reviewRating"]
+    fail "reviewRating in #{relative}" unless rating.is_a?(Hash) && schema_types(rating).include?("Rating")
+    got = rating.is_a?(Hash) ? numeric_rating(rating["ratingValue"]) : nil
+    want = numeric_rating(expected_review["rating"])
+    fail "review ratingValue in #{relative}" unless got && want && format("%.1f", got.round(1)) == format("%.1f", want.round(1))
+    fail "review author in #{relative}" unless item.dig("author", "name") == expected_review["author"]
+    if expected_review["title"] != ""
+      fail "review title in #{relative}" unless item["name"] == expected_review["title"]
+    end
+    if expected_review["body"] != ""
+      fail "review body in #{relative}" unless item["reviewBody"] == expected_review["body"]
+    end
+    if expected_review["date"] != ""
+      fail "review date in #{relative}" unless item["datePublished"] == expected_review["date"]
+    end
+  end
+end
+
+def check_business(nodes, relative, expected, reviews = [])
   node = nodes.find { |item| schema_types(item).include?("LocalBusiness") }
   fail "Center page missing LocalBusiness in #{relative}" unless node
   return unless node
@@ -164,8 +253,15 @@ def check_business(nodes, relative, expected)
       fail "areaServed name in #{relative}" unless area.is_a?(Hash) && area["name"].is_a?(String) && !area["name"].strip.empty?
     end
   end
-  %w[geo priceRange aggregateRating review].each do |key|
+  %w[geo priceRange].each do |key|
     fail "Center JSON-LD includes #{key} in #{relative}" if node.key?(key)
+  end
+  if reviews.empty?
+    %w[aggregateRating review].each do |key|
+      fail "Center JSON-LD includes #{key} in #{relative}" if node.key?(key)
+    end
+  else
+    check_seller_review_ld(node, reviews, relative)
   end
 end
 
@@ -195,10 +291,12 @@ end
 def check_json_ld(relative, body, file)
   blocks = body.scan(%r{<script type="application/ld\+json">(.*?)</script>}m).flatten
   fail "Missing JSON-LD in #{relative}" if blocks.empty?
+  center_id = relative.start_with?("prep-centers/") ? body[/data-center-id="([^"]*)"/, 1] : nil
+  reviews = center_id ? (SELLER_REVIEWS_BY_ID[center_id] || []) : []
   nodes = []
   blocks.each do |block|
     parsed = JSON.parse(block)
-    walk_ld(parsed, relative)
+    walk_ld(parsed, relative, allow_seller_reviews: !reviews.empty?)
     if parsed.is_a?(Hash) && parsed["@graph"].is_a?(Array)
       fail "JSON-LD @graph empty in #{relative}" if parsed["@graph"].empty?
       nodes.concat(parsed["@graph"])
@@ -216,7 +314,7 @@ def check_json_ld(relative, body, file)
   else
     check_breadcrumb(nodes, relative, expected)
     if relative.start_with?("prep-centers/")
-      check_business(nodes, relative, expected)
+      check_business(nodes, relative, expected, reviews)
     elsif relative == "fba-prep-centers/index.html"
       check_item_list(nodes, relative, "#{HOST}/fba-prep-centers/", body)
     elsif relative == "services/index.html"
@@ -549,6 +647,83 @@ end
 
 privacy = SITE.join("privacy/index.html")
 fail "Privacy page missing analytics disclosure" unless privacy.file? && read(privacy).include?("Google Analytics") && read(privacy).include?("self-hosted analytics")
+fail "Privacy page missing review form disclosure" unless privacy.file? && read(privacy).include?("review form") && read(privacy).include?("not published")
+
+GOOGLE_RATING_COLUMNS = %w[id name match_status google_name google_address rating rating_count checked_on].freeze
+GOOGLE_RATING_ROWS = [
+  ["1", "Fulfyld", "matched", "Fulfyld", "511 6th St, Madison, AL 35756, USA", "4.2", "30", "2026-12-02"],
+  ["3", "AZ Prep Center", "matched", "AZ Prep Center", "2123 S Priest Dr Ste 209, Tempe, AZ 85282, USA", "5", "4", "2026-12-02"],
+  ["4", "CBO Solutions", "matched", "Custom BackOffice Solutions", "6050 S Country Club Rd #180, Tucson, AZ 85706, USA", "4.9", "19", "2026-12-02"],
+  ["5", "3PLCity", "matched", "3PLCITY", "1614 W Rosecrans Ave, Gardena, CA 90249, USA", "4.9", "22", "2026-12-02"]
+].freeze
+GOOGLE_RATING_LABELS = {
+  "prep-centers/fulfyld/index.html" => "4.2 (30 Google reviews)",
+  "prep-centers/az-prep-center/index.html" => "5 (4 Google reviews)",
+  "prep-centers/cbo-solutions/index.html" => "4.9 (19 Google reviews)",
+  "prep-centers/3plcity/index.html" => "4.9 (22 Google reviews)"
+}.freeze
+
+ratings_path = ROOT.join("_data/google_ratings.csv")
+fail "google_ratings.csv missing" unless ratings_path.file?
+if ratings_path.file?
+  rating_table = CSV.read(ratings_path, headers: true, encoding: "bom|utf-8")
+  fail "google_ratings.csv columns" unless rating_table.headers == GOOGLE_RATING_COLUMNS
+  actual_rows = rating_table.map { |row| GOOGLE_RATING_COLUMNS.map { |column| row[column].to_s } }
+  fail "google_ratings.csv rows do not match the verified ratings" unless actual_rows == GOOGLE_RATING_ROWS
+end
+
+reviews_path = ROOT.join("_data/reviews.csv")
+fail "reviews.csv missing" unless reviews_path.file?
+if reviews_path.file?
+  review_header = CSV.read(reviews_path, headers: true, encoding: "bom|utf-8").headers
+  fail "reviews.csv columns" unless review_header == %w[center_id rating title body reviewer date]
+end
+
+fail "Home Google rating count" unless home.scan('class="rating rating-google"').size == GOOGLE_RATING_LABELS.size
+home_ld = home.scan(%r{<script type="application/ld\+json">(.*?)</script>}m).flatten.join
+fail "Home JSON-LD includes a Google rating" if home_ld.include?("Google review") || home_ld.include?("aggregateRating")
+GOOGLE_RATING_LABELS.each_value do |label|
+  fail "Home missing Google rating #{label}" unless home.include?(label)
+end
+
+{
+  "fba-prep-centers/alabama/index.html" => ["4.2 (30 Google reviews)"],
+  "fba-prep-centers/arizona/index.html" => ["5 (4 Google reviews)", "4.9 (19 Google reviews)"],
+  "fba-prep-centers/california/index.html" => ["4.9 (22 Google reviews)"]
+}.each do |relative, labels|
+  page = SITE.join(relative)
+  fail "Missing #{relative}" unless page.file?
+  next unless page.file?
+  body = read(page)
+  labels.each { |label| fail "#{relative} missing #{label}" unless body.include?(label) }
+end
+delaware = SITE.join("fba-prep-centers/delaware/index.html")
+fail "Delaware list shows a Google rating" if delaware.file? && read(delaware).include?("Google review")
+
+center_pages.each do |file|
+  body = read(file)
+  relative = rel(file)
+  fail "Missing center id on #{relative}" unless body.match?(/data-center-id="\d+"/)
+  id = body[/data-center-id="(\d+)"/, 1]
+  form_id = body[/name="center_id" value="(\d+)"/, 1]
+  fail "Review form center id mismatch on #{relative}" unless form_id && form_id == id
+  fail "Missing review form on #{relative}" unless body.include?("Leave a review") && body.include?('id="review-form"') && body.include?('name="_gotcha"') && body.include?('name="type" value="review"') && body.include?('name="email"') && body.include?("Thank you. Reviews are checked before they appear.") && body.include?("https://formspree.io/f/xeagvnrb")
+  ld = body.scan(%r{<script type="application/ld\+json">(.*?)</script>}m).flatten.join("\n")
+  fail "Google rating copied into JSON-LD on #{relative}" if ld.include?("Google review")
+  label = GOOGLE_RATING_LABELS[relative]
+  if label
+    fail "#{relative} missing Google rating" unless body.include?(label) && body.scan('class="rating rating-google"').size == 1
+  else
+    fail "#{relative} shows a Google rating without a matched row" if body.include?("rating-google")
+  end
+  approved = SELLER_REVIEWS_BY_ID[id] || []
+  if approved.empty?
+    fail "Seller reviews rendered without an approved row on #{relative}" if body.include?("seller-reviews-heading") || body.include?("rating-seller")
+  else
+    summary = seller_rating_label(approved)
+    fail "Missing seller reviews on #{relative}" unless body.include?("seller-reviews-heading") && body.include?("Seller reviews") && summary && body.include?(summary)
+  end
+end
 
 other_pages = pages.reject do |file|
   relative = rel(file)

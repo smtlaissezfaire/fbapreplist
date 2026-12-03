@@ -1,0 +1,20 @@
+{% if page.center.seller_reviews %}
+<section class="seller-reviews" aria-labelledby="seller-reviews-heading">
+  <h2 id="seller-reviews-heading">Seller reviews</h2>
+  {% include rating.html rating=page.center.seller_rating label=page.center.seller_rating_label kind="seller" %}
+  <ul class="review-list">
+    {% for review in page.center.seller_reviews %}
+      <li class="review">
+        {% include rating.html rating=review.rating label=review.rating kind="seller" %}
+        {% if review.title %}
+          <h3>{{ review.title | escape }}</h3>
+        {% endif %}
+        {% if review.body %}
+          <p>{{ review.body | escape }}</p>
+        {% endif %}
+        <p class="basis">{{ review.author | escape }}{% if review.date_label %} · {{ review.date_label | escape }}{% endif %}</p>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}

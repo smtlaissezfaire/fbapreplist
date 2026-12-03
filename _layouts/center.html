@@ -42,10 +42,13 @@ layout: default
       <p><a href="/submit/?type=update_existing&amp;center={{ page.center.name | uri_escape }}&amp;listing={{ page.center.url | uri_escape }}">Update this listing</a></p>
     </aside>
 
-    <article class="center-main">
+    <article class="center-main" data-center-id="{{ page.center.id | escape }}">
       <header class="page-head">
         <h1>{{ page.center.name | escape }}</h1>
         <p class="loc">{{ page.center.location_line | escape }}</p>
+        {% if page.center.google_rating %}
+          {% include rating.html rating=page.center.google_rating label=page.center.google_rating_label kind="google" %}
+        {% endif %}
         {% if page.center.basis_note %}
           <p class="basis">{{ page.center.basis_note | escape }}</p>
         {% endif %}
@@ -120,6 +123,9 @@ layout: default
       {% endif %}
 
       <p class="basis">Public pages checked {{ page.center.checked_label | escape }}. Directory listing only, not an endorsement. Confirm the details with the center before you hire them.</p>
+
+      {% include seller-reviews.html %}
+      {% include review-form.html %}
 
       {% if page.center.related.size > 0 %}
         <section>

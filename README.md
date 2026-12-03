@@ -41,6 +41,22 @@ State-by-service combination pages are not generated. The home page filters by s
 
 The list-your-prep-center page shows a warning, and the build prints a warning, until that value is a real Formspree endpoint. Change it in `_config.yml` only. The form posts there and includes a `_gotcha` honeypot.
 
+## Google ratings
+
+`_data/google_ratings.csv` is optional. Columns: `id`, `name`, `match_status`, `google_name`, `google_address`, `rating`, `rating_count`, `checked_on`. `id` matches `centers.csv`. A row is shown only when `match_status` is `matched` and `rating` is present. The center page and the directory cards then show stars and the count, labeled as Google reviews. Any other row, and any center missing from the file, shows nothing. Google ratings are not copied into schema.org markup.
+
+## Seller reviews
+
+Each center page has a Leave a review form. It posts to the same Formspree endpoint, with hidden fields `type` (`review`), `center_id`, and `center_name`, plus a `_gotcha` honeypot. The email is required and is not published.
+
+To approve a review:
+
+1. Read the Formspree submission. Keep it only when the reviewer confirmed they used the center and the text is a real seller review.
+2. Append a row to `_data/reviews.csv`: `center_id`, `rating` (1–5), `title`, `body`, `reviewer`, `date` (`YYYY-MM-DD`). Leave the email out. Quote any field that contains a comma.
+3. Rebuild. The center page lists the review under Seller reviews, with the average and the count. When a center has at least one approved review, that page's JSON-LD includes schema.org `Review` and `AggregateRating` for those seller reviews only.
+
+The file starts with a header and no rows. Do not add a review that was not submitted and checked.
+
 ## Deploy and DNS
 
 Pushes to `main` run `.github/workflows/pages.yml`: Jekyll build, `script/verify`, then `actions/deploy-pages`. Pull requests build and verify, and do not deploy.

@@ -6,6 +6,9 @@
     <h2><a href="{{ c.url }}">{{ c.name | escape }}</a></h2>
   {% endif %}
   <p class="loc">{{ c.location_line | escape }}</p>
+  {% if c.google_rating %}
+    {% include rating.html rating=c.google_rating label=c.google_rating_label kind="google" %}
+  {% endif %}
   {% if c.basis_short %}
     <p class="basis">{{ c.basis_short | escape }}</p>
   {% endif %}
