@@ -15,6 +15,14 @@
       {% include json-ld/item-list.html name=page.title items=site.data.directory.centers %}
     {% else %}
       {% include json-ld/breadcrumb.html %}
+      {% if page.layout == "post" %}
+        ,
+        {% include json-ld/article.html %}
+      {% endif %}
+      {% if page.faqs %}
+        ,
+        {% include json-ld/faq.html %}
+      {% endif %}
       {% if page.center %}
         ,
         {% include json-ld/business.html %}

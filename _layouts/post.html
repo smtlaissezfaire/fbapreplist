@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<div class="wrap page">
+  {% include breadcrumbs.html %}
+  <article class="prose{% if page.wide %} wide-table{% endif %}">
+    <h1>{{ page.title | escape }}</h1>
+    <p class="byline">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      <span aria-hidden="true"> · </span>
+      <span>FBA Prep List</span>
+      <span aria-hidden="true"> · </span>
+      <span>Updated {{ page.date | date: "%B %Y" }}</span>
+    </p>
+    {{ content }}
+    {% if page.faqs %}
+      <h2>Questions sellers ask</h2>
+      {% for item in page.faqs %}
+        <h3>{{ item.q | escape }}</h3>
+        <p>{{ item.a | escape }}</p>
+      {% endfor %}
+    {% endif %}
+    <aside class="cta">
+      <h2>Browse the directory</h2>
+      <p>Listings are compiled from each center’s public website. A listing is not an endorsement, a ranking, or a relationship with Amazon.</p>
+      <p class="cta-links"><a href="/fba-prep-centers/">Browse by state</a> <a href="/services/">Browse by service</a> <a href="/list-your-prep-center/">List your center</a></p>
+    </aside>
+  </article>
+</div>

@@ -1,0 +1,25 @@
+---
+layout: page
+title: FBA prep guides for Amazon sellers
+description: Guides for Amazon sellers comparing US FBA prep centers, prep costs, sales-tax-free states, and Amazon’s end of US prep and labeling.
+permalink: /blog/
+section: blog
+lastmod: 2026-12-02
+crumbs:
+  - label: Home
+    url: /
+  - label: Blog
+    url: /blog/
+---
+
+<p>Practical guides for sellers who send inventory to Amazon. Counts come from this directory’s public listings. A listing is not an endorsement, a paid placement, or Amazon.</p>
+
+<ul class="post-list">
+  {% for post in site.posts %}
+    <li>
+      <h2><a href="{{ post.url }}">{{ post.title | escape }}</a></h2>
+      <p class="byline"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></p>
+      <p>{{ post.description | escape }}</p>
+    </li>
+  {% endfor %}
+</ul>
