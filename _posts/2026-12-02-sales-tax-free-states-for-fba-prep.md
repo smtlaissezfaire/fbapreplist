@@ -98,6 +98,4 @@ Open the [tax-free index](/fba-prep-centers/sales-tax-free-states/), then the st
 
 Service badges on those pages work the same way as everywhere else. [FBA prep](/services/fba-prep/) means the site mentioned the service. It does not mean we audited a warehouse or filed a return for you.
 
-<!-- MY TAKE: Scott, if you have shipped inventory to a tax-free-state prep center, say whether the sales-tax line on the supplier invoice actually changed, and what your CPA told you to watch. Do not turn that into advice for other sellers. -->
-
 If you want the vetting questions after you pick a state, use [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/).

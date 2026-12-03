@@ -99,6 +99,4 @@ Use the directory as a map, then verify the center.
 
 If you run a center and the listing is missing or wrong, use [List your prep center](/list-your-prep-center/).
 
-<!-- MY TAKE: Scott, add a short note on what you actually did with your own shipments after January 1, 2026: DIY, supplier, or a center, and the first thing that went wrong. -->
-
 Nothing here is Amazon policy advice beyond the two public pages linked above. If Seller Central disagrees with this summary, Seller Central wins.

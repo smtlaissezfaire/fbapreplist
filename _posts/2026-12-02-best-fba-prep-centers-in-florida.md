@@ -116,5 +116,3 @@ More on how to read any of these numbers: [what FBA prep costs in 2026](/blog/fb
 ## How to use the list
 
 The method is on the [about page](/about/). We did not visit these buildings. Compare two or three that match your city and your product, using [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). California’s matching overview is [Best FBA prep centers in California](/blog/best-fba-prep-centers-in-california/). If the shipment is still at sea, start with the import service page, not with the center that has the lowest fragment.
-
-<!-- MY TAKE: Scott, if you have a preference between Doral warehouse parks and a smaller Orlando shop for a particular kind of freight, add it here. Do not rank the table. -->

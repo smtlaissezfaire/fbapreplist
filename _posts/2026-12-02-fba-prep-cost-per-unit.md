@@ -106,6 +106,4 @@ Three patterns that make a low headline expensive:
 - Wholesale and retail-arbitrage are different SKUs of labor. Mixed retail units mean sticker removal, damaged boxes, and a higher SKU count. A wholesale rate applied to that work is a quote you will not receive.
 - Storage and a setup fee dominate a small month. Run the small month on purpose before you sign.
 
-<!-- MY TAKE: Scott, if you have a real invoice from 2026 with the per-unit line and the actual total, a redacted version of those two numbers would help readers more than another benchmark. -->
-
 If you are deciding whether to pay any of this, the companion piece is [FBA prep center vs DIY](/blog/fba-prep-center-vs-diy/). If you are comparing states because of sales tax, start with the [tax-free state listings](/fba-prep-centers/sales-tax-free-states/) and remember Finder’s caveat before you assume the prep fee is lower there.

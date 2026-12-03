@@ -96,6 +96,4 @@ Ask what they stop accepting in October and November, and what the storage rate 
 
 Send one SKU you understand, with a packing list, a label file, and photos of how you want the unit to look. Compare their count to yours. Scan the label they applied. Read the invoice against the written card. Then decide. A directory cannot do this part. Neither can a "best of 2026" list written by a prep company.
 
-<!-- MY TAKE: Scott, add the two or three questions you actually ask on a first call, and any answer that makes you walk away. -->
-
 If you are weighing the decision to outsource at all, use [prep center vs DIY](/blog/fba-prep-center-vs-diy/). If the reason you are shopping is a state with no general sales tax, read [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/) and the [tax-free listings](/fba-prep-centers/sales-tax-free-states/) before you move inventory. That choice is a tax question for your CPA, not a badge on a website.

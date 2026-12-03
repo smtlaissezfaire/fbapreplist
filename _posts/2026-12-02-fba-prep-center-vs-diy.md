@@ -95,6 +95,4 @@ A fragment can be marketing, an FAQ heading, or a line that does not apply to FB
 3. Add freight to the center and storage days. Compare that total to your hours times a wage you would actually pay someone.
 4. If the center wins, send one SKU as a test. Scan their label. Then send the rest.
 
-<!-- MY TAKE: Scott, this is the article that most needs your voice. Say what you do for a simple wholesale SKU versus a retail-arbitrage pile, and name the hour at which you personally stop. Keep it as your practice, not a rule for every seller. -->
-
 If you are only outsourcing because of sales tax, stop and read [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/) first. A tax-free ship-to address does not decide whether you should be the one applying labels.

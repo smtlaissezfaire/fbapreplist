@@ -103,5 +103,3 @@ Whichever metro you use, send one SKU first. Texas distance makes a refused ship
 ## How this list was compiled
 
 The method is on the [about page](/about/). We did not visit the buildings or score them. Comparable write-ups: [Best FBA prep centers in Florida](/blog/best-fba-prep-centers-in-florida/) and [Best FBA prep centers in California](/blog/best-fba-prep-centers-in-california/).
-
-<!-- MY TAKE: Scott, if you route imports through Houston versus the West Coast, say which questions you ask a Houston center that you would not ask a Doral or Fontana center. Keep it practical. -->

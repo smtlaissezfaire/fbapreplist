@@ -111,5 +111,3 @@ The same way as the rest of the directory, described on the [about page](/about/
 ## How to choose among them
 
 Ignore the word "best" in the title and run the checklist in [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/): dock address, when the turnaround clock starts, a written fee schedule, label placement, and a test shipment. If the goods are a container, ask the import question before you ask the per-unit question, and read [international and import prep](/services/international-import/). If you are comparing California with Oregon because of sales tax, read [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/) and price the freight. Oregon has 13 listings in this directory, 7 with a city on the site. Florida, the other large cluster, is covered in [Best FBA prep centers in Florida](/blog/best-fba-prep-centers-in-florida/).
-
-<!-- MY TAKE: Scott, if you have used a Southern California prep center, say what you would ask about port drayage and appointment windows. Leave the table unranked. -->

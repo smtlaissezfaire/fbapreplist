@@ -90,5 +90,3 @@ They are on the state page with the third-party label. Directory locations inclu
 ## How the list was built, and how to choose
 
 The method is on the [about page](/about/). We did not score quality. Use [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/) and send a test shipment. If New York or Pennsylvania is the closer dock, use those state pages rather than stretching a New Jersey listing across the river. Texas and Florida show what a real cluster looks like when the own-site cities pile up: [Texas](/blog/best-fba-prep-centers-in-texas/) and [Florida](/blog/best-fba-prep-centers-in-florida/). New Jersey does not pile up. That is a useful result, not a thin one.
-
-<!-- MY TAKE: Scott, if you have shipped into northern New Jersey versus Delaware for the New York market, say which drive-time or appointment issue actually mattered. Do not pick a winner in the table. -->
