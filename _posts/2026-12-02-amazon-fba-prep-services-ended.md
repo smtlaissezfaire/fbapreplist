@@ -44,7 +44,7 @@ We are not stating a date for Canada or any other marketplace. A secondary artic
 
 ## What still has to happen to each unit
 
-Ending the service did not end the requirements. Amazon’s public overview, ["FBA prep, packaging, and labeling: A beginners guide"](https://sell.amazon.com/blog/fba-packaging-prep-labeling){:rel="nofollow noopener" target="_blank"} (dated July 7, 2026), still describes the work. Treat that page as an overview. The help topic inside Seller Central is the spec for a given product, and it can be stricter than a blog summary.
+Ending the service did not end the requirements. Amazon’s public overview, ["FBA prep, packaging, and labeling: A beginners guide"](https://sell.amazon.com/blog/fba-packaging-prep-labeling){:rel="nofollow noopener" target="_blank"} (dated July 7, 2026), still describes the work. Treat that page as an overview. The help topic inside Seller Central is the spec for a given product, and it can be stricter than a blog summary. The checklist version of those rules is [Amazon FBA prep requirements in 2026](/blog/amazon-fba-prep-requirements/).
 
 From that July 7, 2026 overview, the work that still sits on the seller side is:
 
