@@ -97,6 +97,6 @@ Sorted by city, then name. "Yes" means a fragment was saved, not that we verifie
 
 ## How to choose among them
 
-Ignore the word "best" in the title and use [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/): dock address, when the turnaround clock starts, a written fee schedule, and a test shipment. The spec those questions are checking is [Amazon FBA prep requirements in 2026](/blog/amazon-fba-prep-requirements/). If the goods are still in a container, read [international and import prep](/services/international-import/) before you compare the per-unit fragments.
+Ignore the word "best" in the title and use [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/): dock address, when the turnaround clock starts, a written fee schedule, and a test shipment. The spec those questions are checking is [Amazon FBA prep requirements in 2026](/blog/amazon-fba-prep-requirements/). If the goods are still in a container, read [international and import prep](/services/international-import/) and [FBA prep centers for imports](/blog/fba-prep-center-for-imports/) before you compare the per-unit fragments.
 
 The method for the whole directory is on the [about page](/about/). We did not visit these buildings or score them. Georgia's matching overview, if the freight is already in the Southeast instead of the Midwest, is [Best FBA prep centers in Georgia](/blog/best-fba-prep-centers-in-georgia/).

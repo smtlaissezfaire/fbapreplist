@@ -70,7 +70,7 @@ Rockwall is east of Dallas. It is still a directory location, not an own-site ci
 
 All eight mention FBA prep, FBM or DTC, kitting, and storage. Returns: 7. The exception is [Price Point Prep](/prep-centers/price-point-prep/) in Garland, whose saved mentions are FBA, FBM, kitting, and storage. Import: 6. TikTok Shop: 3. Hazmat: 3. Walmart WFS: 1, [Marketplace Prep](/prep-centers/marketplace-prep/). Photography: 1, [Orderfy](/prep-centers/orderfy/).
 
-Import mentions are more common on the Houston side of the Texas article, which fits the port. Six of these eight still say the word. Ask whether they receive a container or only cartons after someone else has cleared it. The national page is [international and import prep](/services/international-import/). If the inbound is a container aimed at Houston, start with the Houston section of the [Texas article](/blog/best-fba-prep-centers-in-texas/) instead of forcing it up I-45 to Plano.
+Import mentions are more common on the Houston side of the Texas article, which fits the port. Six of these eight still say the word. Ask whether they receive a container or only cartons after someone else has cleared it. The national page is [international and import prep](/services/international-import/), and the guide is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/). If the inbound is a container aimed at Houston, start with [Best FBA prep centers and 3PLs in Houston](/blog/best-fba-prep-centers-in-houston/) instead of forcing it up I-45 to Plano.
 
 ## Fragments, including the ones with no service attached
 

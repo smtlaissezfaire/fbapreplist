@@ -67,7 +67,7 @@ None of that is a fee schedule. The overview does not publish a single dollar am
 
 [Ships in Product Packaging](https://sell.amazon.com/programs/custom-packaging){:rel="nofollow noopener" target="_blank"} is Amazon's program for certified items that can ship to the customer in your packaging, without an Amazon overbox. The public page does not show a date. It says enrollment is free, that you may have to pay to redesign packaging or to run an ISTA 6 lab test for fragile, liquid, or sharp products, and that certified items can receive a discount on FBA fulfillment costs between $0.04 and $1.32 per item. It also says you keep sending certified products to fulfillment centers the same way you send other FBA inventory.
 
-Read that last sentence against the January 1 change. SIPP can lower the outbound fulfillment fee and skip Amazon's added mailer. It is not, on that page, a waiver of inbound prep or of item labels. A certified unit still needs a scannable barcode. If the product needs a bag or bubble wrap to survive the building, SIPP does not delete that need. Eligibility for a given ASIN is in Seller Central.
+Read that last sentence against the January 1 change. SIPP can lower the outbound fulfillment fee and skip Amazon's added mailer. It is not, on that page, a waiver of inbound prep or of item labels. A certified unit still needs a scannable barcode. If the product needs a bag or bubble wrap to survive the building, SIPP does not delete that need. Eligibility for a given ASIN is in Seller Central. The certification steps, the self-test limit, and what to tell a prep center are in [Amazon SIPP and FBA prep](/blog/amazon-sipp-fba-prep/).
 
 ## A checklist to send with the goods
 

@@ -48,7 +48,7 @@ That is 6 + 5 + 7 + 9 = 27. Fort Lauderdale is the largest single city in the cl
 
 All 27 mention FBA prep and storage. Kitting is on all 27 as well. FBM or DTC: 24. Import: 23. Returns: 21. TikTok Shop: 14. Photography: 12. Hazmat: 10. Walmart WFS: 7.
 
-Twenty-three import mentions fit a cluster people use for ocean freight into South Florida. The mention is not a customs-broker license. Ask who the importer of record is before you compare the per-unit line. The national list is [international and import prep](/services/international-import/).
+Twenty-three import mentions fit a cluster people use for ocean freight into South Florida. The mention is not a customs-broker license. Ask who the importer of record is before you compare the per-unit line. The national list is [international and import prep](/services/international-import/). How to read the flag is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
 
 Twelve of the 27 have a unit-pricing fragment and 14 have a minimum fragment. The Florida article quotes several of them. Two are worth repeating here because they are easy to misuse:
 
