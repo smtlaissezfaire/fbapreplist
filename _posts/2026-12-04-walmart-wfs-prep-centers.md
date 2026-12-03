@@ -14,12 +14,12 @@ faqs:
   - q: "Does a WFS badge mean the center labels like Walmart?"
     a: "No. It means the website mentioned Walmart Fulfillment Services or WFS. Walmart’s public overview says the seller sends inventory to Walmart, and Walmart picks, packs, and ships. A directory badge does not show that the center applied a Walmart inbound label."
   - q: "How many listings mention WFS?"
-    a: "82 of 441. Fifty-eight of those publish a city on the center’s own site. One is an own-site address with no city saved. Twenty-three are a state from a third-party directory. All 82 also mention FBA prep. None is a WFS-only row in this file."
+    a: "82 of 440. Fifty-eight of those publish a city on the center’s own site. One is an own-site address with no city saved. Twenty-three are a state from a third-party directory. All 82 also mention FBA prep. None is a WFS-only row in this file."
   - q: "Is WFS the same prep as FBA?"
     a: "No. FBA units need the barcode Amazon’s July 7, 2026 packaging overview describes. WFS orders, on Walmart’s overview, ship in Walmart-branded packaging. A center that can print an FNSKU has not, by that fact, shown it can prepare a WFS inbound."
 ---
 
-**82 of the 441 listings mention Walmart Fulfillment Services.** Fifty-eight of those publish a city on the center’s own site. One has an own-site address and no city saved: [Mountain Home Prep and Ship](/prep-centers/mountain-home-prep-and-ship/), a Montana row. Twenty-three are a browsing state from a third-party directory. Every one of the 82 also mentions FBA prep. There is no WFS-only listing in this file. The badge is still not proof of a Walmart label job.
+**82 of the 440 listings mention Walmart Fulfillment Services.** Fifty-eight of those publish a city on the center’s own site. One has an own-site address and no city saved: [Mountain Home Prep and Ship](/prep-centers/mountain-home-prep-and-ship/), a Montana row. Twenty-three are a browsing state from a third-party directory. Every one of the 82 also mentions FBA prep. There is no WFS-only listing in this file. The badge is still not proof of a Walmart label job.
 
 The filter is [Walmart WFS prep centers](/services/walmart-wfs/). This page is how to read it. It is not a ranking of the 82, and it does not list centers that never mentioned WFS.
 

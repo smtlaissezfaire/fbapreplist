@@ -70,7 +70,7 @@ Every US unit now goes down one of three paths. Most sellers use more than one, 
 
 **Your supplier does it.** A factory can apply FNSKUs, bag, and carton to Amazon’s spec before the goods leave. That is often the right path for a stable private-label SKU with a repeat order. It is a bad path for a test order, for retail arbitrage, and for any supplier who has not done FBA labels before. You still own the spec. Send the label file, a photo of a finished unit, and the carton rules in writing. "They said they know FBA" is how unlabeled cartons show up at a dock.
 
-**A third party does it.** A prep center receives your goods, does the work the SKU needs, and creates the FBA shipment. That is the path this directory covers. The directory currently lists 441 US centers in 40 states. Public pages were checked on November 24, 2026 or December 2, 2026, and each listing uses its own check date. Browse them from the [home page](/) or the [FBA prep service page](/services/fba-prep/), which includes centers whose own sites mention FBA prep (426 of the 441). The service page is a mention list, not a ranking and not a certification.
+**A third party does it.** A prep center receives your goods, does the work the SKU needs, and creates the FBA shipment. That is the path this directory covers. The directory currently lists 440 US centers in 40 states. Public pages were checked on November 24, 2026 or December 2, 2026, and each listing uses its own check date. Browse them from the [home page](/) or the [FBA prep service page](/services/fba-prep/), which includes centers whose own sites mention FBA prep (425 of the 440). The service page is a mention list, not a ranking and not a certification.
 
 Which path you pick is an operations choice: who has the product, who can apply a label without covering the barcode, and who pays if Amazon refuses the carton. It is not a moral choice between "real sellers prep their own" and everyone else. Amazon’s own notice tells sellers the prep will not be done at the fulfillment center.
 
@@ -92,7 +92,7 @@ Read that last sentence against the January 1 change. SIPP can lower the outboun
 
 Use the directory as a map, then verify the center.
 
-- Start with [all 441 listings](/) or [FBA prep centers by state](/fba-prep-centers/).
+- Start with [all 440 listings](/) or [FBA prep centers by state](/fba-prep-centers/).
 - Open [centers whose sites mention FBA prep](/services/fba-prep/). A badge means we found the words on the center’s site. It does not mean we placed a test order.
 - For 311 centers, the state you are browsing comes from an address on that site. For 130, it comes from a third-party directory because no US address was on the site. Those listings say so. Do not treat a directory-only state as a confirmed warehouse.
 - Pricing lines on a listing are verbatim fragments from the center’s site, checked November 24, 2026 or December 2, 2026. They are not a quote. The guide to [what FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/) shows how to read them, and [how to choose a prep center](/blog/how-to-choose-an-fba-prep-center/) is the checklist to use before you ship.

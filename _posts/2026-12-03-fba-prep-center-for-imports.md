@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "FBA prep centers for imports"
-description: "270 listings mention import prep, and 210 publish a city. The flag is not a customs license. Where those centers sit, and what to ask first."
+description: "269 listings mention import prep, and 209 publish a city. The flag is not a customs license. Where those centers sit, and what to ask first."
 date: 2026-12-03 19:40:00 -0800
 lastmod: 2026-12-03
 permalink: /blog/fba-prep-center-for-imports/
@@ -14,14 +14,14 @@ faqs:
   - q: "Does an import badge mean the prep center is a customs broker?"
     a: "No. The flag means the center’s website mentioned international or import prep when the page was checked. It does not record a broker license, an importer-of-record agreement, or a container appointment. Ask who files the customs entry before you route a shipment there."
   - q: "Where do the own-site import mentions cluster?"
-    a: "Of the centers that publish a city and mention imports, California has 38, Florida 32, New Jersey 18, and Texas 17. Inside the metros already written up, the Los Angeles-area belt has 31 of 35, South Florida has 23 of 27, and the Houston area has 8 of 10."
+    a: "Of the centers that publish a city and mention imports, California has 37, Florida 32, New Jersey 18, and Texas 17. Inside the metros already written up, the Los Angeles-area belt has 30 of 34, South Florida has 23 of 27, and the Houston area has 8 of 10."
   - q: "Should the prep center be the importer of record?"
-    a: "Usually no, and this directory does not tell you which of the 270 have agreed to be. The forwarder or the seller is the party that typically files the entry. Get that answer in writing from the people who will actually file, not from a badge on a directory row."
+    a: "Usually no, and this directory does not tell you which of the 269 have agreed to be. The forwarder or the seller is the party that typically files the entry. Get that answer in writing from the people who will actually file, not from a badge on a directory row."
 ---
 
-**270 of the 441 prep-center listings mention international or import work. 210 of those 270 publish a city on the center’s own site.** Fifty-nine are a browsing state from a third-party directory. One has an own-site address with no city saved. The badge is a sentence we found on a public page. It is not a customs-broker license, not a drayage quote, and not a promise that the building can take a floor-loaded container.
+**269 of the 440 prep-center listings mention international or import work. 209 of those 269 publish a city on the center’s own site.** Fifty-nine are a browsing state from a third-party directory. One has an own-site address with no city saved. The badge is a sentence we found on a public page. It is not a customs-broker license, not a drayage quote, and not a promise that the building can take a floor-loaded container.
 
-The filter for every row with the mention is [international and import prep](/services/international-import/). This article is how to read that filter. It is not a ranking of the 270.
+The filter for every row with the mention is [international and import prep](/services/international-import/). This article is how to read that filter. It is not a ranking of the 269.
 
 ## What the flag is
 
@@ -36,15 +36,15 @@ The page we saved is usually a services list: "import," "container receiving," "
 
 A homepage that says "import" does not say which of those four the center will do for your next shipment. The only way to know is to ask, with the bill of lading in front of you.
 
-This directory did not verify a broker license for any of the 270. Do not treat a city next to a port as that verification either.
+This directory did not verify a broker license for any of the 269. Do not treat a city next to a port as that verification either.
 
-## Where the 210 actually sit
+## Where the 209 actually sit
 
 These counts are centers that both publish a city on their own site and mention imports. They are not the state totals.
 
 | State | Own-site cities that mention imports |
 | --- | ---: |
-| California | 38 |
+| California | 37 |
 | Florida | 32 |
 | New Jersey | 18 |
 | Texas | 17 |
@@ -55,7 +55,7 @@ These counts are centers that both publish a city on their own site and mention 
 | New York | 6 |
 | Oregon | 6 |
 
-California’s 38 is not "Los Angeles." The Los Angeles–area belt defined in [Best FBA prep centers and 3PLs in Los Angeles](/blog/best-fba-prep-centers-in-los-angeles/) is 35 centers, and 31 of those 35 mention imports. The state article is [Best FBA prep centers in California](/blog/best-fba-prep-centers-in-california/).
+California’s 37 is not "Los Angeles." The Los Angeles–area belt defined in [Best FBA prep centers and 3PLs in Los Angeles](/blog/best-fba-prep-centers-in-los-angeles/) is 34 centers, and 30 of those 34 mention imports. The state article is [Best FBA prep centers in California](/blog/best-fba-prep-centers-in-california/).
 
 Florida’s 32 is not "Miami." The South Florida cluster in [Best FBA prep centers and 3PLs in Miami](/blog/best-fba-prep-centers-in-miami/) is 27 centers, and 23 of those 27 mention imports. The rest of the state’s own-site cities are in [Best FBA prep centers in Florida](/blog/best-fba-prep-centers-in-florida/).
 

@@ -16,7 +16,7 @@ crumbs:
     url: /blog/fba-removal-orders-and-returns/
 faqs:
   - q: "How many prep centers mention returns or removals?"
-    a: "254 of 441 listings have the returns-and-removals flag. The flag means the center's site mentioned that work. A blank flag means we did not find a mention. It is not proof the center refuses removals, and it is not proof they inspect, relabel, or dispose of units."
+    a: "254 of 440 listings have the returns-and-removals flag. The flag means the center's site mentioned that work. A blank flag means we did not find a mention. It is not proof the center refuses removals, and it is not proof they inspect, relabel, or dispose of units."
   - q: "What does a removal cost?"
     a: "This article does not publish an Amazon removal fee. The seller-facing help for removal orders sits in Seller Central. A few prep-center sites had a per-unit fragment that uses the word removal or returns. Those fragments are quoted below, and several of them are cut off."
   - q: "If I send a removal back to FBA, does it skip prep?"
@@ -25,7 +25,7 @@ faqs:
 
 A removal order is the seller's request that Amazon send FBA inventory back out, or dispose of it, instead of keeping it for sale. The buttons, the fees, and the current disposal rules live in Seller Central. This article does not quote an Amazon fee schedule for that, because the public page we would need is not the one in front of sellers who are logged out. What we can say from this directory is narrower, and it is more useful than a made-up price: which centers' own sites mention returns or removals, and what the saved sentences actually contain.
 
-Of **441** listings, **254** have the returns-and-removals flag. A flag means the center's own pages mentioned the service. A blank means we found no mention, which is not proof they do not offer it. The full list is [returns and removals centers](/services/returns-and-removals/). A listing is not an endorsement, a paid placement, or a promise that they will take your next removal.
+Of **440** listings, **254** have the returns-and-removals flag. A flag means the center's own pages mentioned the service. A blank means we found no mention, which is not proof they do not offer it. The full list is [returns and removals centers](/services/returns-and-removals/). A listing is not an endorsement, a paid placement, or a promise that they will take your next removal.
 
 Public pages behind those listings were checked November 24, 2026 or December 2, 2026.
 

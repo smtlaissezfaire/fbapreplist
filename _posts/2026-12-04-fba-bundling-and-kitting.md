@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "FBA bundling and kitting"
-description: "397 listings mention bundling or kitting. Amazon’s July 7, 2026 overview says a set has to be one package, marked sold as a set. A badge is not that pack-out."
+description: "396 listings mention bundling or kitting. Amazon’s July 7, 2026 overview says a set has to be one package, marked sold as a set. A badge is not that pack-out."
 date: 2026-12-04 12:20:00 -0800
 lastmod: 2026-12-04
 permalink: /blog/fba-bundling-and-kitting/
@@ -12,14 +12,14 @@ crumbs:
   - { label: Kitting, url: /blog/fba-bundling-and-kitting/ }
 faqs:
   - q: "Does a kitting badge mean the center builds FBA sets?"
-    a: "It means the website mentioned bundling or kitting. 397 of 441 listings have that mention, so the badge is common. Amazon’s July 7, 2026 overview still requires a set to be one secure package, labeled sold as a set. Ask the center to describe that pack for your SKU."
+    a: "It means the website mentioned bundling or kitting. 396 of 440 listings have that mention, so the badge is common. Amazon’s July 7, 2026 overview still requires a set to be one secure package, labeled sold as a set. Ask the center to describe that pack for your SKU."
   - q: "What must the outside of an FBA set say?"
     a: "Amazon’s overview says that if the items are not an official set and you are selling them as one unit, package them together and mark the outside “Sold as set,” “Ready to ship,” or “This is a set—do not separate.”"
   - q: "Is a virtual bundle the same job?"
     a: "No. A virtual bundle is a listing that pulls separate units. The overview’s rule is about one physical package that must not be separated. A prep center builds the physical one. Seller Central is where the virtual listing is created."
 ---
 
-**397 of the 441 listings mention bundling or kitting.** Two hundred eighty-six of those publish a city on the center’s own site. Seven more are an own-site address with no city saved. One hundred four are a state from a third-party directory. Eight of the 397 do not mention FBA prep. The flag is common enough that it cannot mean "specialist." It means the site used the words.
+**396 of the 440 listings mention bundling or kitting.** Two hundred eighty-five of those publish a city on the center’s own site. Seven more are an own-site address with no city saved. One hundred four are a state from a third-party directory. Eight of the 396 do not mention FBA prep. The flag is common enough that it cannot mean "specialist." It means the site used the words.
 
 The filter is [bundling and kitting](/services/bundling-and-kitting/). This page is what to ask after you open it.
 
@@ -33,9 +33,9 @@ That is a physical job. It is not a virtual bundle created in Seller Central, wh
 
 Amazon stopped offering US prep and item labeling on January 1, 2026. The set label is part of the prep the seller now arranges. See [Amazon FBA prep services ended](/blog/amazon-fba-prep-services-ended/) and the checklist in [Amazon FBA prep requirements](/blog/amazon-fba-prep-requirements/).
 
-## Why 397 mentions does not mean 397 kit shops
+## Why 396 mentions does not mean 396 kit shops
 
-Kitting is on the service menu of most sites we checked. Among centers that publish a city, the flag is on 41 in Florida, 38 in California, 22 in New Jersey, 22 in Texas, 21 in Montana, and 12 in both Illinois and Pennsylvania. Delaware’s nine own-site cities all have it. Ohio’s nine all have it. Indiana has it on six of eight. Virginia has it on six of nine.
+Kitting is on the service menu of most sites we checked. Among centers that publish a city, the flag is on 41 in Florida, 37 in California, 22 in New Jersey, 22 in Texas, 21 in Montana, and 12 in both Illinois and Pennsylvania. Delaware’s nine own-site cities all have it. Ohio’s nine all have it. Indiana has it on six of eight. Virginia has it on six of nine.
 
 A menu item that common is a reason to ask a narrower question. "Do you kit?" will get a yes from a site that once poly-bagged a two-pack and from a site that runs a packing line. The useful question is the one in [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/): ask them to describe a two-pack they have built, including who supplied the components, who printed the sold-as-set label, and what they do with a short count on one of the pieces.
 
@@ -69,4 +69,4 @@ These are cut-off scraps. They show that kitting is often a different line from 
 4. Are you asking the center to assemble a product Amazon will not receive in pieces? The wheelbarrow example is Amazon’s, not a joke. If the unit needs assembly by the customer, it still has to arrive at the fulfillment center as one secure package.
 5. If the same kit also sells on Walmart or TikTok, the sold-as-set label does not answer those pack rules. See [Walmart WFS prep](/blog/walmart-wfs-prep-centers/) and [TikTok Shop prep](/blog/tiktok-shop-prep-centers/).
 
-How the 397 flags were recorded is on [about](/about/). The per-unit FBA scraps, which are a different column from a kit line, are in [what FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/).
+How the 396 flags were recorded is on [about](/about/). The per-unit FBA scraps, which are a different column from a kit line, are in [what FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/).
