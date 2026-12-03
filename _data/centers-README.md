@@ -1,6 +1,6 @@
 # Note for this repository
 
-`centers.csv` in this folder is the publishable subset: only rows whose `url_status` is `ok` (441 centers in 40 states). Cell values are unchanged. The November 24, 2026 research export contributed 352 of those rows. 89 centers (ids 353–441) were added December 2, 2026. Rows with any other status were left out of the site repository on purpose.
+`centers.csv` in this folder is the publishable subset: only rows whose `url_status` is `ok` (440 centers in 40 states). Cell values are unchanged. The November 24, 2026 research export contributed 351 of those rows. 89 centers (ids 353–441) were added December 2, 2026. Rows with any other status were left out of the site repository on purpose.
 
 The rest of this document describes the research file and every column.
 

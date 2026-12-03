@@ -14,12 +14,12 @@ faqs:
   - q: "Does a TikTok badge mean the center is Fulfilled by TikTok?"
     a: "No. The badge means the website mentioned TikTok Shop. TikTok’s US packaging page says sellers on Fulfilled by TikTok are not subject to those packaging rules, and sellers who use a third-party fulfillment provider stay responsible for the pack."
   - q: "How many listings mention TikTok Shop?"
-    a: "148 of 441. One hundred sixteen publish a city on the center’s own site. Thirty-two are a state from a third-party directory. Three of the 148 do not mention FBA prep."
+    a: "148 of 440. One hundred sixteen publish a city on the center’s own site. Thirty-two are a state from a third-party directory. Three of the 148 do not mention FBA prep."
   - q: "Can the prep center put a pamphlet in the TikTok order?"
     a: "TikTok’s US page says not to include unauthorized marketing materials, and not to include inserts that ask for or incentivize a review. A prep center that packs the order has to follow that. The seller is still the one TikTok holds responsible."
 ---
 
-**148 of the 441 listings mention TikTok Shop.** One hundred sixteen of those publish a city on the center’s own site. None of the TikTok rows is an own-site address with the city missing. Thirty-two are a browsing state from a third-party directory. Three of the 148 do not mention FBA prep. The badge is a sentence on a public page, checked November 24, 2026 or December 2, 2026. It is not an audit of a TikTok warehouse, and it is not enrollment in Fulfilled by TikTok.
+**148 of the 440 listings mention TikTok Shop.** One hundred sixteen of those publish a city on the center’s own site. None of the TikTok rows is an own-site address with the city missing. Thirty-two are a browsing state from a third-party directory. Three of the 148 do not mention FBA prep. The badge is a sentence on a public page, checked November 24, 2026 or December 2, 2026. It is not an audit of a TikTok warehouse, and it is not enrollment in Fulfilled by TikTok.
 
 The filter is [TikTok Shop prep centers](/services/tiktok-shop/). This page is how to read it.
 

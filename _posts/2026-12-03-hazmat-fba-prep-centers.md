@@ -14,12 +14,12 @@ faqs:
   - q: "Does a hazmat badge mean Amazon has approved the product?"
     a: "No. The badge means the center’s website mentioned hazmat or dangerous goods. Amazon’s classification of the ASIN happens in Seller Central. A prep center cannot enroll your product in FBA’s dangerous-goods program by appearing on this list."
   - q: "How many listings mention hazmat?"
-    a: "120 of 441. Eighty-nine of those publish a city on the center’s own site. Two more are own-site addresses with no city saved. Twenty-nine are a state taken from a third-party directory only."
+    a: "120 of 440. Eighty-nine of those publish a city on the center’s own site. Two more are own-site addresses with no city saved. Twenty-nine are a state taken from a third-party directory only."
   - q: "Can the badge and the site text disagree?"
     a: "Yes. Elkhorn Prep and Ship in Billings has the hazmat flag and a December 2, 2026 fragment that reads \"$5.00 per item Hazmat/dangerous goods- Not currently a\" and then stops. Ask the center. Do not ship a regulated unit on the flag alone."
 ---
 
-**120 of the 441 listings mention hazmat or dangerous goods. Eighty-nine of those publish a city on the center’s own site.** Two more have an own-site address with no city saved. Twenty-nine are a browsing state from a third-party directory. The flag is a mention on a public page, checked November 24, 2026 or December 2, 2026. It is not a certification, not an Amazon dangerous-goods enrollment, and not a promise that the building will take your ASIN this week.
+**120 of the 440 listings mention hazmat or dangerous goods. Eighty-nine of those publish a city on the center’s own site.** Two more have an own-site address with no city saved. Twenty-nine are a browsing state from a third-party directory. The flag is a mention on a public page, checked November 24, 2026 or December 2, 2026. It is not a certification, not an Amazon dangerous-goods enrollment, and not a promise that the building will take your ASIN this week.
 
 Every row with the mention is on [hazmat prep centers](/services/hazmat/). This article is how to read that page. It is not a ranking of the 120.
 

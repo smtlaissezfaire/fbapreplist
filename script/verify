@@ -10,7 +10,7 @@ ROOT = Pathname.new(__dir__).join("..").expand_path
 SITE = Pathname.new(ARGV[0] || ROOT.join("_site")).expand_path
 CSV_PATH = ROOT.join("_data/centers.csv")
 HOST = "https://fbapreplist.com"
-EXPECTED_CENTERS = 441
+EXPECTED_CENTERS = 440
 EXPECTED_STATES = 40
 # Directory badges that require a followed link. Exempt only these exact hrefs
 # from the sitewide nofollow rule. noopener is still required.

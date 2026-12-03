@@ -20,7 +20,7 @@ bundle exec jekyll serve
 
 ## Data
 
-`_data/centers.csv` is the publishable subset: rows whose `url_status` is `ok`. This edition has 441 centers in 40 states. Cell values are unchanged from the research export. Column notes are in `_data/centers-README.md`.
+`_data/centers.csv` is the publishable subset: rows whose `url_status` is `ok`. This edition has 440 centers in 40 states. Cell values are unchanged from the research export. Column notes are in `_data/centers-README.md`.
 
 To refresh the directory:
 

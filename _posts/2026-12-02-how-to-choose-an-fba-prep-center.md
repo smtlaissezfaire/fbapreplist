@@ -30,13 +30,13 @@ Listings were checked November 24, 2026. How the directory is built is on the [a
 
 Ask for the street address that will receive your freight, and ask whether that building is theirs, a partner’s, or a desk that forwards mail. Then ask which carrier appointments they can take, and what happens to a pallet that arrives without an appointment.
 
-This directory can show a city and state when both appeared in an address on the center’s site. For 311 of 441 centers, the browsing state comes from the center’s site. For the other 130, no US address was found on the site, so the state comes from a third-party directory and the listing says so. 137 centers have no city saved. A state badge is not a dock address. If the listing says the state is from a third-party directory, get the address from the center before you book a truck. Start from [prep centers by state](/fba-prep-centers/) and open the listing.
+This directory can show a city and state when both appeared in an address on the center’s site. For 310 of 440 centers, the browsing state comes from the center’s site. For the other 130, no US address was found on the site, so the state comes from a third-party directory and the listing says so. 137 centers have no city saved. A state badge is not a dock address. If the listing says the state is from a third-party directory, get the address from the center before you book a truck. Start from [prep centers by state](/fba-prep-centers/) and open the listing.
 
 ## 2. Receiving, and when the clock starts
 
 Ask them to describe receiving in one paragraph: do they count units or cartons, do they photograph damage, do they match your packing list to the freight bill, and which day is "day one" of their turnaround promise. A "24-hour turnaround" that starts when they finish receiving, not when the truck arrives, is a different product.
 
-When a listing has a turnaround line, it is a verbatim fragment from the site, not a stopwatch we ran. 138 of 441 centers had a turnaround fragment. Public pages were checked November 24, 2026 or December 2, 2026. Read it on the listing. Then ask the center when the clock starts.
+When a listing has a turnaround line, it is a verbatim fragment from the site, not a stopwatch we ran. 138 of 440 centers had a turnaround fragment. Public pages were checked November 24, 2026 or December 2, 2026. Read it on the listing. Then ask the center when the clock starts.
 
 ## 3. The label they will apply
 

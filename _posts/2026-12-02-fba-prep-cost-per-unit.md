@@ -64,7 +64,7 @@ Use either study to sanity-check a quote. Use neither study as the price you wil
 
 ## What this directory has instead of a median
 
-Among 441 centers, with public pages checked November 24, 2026 or December 2, 2026:
+Among 440 centers, with public pages checked November 24, 2026 or December 2, 2026:
 
 - 185 had a unit-pricing fragment.
 - 166 had a minimum fragment.

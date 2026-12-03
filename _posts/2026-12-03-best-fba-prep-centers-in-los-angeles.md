@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Best FBA prep centers and 3PLs in Los Angeles"
-description: "Three prep centers publish Los Angeles as their city. A wider LA and Inland Empire belt has 35. Compared here, not ranked."
+description: "Three prep centers publish Los Angeles as their city. A wider LA and Inland Empire belt has 34. Compared here, not ranked."
 date: 2026-12-03 14:40:00 -0800
 lastmod: 2026-12-03
 permalink: /blog/best-fba-prep-centers-in-los-angeles/
@@ -16,14 +16,14 @@ crumbs:
     url: /blog/best-fba-prep-centers-in-los-angeles/
 faqs:
   - q: "How many FBA prep centers are in Los Angeles?"
-    a: "Three publish Los Angeles as the city on their own site: 7SeaCorp, SHIPIT Logistics, and Westfield Prep Center. A wider belt defined in the article, from the harbor and the valleys through the Inland Empire, has 35. California has 57 listings in total."
+    a: "Three publish Los Angeles as the city on their own site: 7SeaCorp, SHIPIT Logistics, and Westfield Prep Center. A wider belt defined in the article, from the harbor and the valleys through the Inland Empire, has 34. California has 56 listings in total."
   - q: "Is Riverside part of Los Angeles?"
     a: "No. Riverside has four own-site centers, the most of any California city in this dataset. It is inside the belt this article uses, and it is not the city of Los Angeles. Ontario, Fontana, and the other Inland Empire cities are counted the same way."
   - q: "Do you rank 3PLs separately?"
     a: "No. 3PLCity in Gardena uses 3PL in the name and publishes Gardena, not Los Angeles. Listings are not a 3PL ranking, an endorsement, or Amazon."
 ---
 
-Three prep centers in this directory publish **Los Angeles** as the city on their own website. The search "best FBA prep centers in Los Angeles" is a warehouse belt, not those three buildings. Count the harbor cities, the San Fernando and Santa Clarita valleys, northern Orange County, and the Inland Empire cities that publish an address, and the set is **35**. California has **57** listings: **42** with a city on the site, **one** own-site address with no city saved, and **14** from a third-party directory only. This page is the belt. San Diego, Oceanside, the Bay Area, and the Central Valley are not in it.
+Three prep centers in this directory publish **Los Angeles** as the city on their own website. The search "best FBA prep centers in Los Angeles" is a warehouse belt, not those three buildings. Count the harbor cities, the San Fernando and Santa Clarita valleys, northern Orange County, and the Inland Empire cities that publish an address, and the set is **34**. California has **56** listings: **41** with a city on the site, **one** own-site address with no city saved, and **14** from a third-party directory only. This page is the belt. San Diego, Oceanside, the Bay Area, and the Central Valley are not in it.
 
 There is no `/fba-prep-centers/los-angeles/` page. The full index is [FBA prep centers in California](/fba-prep-centers/california/). The statewide write-up, including the cities this page leaves out, is [Best FBA prep centers in California](/blog/best-fba-prep-centers-in-california/).
 
@@ -39,27 +39,27 @@ A 3PL, in the way sellers use the word, receives someone else's goods and ships 
 
 **Cities with more than one, still not "Los Angeles" on the listing:** Riverside has four: [ARDI Express](/prep-centers/ardi-express/), [ASTORAGE](/prep-centers/astorage/), [E-Comm Fulfillment 3PL](/prep-centers/e-comm-fulfillment-3pl/), and [The Three Logistics](/prep-centers/the-three-logistics/). Chatsworth, Ontario, Santa Fe Springs, and South Gate have two each. Riverside is the largest city in the California data. It is an Inland Empire city. Treating it as Los Angeles will put a driver in the wrong county.
 
-The belt used here is the same one as the California article. It includes the LA basin and the harbor cities, Vernon, the San Fernando and Santa Clarita valleys, Palmdale, the Orange County cities on this list (Anaheim and Brea), the Inland Empire cities (Riverside, Moreno Valley, Ontario, Fontana, Jurupa Valley, Rancho Cucamonga), and the edge cities Simi Valley, Thousand Oaks, Temecula, and Valencia. That is **35** of the 42 California centers that publish a city. Left out on purpose: San Diego (2), Oceanside, San Francisco, Gilroy, Stockton, and Cutler. Temecula, Palmdale, Santa Clarita, Thousand Oaks, and Simi Valley are the edge of the belt, not downtown.
+The belt used here is the same one as the California article. It includes the LA basin and the harbor cities, Vernon, the San Fernando and Santa Clarita valleys, Palmdale, the Orange County cities on this list (Anaheim and Brea), the Inland Empire cities (Riverside, Moreno Valley, Ontario, Fontana, Jurupa Valley, Rancho Cucamonga), and the edge cities Simi Valley, Thousand Oaks, Temecula, and Valencia. That is **34** of the 41 California centers that publish a city. Left out on purpose: San Diego (2), Oceanside, San Francisco, Gilroy, Stockton, and Cutler. Temecula, Palmdale, Santa Clarita, Thousand Oaks, and Simi Valley are the edge of the belt, not downtown.
 
-35 is the useful number for a seller whose freight is already in Southern California and who needs a dock they can read on the company's site. 3 is the useful number if a purchase order says the city of Los Angeles and you meant that literally. Use the number that matches the truck.
+34 is the useful number for a seller whose freight is already in Southern California and who needs a dock they can read on the company's site. 3 is the useful number if a purchase order says the city of Los Angeles and you meant that literally. Use the number that matches the truck.
 
-## What the 35 sites mention
+## What the 34 sites mention
 
-FBA prep: 33 of the 35. The two without that flag are [Ecom Prep'n Pack](/prep-centers/ecom-prep-n-pack/) and [Medallion Fulfillment & Logistics](/prep-centers/medallion-fulfillment-logistics/), both in Chatsworth. Their saved mentions are FBM and related services, not the FBA-prep badge. Ask them if you need FNSKU prep.
+FBA prep: 32 of the 34. The two without that flag are [Ecom Prep'n Pack](/prep-centers/ecom-prep-n-pack/) and [Medallion Fulfillment & Logistics](/prep-centers/medallion-fulfillment-logistics/), both in Chatsworth. Their saved mentions are FBM and related services, not the FBA-prep badge. Ask them if you need FNSKU prep.
 
-Storage: all 35. That means the word appeared. It does not mean 35 buildings have space this month. FBM or DTC: 34. Import: 31. Kitting: 31. Returns: 28. TikTok Shop: 18. Photography: 9. Hazmat: 9. Walmart WFS: 4.
+Storage: all 34. That means the word appeared. It does not mean 34 buildings have space this month. FBM or DTC: 33. Import: 30. Kitting: 30. Returns: 28. TikTok Shop: 18. Photography: 9. Hazmat: 9. Walmart WFS: 4.
 
-Thirty-one import mentions are the Southern California fact. The ports are here, and a website that says import is not a broker. Who files the entry is a question for your forwarder. The national list is [international and import prep](/services/international-import/). How to read the flag is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
+Thirty import mentions are the Southern California fact. The ports are here, and a website that says import is not a broker. Who files the entry is a question for your forwarder. The national list is [international and import prep](/services/international-import/). How to read the flag is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
 
-Fifteen of the 35 have a unit-pricing fragment and 10 have a minimum fragment. The California article quotes 3PLCity, FBAZoom, The Three Logistics, ASTORAGE, and A&M Prep Services as fragments, including lines that cut off mid-sentence. Do not average them. The cost guide is [what FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/).
+Fifteen of the 34 have a unit-pricing fragment and 10 have a minimum fragment. The California article quotes 3PLCity, FBAZoom, The Three Logistics, ASTORAGE, and A&M Prep Services as fragments, including lines that cut off mid-sentence. Do not average them. The cost guide is [what FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/).
 
 ## Directory-only names that sound like Los Angeles
 
-California has 14 listings whose state comes from a third-party directory. Several of the locations are cities in this belt: Prep Center LA and PPS Fulfillment (Commerce), MeisterPrep (Long Beach), FBA In and Out (Santa Ana), Warehouse Republic and PrepIt Logistics (Ontario and Riverside), ShipZag (Baldwin Park), 3PLGuys (Paramount). Those names are leads. Commerce and Long Beach are not extra rows in the 35. They are on the [California state page](/fba-prep-centers/california/) with the third-party label. Get a street address before you add one to a route.
+California has 14 listings whose state comes from a third-party directory. Several of the locations are cities in this belt: Prep Center LA and PPS Fulfillment (Commerce), MeisterPrep (Long Beach), FBA In and Out (Santa Ana), Warehouse Republic and PrepIt Logistics (Ontario and Riverside), ShipZag (Baldwin Park), 3PLGuys (Paramount). Those names are leads. Commerce and Long Beach are not extra rows in the 34. They are on the [California state page](/fba-prep-centers/california/) with the third-party label. Get a street address before you add one to a route.
 
-One more California row, Delta Prep Solutions, has an own-site address and no city saved. It is not in the 35. The California article explains it.
+One more California row, Delta Prep Solutions, has an own-site address and no city saved. It is not in the 34. The California article explains it.
 
-## The 35 centers in the belt
+## The 34 centers in the belt
 
 Sorted by city, then name. "Yes" means a fragment was saved, not that we called the center.
 
@@ -69,7 +69,6 @@ Sorted by city, then name. "Yes" means a fragment was saved, not that we called 
 | [Pace Global Logistics](/prep-centers/pace-global-logistics/) | Brea | FBA, FBM, returns, storage, import | No | No |
 | [Logistics Prep Center](/prep-centers/logistics-prep-center/) | Burbank | FBA, FBM, TikTok, kitting, storage | No | No |
 | [Fulfillment EZ](/prep-centers/fulfillment-ez/) | Carson | FBA, FBM, TikTok, returns, kitting, storage, import | Yes | Yes |
-| [EZ Prep](/prep-centers/ez-prep/) | Cerritos | FBA, FBM, kitting, storage, import | No | No |
 | [Ecom Prep'n Pack](/prep-centers/ecom-prep-n-pack/) | Chatsworth | FBM, returns, storage, import | No | No |
 | [Medallion Fulfillment & Logistics](/prep-centers/medallion-fulfillment-logistics/) | Chatsworth | FBM, TikTok, returns, kitting, storage, import | No | No |
 | [Prime Logistics Warehouse](/prep-centers/prime-logistics-warehouse/) | Compton | FBA, FBM, returns, kitting, storage, import, hazmat | No | No |
