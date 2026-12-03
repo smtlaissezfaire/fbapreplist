@@ -11,6 +11,16 @@ formspree_endpoint: "https://formspree.io/f/xeagvnrb"
 kramdown:
   input: GFM
   hard_wrap: false
+# Publish a post dated today even if the build clock is slightly behind that timestamp.
+future: true
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      section: blog
+      permalink: /blog/:title/
 exclude:
   - Gemfile
   - Gemfile.lock

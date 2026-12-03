@@ -473,6 +473,22 @@ if list_page.file?
   end
 end
 
+blog_index = SITE.join("blog/index.html")
+fail "Blog index missing" unless blog_index.file?
+blog_posts = Dir[SITE.join("blog/*/index.html")].map { |file| Pathname.new(file) }
+blog_posts.each do |file|
+  body = read(file)
+  relative = rel(file)
+  fail "Blog post missing Updated line: #{relative}" unless body.include?("Updated ")
+  fail "Blog post missing FBA Prep List byline: #{relative}" unless body.include?("FBA Prep List")
+  fail "Blog post missing BlogPosting: #{relative}" unless body.include?("BlogPosting")
+end
+if blog_index.file? && !blog_posts.empty?
+  index_body = read(blog_index)
+  fail "Blog index missing post list" unless index_body.include?('class="post-list"')
+end
+fail "Primary nav missing Blog link" unless read(SITE.join("index.html")).include?('href="/blog/"')
+
 home = read(SITE.join("index.html"))
 fail "Home is missing the center list" unless home.scan('class="card"').size == EXPECTED_CENTERS
 fail "Home cards missing outbound business links" unless home.scan('data-link-location="directory_card"').size == EXPECTED_CENTERS

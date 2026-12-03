@@ -547,11 +547,18 @@ module FBAPrepList
     end
 
     def sitemap_entries(site, checked_iso)
-      site.pages.filter_map do |page|
+      # Posts live on site.posts, not site.pages. The blog index is a page.
+      # Use docs so Jekyll 4 does not warn on Collection#to_ary.
+      posts = site.posts.respond_to?(:docs) ? site.posts.docs : site.posts.to_a
+      (site.pages + posts).filter_map do |page|
         next if page.data["sitemap"] == false
         url = page.url.to_s
         next unless url.end_with?("/")
-        [absolute(site, url), page.data["lastmod"] || checked_iso]
+        lastmod = page.data["lastmod"]
+        if lastmod.nil? && page.respond_to?(:date) && page.date
+          lastmod = page.date.strftime("%Y-%m-%d")
+        end
+        [absolute(site, url), lastmod || checked_iso]
       end.uniq { |loc, _| loc }.sort_by(&:first)
     end
 

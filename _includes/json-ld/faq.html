@@ -1,0 +1,15 @@
+{
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- for item in page.faqs -%}
+    {
+      "@type": "Question",
+      "name": {{ item.q | jsonify }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ item.a | jsonify }}
+      }
+    }{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor -%}
+  ]
+}

@@ -563,3 +563,71 @@ legend { font-weight: 700; padding: 0 0.3rem; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.byline {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin: 0 0 1.25rem;
+}
+
+.prose.wide-table { max-width: 920px; }
+
+.prose h3 { font-size: 1.08rem; margin: 1.25rem 0 0.35rem; }
+
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  margin: 0.6rem 0 1.3rem;
+}
+
+.prose th,
+.prose td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.45rem 0.6rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.prose th {
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: #f6f1e8;
+}
+
+.prose tbody tr:last-child td { border-bottom: 0; }
+
+.post-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.2rem 0 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.post-list li {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+}
+
+.post-list h2 { font-size: 1.12rem; margin: 0 0 0.2rem; }
+
+.post-list h2 a { color: var(--navy); text-decoration: none; }
+
+.post-list h2 a:hover { text-decoration: underline; }
+
+.post-list p { margin: 0.3rem 0 0; }
+
+.cta a { color: #fff; }
+
+.cta-links { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; }
+
+.cta-links a { text-underline-offset: 0.15em; }
+
+@media (max-width: 700px) {
+  .prose table { display: block; overflow-x: auto; }
+}

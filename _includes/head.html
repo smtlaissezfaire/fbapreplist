@@ -3,7 +3,11 @@
 <title>{{ page.title | escape }} | {{ site.title | escape }}</title>
 <meta name="description" content="{{ page.description | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+{% if page.layout == "post" %}
+<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+<meta property="article:modified_time" content="{{ page.lastmod | default: page.date | date: '%Y-%m-%d' }}">
+{% endif %}
 <meta property="og:site_name" content="{{ site.title | escape }}">
 <meta property="og:title" content="{{ page.title | escape }} | {{ site.title | escape }}">
 <meta property="og:description" content="{{ page.description | escape }}">
