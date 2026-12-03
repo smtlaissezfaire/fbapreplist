@@ -46,7 +46,7 @@ That is 6 + 5 + 7 + 9 = 27. Fort Lauderdale is the largest single city in the cl
 
 ## What those 27 sites mention
 
-All 27 mention FBA prep and storage. Kitting is on all 27 as well. FBM or DTC: 24. Import: 23. Returns: 21. TikTok Shop: 14. Photography: 12. Hazmat: 10. Walmart WFS: 7.
+All 27 mention FBA prep and storage. Kitting is on all 27 as well. FBM or DTC: 24. Import: 23. Returns: 21. TikTok Shop: 14. Photography: 12. Hazmat: 10. Walmart WFS: 7. How to read the TikTok and WFS flags is in [TikTok Shop prep centers](/blog/tiktok-shop-prep-centers/) and [Walmart WFS prep centers](/blog/walmart-wfs-prep-centers/).
 
 Twenty-three import mentions fit a cluster people use for ocean freight into South Florida. The mention is not a customs-broker license. Ask who the importer of record is before you compare the per-unit line. The national list is [international and import prep](/services/international-import/). How to read the flag is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
 
