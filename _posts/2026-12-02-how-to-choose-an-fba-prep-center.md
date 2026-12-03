@@ -80,7 +80,9 @@ Ask how you will know what arrived, what is prepped, and what is waiting on a la
 
 Match the center to the product, not to a slogan.
 
-- Bagging and sets: look for a [bundling and kitting](/services/bundling-and-kitting/) mention, then ask them to describe a two-pack they have built.
+- Bagging and sets: look for a [bundling and kitting](/services/bundling-and-kitting/) mention, then ask them to describe a two-pack they have built. What the sold-as-set label has to say is in [FBA bundling and kitting](/blog/fba-bundling-and-kitting/).
+- Walmart WFS: [Walmart WFS](/services/walmart-wfs/). A mention is not a Walmart inbound label. The difference from an FNSKU is in [Walmart WFS prep centers](/blog/walmart-wfs-prep-centers/).
+- TikTok Shop orders: [TikTok Shop](/services/tiktok-shop/). The seller stays responsible for the pack. The US packaging page is summarized in [TikTok Shop prep centers](/blog/tiktok-shop-prep-centers/).
 - Storage between shipments: [storage](/services/storage/). Ask the free-day window.
 - A container, not a carton: [international and import](/services/international-import/). Ask who files customs. Often that is your forwarder, not the prep center. Do not assume a website mention means they are a licensed broker.
 - Hazmat or aerosols: [hazmat](/services/hazmat/). A mention is not an Amazon dangerous-goods approval. Confirm the ASIN’s classification in Seller Central. The longer note, including a center whose badge and fragment disagree, is [hazmat FBA prep centers](/blog/hazmat-fba-prep-centers/).

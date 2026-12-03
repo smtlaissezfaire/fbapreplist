@@ -75,7 +75,7 @@ Use this with a supplier or a prep center. It is the July 7, 2026 overview, turn
 
 1. Which barcode does this SKU use, and did someone confirm it on the listing?
 2. Is the label the size and contrast the overview describes, on a flat face, covering the old UPC if the unit should scan as an FNSKU only?
-3. If the SKU is a set, is it one package, marked sold-as-set on the outside?
+3. If the SKU is a set, is it one package, marked sold-as-set on the outside? The wording Amazon asks for, and why a kitting badge is not that package, is in [FBA bundling and kitting](/blog/fba-bundling-and-kitting/).
 4. Does this product need a sealed bag, and does the opening need a suffocation warning?
 5. Does it need bubble wrap, a shoe box, or a shoe bag, with the label on the outside?
 6. Are you asking them to assemble something Amazon says it will not receive in pieces?
