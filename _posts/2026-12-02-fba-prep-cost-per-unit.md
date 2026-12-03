@@ -3,7 +3,7 @@ layout: post
 title: "What FBA prep costs in 2026 (and why the per-unit rate lies)"
 description: "What an FBA prep invoice actually includes in 2026, what two dated pricing studies published, and how to read this directory’s rate fragments."
 date: 2026-12-02 13:40:00 -0800
-lastmod: 2026-12-02
+lastmod: 2026-12-03
 permalink: /blog/fba-prep-cost-per-unit/
 section: blog
 wide: true
@@ -18,7 +18,7 @@ faqs:
   - q: "What is a normal FBA prep price per unit in 2026?"
     a: "There is no single normal price. FBA Prep Finder’s June 12, 2026 index, covering 44 verified US centers with a public per-unit rate, reported a median entry rate of $1.30. KL Packaging’s October 22, 2026 pull of eight public cards summarized basic receive, inspect, and FNSKU work at about $0.35 to $1.70 depending on volume and wholesale versus arbitrage. Those are their studies, not a median from this directory."
   - q: "Why doesn’t FBA Prep List publish its own median prep price?"
-    a: "135 centers have a unit-pricing fragment on the site, but the fragments are incomplete sentences. They mix label-only lines, all-in lines, storage, and sentences that are not a rate. Averaging them would invent a number. Open the listing and ask the center for a written card."
+    a: "185 centers have a unit-pricing fragment on the site, but the fragments are incomplete sentences. They mix label-only lines, all-in lines, storage, and sentences that are not a rate. Averaging them would invent a number. Open the listing and ask the center for a written card."
   - q: "Are prep centers in sales-tax-free states more expensive?"
     a: "FBA Prep Finder reported that, in its 44-center set, median entry rates in tax-free states were $1.50 versus $0.95 elsewhere, and it warned the comparison is observational. This directory has not computed that figure. Use it as their finding, then price your own SKUs."
 ---
@@ -64,12 +64,12 @@ Use either study to sanity-check a quote. Use neither study as the price you wil
 
 ## What this directory has instead of a median
 
-On November 24, 2026, among 352 centers:
+Among 441 centers, with public pages checked November 24, 2026 or December 2, 2026:
 
-- 135 had a unit-pricing fragment.
-- 131 had a minimum fragment.
-- 74 had a setup-fee fragment.
-- 107 had a turnaround fragment.
+- 185 had a unit-pricing fragment.
+- 166 had a minimum fragment.
+- 106 had a setup-fee fragment.
+- 138 had a turnaround fragment.
 
 A fragment is up to a few verbatim pieces of the site, often cut off. The research notes in the repo say to read them and not treat them as values. We are not going to average "$0.20 / unit Print & Apply one FNSKU" with "$2 per unit, with no setup fee" and call the result a typical prep price. The services inside those two sentences are not the same service.
 

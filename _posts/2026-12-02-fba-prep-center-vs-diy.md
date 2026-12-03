@@ -3,7 +3,7 @@ layout: post
 title: "FBA prep center vs DIY: when to outsource"
 description: "When to label and pack FBA units yourself and when to hire a prep center, after Amazon ended US prep and labeling on January 1, 2026."
 date: 2026-12-02 09:40:00 -0800
-lastmod: 2026-12-02
+lastmod: 2026-12-03
 permalink: /blog/fba-prep-center-vs-diy/
 section: blog
 crumbs:
@@ -74,7 +74,7 @@ Send it out when most of these are true:
 - You are sending removals back out of a fulfillment center for inspection. That is a different workflow, listed under [returns and removals](/services/returns-and-removals/).
 - Your last DIY shipment was refused or had units stranded over labels.
 
-Outsourcing does not remove the spec. It moves the labor to someone who should do it every day. You still owe them a label file, a packing list, and a photo of a correct unit. [How to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/) is the list of questions to send before the first pallet. The [FBA prep service page](/services/fba-prep/) is where this directory collects centers whose own sites mention that work: 337 of 352 listings.
+Outsourcing does not remove the spec. It moves the labor to someone who should do it every day. You still owe them a label file, a packing list, and a photo of a correct unit. [How to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/) is the list of questions to send before the first pallet. The [FBA prep service page](/services/fba-prep/) is where this directory collects centers whose own sites mention that work: 426 of 441 listings.
 
 ## Small shipments and "no minimum" fragments
 

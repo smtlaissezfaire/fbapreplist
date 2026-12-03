@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "Best FBA prep centers in Texas"
-description: "33 Texas prep centers in this directory, and only 16 with a city on their own site. Houston and Dallas–Fort Worth, separated from directory-only leads."
+description: "39 Texas prep centers in this directory, and 22 with a city on their own site. Houston and Dallas–Fort Worth, separated from directory-only leads."
 date: 2026-12-02 11:00:00 -0800
-lastmod: 2026-12-02
+lastmod: 2026-12-03
 permalink: /blog/best-fba-prep-centers-in-texas/
 section: blog
 wide: true
@@ -16,28 +16,28 @@ crumbs:
     url: /blog/best-fba-prep-centers-in-texas/
 faqs:
   - q: "How many Texas prep centers are in this directory?"
-    a: "33 are filed under Texas. Only 16 have a city on the center’s own website. The other 17 use a Texas location from a third-party directory because no US address was found on the site. More than half of the Texas rows are in that second group."
+    a: "39 are filed under Texas. 22 have a city on the center’s own website. The other 17 use a Texas location from a third-party directory because no US address was found on the site."
   - q: "How many of those are in Houston?"
-    a: "Three have Houston as the city on their own site. Katy has two, and Stafford and Rosenberg have one each, which is seven in that Houston-area set. The other own-site cities are mostly Dallas–Fort Worth, plus Georgetown, Spicewood, and Temple. The 33-state total is not a Houston total."
+    a: "Five have Houston as the city on their own site. Katy has two, and Cypress, Stafford, and Rosenberg have one each, which is ten in that Houston-area set. The other own-site cities are mostly Dallas–Fort Worth, plus College Station, Georgetown, Spicewood, and Temple. The 39-state total is not a Houston total."
   - q: "Is this a top-10 ranking?"
     a: "No. Sellers search for the best prep centers in Texas. This page compares the centers we list and labels which addresses came from the center’s site. Listings are not endorsements, not paid placements, and not Amazon."
 ---
 
-This directory files **33** prep centers under Texas. Only **16** of them publish a city on their own website. The other **17** are under Texas because a third-party directory named a Texas place, and we did not find a US address on the site. That split is the whole story. A page that says "33 Texas warehouses" is counting leads as buildings.
+This directory files **39** prep centers under Texas. **22** of them publish a city on their own website. The other **17** are under Texas because a third-party directory named a Texas place, and we did not find a US address on the site. That split is still the story. A page that says "39 Texas warehouses" is counting leads as buildings.
 
-Checked November 24, 2026. This is not a ranking. Listings are not endorsements, not paid placements, and not Amazon. The full index, including the 17 labeled listings, is [FBA prep centers in Texas](/fba-prep-centers/texas/).
+Public pages were checked November 24, 2026 or December 2, 2026. This is not a ranking. Listings are not endorsements, not paid placements, and not Amazon. The full index, including the 17 labeled listings, is [FBA prep centers in Texas](/fba-prep-centers/texas/).
 
-## Sixteen cities, in two clusters and a remainder
+## Twenty-two cities, in two clusters and a remainder
 
 Own-site cities only:
 
-**Houston area, 7.** Houston has three: [Agile 3PL](/prep-centers/agile-3pl/), [PrepFlow Prime](/prep-centers/prepflow-prime/), and [Thrive 3PL](/prep-centers/thrive-3pl/). Katy has two: [Global Partner Warehouse](/prep-centers/global-partner-warehouse/) and [PNP Line](/prep-centers/pnp-line/). [Prep Prime](/prep-centers/prep-prime/) is in Stafford. [Beta Prep Center Texas](/prep-centers/beta-prep-center-texas/) is in Rosenberg. If your container or truck is already aimed at Houston, these seven are the own-site list. They are not the 33.
+**Houston area, 10.** Houston has five: [Agile 3PL](/prep-centers/agile-3pl/), [Ecomlabs](/prep-centers/ecomlabs/), [PrepFlow Prime](/prep-centers/prepflow-prime/), [Rollun](/prep-centers/rollun/), and [Thrive 3PL](/prep-centers/thrive-3pl/). Katy has two: [Global Partner Warehouse](/prep-centers/global-partner-warehouse/) and [PNP Line](/prep-centers/pnp-line/). [Prep Service Texas](/prep-centers/prep-service-texas/) is in Cypress. [Prep Prime](/prep-centers/prep-prime/) is in Stafford. [Beta Prep Center Texas](/prep-centers/beta-prep-center-texas/) is in Rosenberg. If your container or truck is already aimed at Houston, these ten are the own-site list. They are not the 39.
 
-**Dallas–Fort Worth, 6.** Plano has two: [3PL Dallas TX Logistics](/prep-centers/3pl-dallas-tx-logistics/) and [Honeybee Fulfillment](/prep-centers/honeybee-fulfillment/). Then one each: [Marketplace Prep](/prep-centers/marketplace-prep/) in Fort Worth, [Our Serviceworks](/prep-centers/our-serviceworks/) in Carrollton, [Price Point Prep](/prep-centers/price-point-prep/) in Garland, and [Productiv](/prep-centers/productiv/) in Grapevine. None of these is in the city of Dallas itself. The own-site DFW list is suburbs.
+**Dallas–Fort Worth, 8.** Plano has two: [3PL Dallas TX Logistics](/prep-centers/3pl-dallas-tx-logistics/) and [Honeybee Fulfillment](/prep-centers/honeybee-fulfillment/). Garland has two: [Orderfy](/prep-centers/orderfy/) and [Price Point Prep](/prep-centers/price-point-prep/). Then one each: [Marketplace Prep](/prep-centers/marketplace-prep/) in Fort Worth, [Our Serviceworks](/prep-centers/our-serviceworks/) in Carrollton, [Productiv](/prep-centers/productiv/) in Grapevine, and [Your Logistics Corp](/prep-centers/your-logistics-corp/) in Lewisville. None of these is in the city of Dallas itself. The own-site DFW list is suburbs.
 
-**Elsewhere, 3.** [e53 Fulfillment](/prep-centers/e53-fulfillment/) in Georgetown, [eFulfillment Pro](/prep-centers/efulfillment-pro/) in Spicewood, and [Brown Box Ninja](/prep-centers/brown-box-ninja/) in Temple. Georgetown is north of Austin. Spicewood is west of Austin, in the Hill Country, not a Houston suburb. Temple is on the I-35 corridor between Austin and Waco. Do not fold them into either metro to make the metro look larger.
+**Elsewhere, 4.** [Eagle Fulfillment Solutions](/prep-centers/eagle-fulfillment-solutions/) in College Station, [e53 Fulfillment](/prep-centers/e53-fulfillment/) in Georgetown, [eFulfillment Pro](/prep-centers/efulfillment-pro/) in Spicewood, and [Brown Box Ninja](/prep-centers/brown-box-ninja/) in Temple. College Station and Georgetown are not Houston. Spicewood is west of Austin, in the Hill Country. Temple is on the I-35 corridor between Austin and Waco. Do not fold them into either metro to make the metro look larger.
 
-7 + 6 + 3 = 16.
+10 + 8 + 4 = 22.
 
 ## The 17 without an address on the site
 
@@ -47,15 +47,15 @@ Some of those directory cities would change the Houston or Dallas count if we tr
 
 There is a naming trap: [3PL Dallas TX Logistics](/prep-centers/3pl-dallas-tx-logistics/) in Plano **does** have a city on its own site. [3PL Dallas TX (FBA Prep & Fulfillment)](/prep-centers/3pl-dallas-tx-fba-prep-fulfillment/) is a different listing, directory location Mansfield, without an own-site address in our data. Do not merge them because the names look alike.
 
-## What the 16 sites mention
+## What the 22 sites mention
 
-Among the 16 with a city: all 16 mention FBA prep, kitting, and storage. FBM or DTC: 15. Import: 14. Returns: 13. TikTok Shop: 7. Walmart WFS: 5. Hazmat: 4. Photography: 1 ([Beta Prep Center Texas](/prep-centers/beta-prep-center-texas/)).
+Among the 22 with a city: all 22 mention FBA prep and kitting. Storage is on 21. The exception is [Rollun](/prep-centers/rollun/) in Houston, whose saved mentions are FBA and kitting only. FBM or DTC: 20. Import: 17. Returns: 18. TikTok Shop: 10. Walmart WFS: 7. Hazmat: 6. Photography: 5, including [Beta Prep Center Texas](/prep-centers/beta-prep-center-texas/).
 
-Fourteen import mentions on sixteen sites is a high share, which matches Houston’s role as a port. It is still a mention. Ask whether they unload containers or only receive cartons after a forwarder has cleared them. The national page is [international and import prep](/services/international-import/).
+Seventeen import mentions on twenty-two sites is a high share, which matches Houston’s role as a port. It is still a mention. Ask whether they unload containers or only receive cartons after a forwarder has cleared them. The national page is [international and import prep](/services/international-import/).
 
 ## Pricing fragments
 
-Nine of the 16 have a unit-pricing fragment. Seven have a minimum fragment. Quoted as saved, November 24, 2026:
+Eleven of the 22 have a unit-pricing fragment. Ten have a minimum fragment. Quoted as saved from pages checked November 24, 2026:
 
 - [Price Point Prep](/prep-centers/price-point-prep/) in Garland: "$0.75 Per Unit! No Setup Fees" and "No Minimums."
 - [Honeybee Fulfillment](/prep-centers/honeybee-fulfillment/) in Plano: "$ 1 /unit All-in prep: FNSKU labeling, polybag, b" and the sentence cuts off. Also "No minimums" and a setup fragment that includes "$0 setup fee." The word "all-in" is doing a lot of work. Ask what happens to an oversized unit and to storage after the first days.
@@ -65,22 +65,28 @@ Nine of the 16 have a unit-pricing fragment. Seven have a minimum fragment. Quot
 
 The longer explanation of fragments versus invoices is [what FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/).
 
-## The 16 centers with a city on their site
+## The 22 centers with a city on their site
 
 "Yes" means we saved a fragment. It does not mean we called the center or booked a test shipment.
 
 | Center | City | Site mentions | Pricing fragment | Minimum fragment |
 | --- | --- | --- | --- | --- |
 | [Our Serviceworks](/prep-centers/our-serviceworks/) | Carrollton | FBA, FBM, returns, kitting, storage, import | No | Yes |
+| [Eagle Fulfillment Solutions](/prep-centers/eagle-fulfillment-solutions/) | College Station | FBA, FBM, TikTok, returns, kitting, photo, storage, hazmat | No | No |
+| [Prep Service Texas](/prep-centers/prep-service-texas/) | Cypress | FBA, FBM, WFS, TikTok, returns, kitting, photo, storage, import | Yes | Yes |
 | [Marketplace Prep](/prep-centers/marketplace-prep/) | Fort Worth | FBA, FBM, WFS, TikTok, returns, kitting, storage, import, hazmat | Yes | Yes |
+| [Orderfy](/prep-centers/orderfy/) | Garland | FBA, FBM, TikTok, returns, kitting, photo, storage, import, hazmat | Yes | Yes |
 | [Price Point Prep](/prep-centers/price-point-prep/) | Garland | FBA, FBM, kitting, storage | Yes | Yes |
 | [e53 Fulfillment](/prep-centers/e53-fulfillment/) | Georgetown | FBA, FBM, TikTok, returns, kitting, storage, import | Yes | Yes |
 | [Productiv](/prep-centers/productiv/) | Grapevine | FBA, FBM, returns, kitting, storage, import | No | No |
 | [Agile 3PL](/prep-centers/agile-3pl/) | Houston | FBA, FBM, returns, kitting, storage, import | No | No |
+| [Ecomlabs](/prep-centers/ecomlabs/) | Houston | FBA, FBM, WFS, returns, kitting, photo, storage | No | No |
 | [PrepFlow Prime](/prep-centers/prepflow-prime/) | Houston | FBA, WFS, kitting, storage, import, hazmat | Yes | Yes |
+| [Rollun](/prep-centers/rollun/) | Houston | FBA, kitting | No | No |
 | [Thrive 3PL](/prep-centers/thrive-3pl/) | Houston | FBA, FBM, TikTok, returns, kitting, storage, import | No | No |
 | [Global Partner Warehouse](/prep-centers/global-partner-warehouse/) | Katy | FBA, FBM, WFS, TikTok, returns, kitting, storage, import | Yes | No |
 | [PNP Line](/prep-centers/pnp-line/) | Katy | FBA, FBM, WFS, TikTok, returns, kitting, storage, import | No | No |
+| [Your Logistics Corp](/prep-centers/your-logistics-corp/) | Lewisville | FBA, FBM, returns, kitting, storage, import | No | Yes |
 | [3PL Dallas TX Logistics](/prep-centers/3pl-dallas-tx-logistics/) | Plano | FBA, FBM, returns, kitting, storage | No | No |
 | [Honeybee Fulfillment](/prep-centers/honeybee-fulfillment/) | Plano | FBA, FBM, TikTok, returns, kitting, storage, import, hazmat | Yes | Yes |
 | [Beta Prep Center Texas](/prep-centers/beta-prep-center-texas/) | Rosenberg | FBA, FBM, returns, kitting, photo, storage, import | Yes | No |
@@ -92,11 +98,11 @@ The longer explanation of fragments versus invoices is [what FBA prep costs in 2
 
 Pick the metro where the goods already are, or where the next inbound is cheapest to land. A sort that ignores that leg can crown a low unit rate and hide a linehaul that costs more than the prep.
 
-For the Houston seven, the questions that matter before the per-unit rate are about the inbound. Ask whether they receive a container or only cartons and pallets after someone else has unloaded it. Ask which warehouse the driver should use, because Katy, Stafford, and Rosenberg are not interchangeable addresses on a steamship line’s delivery order. Ask who the importer of record is. A site that mentions import, and 14 of these 16 do, has not told you that the prep center is a broker. Your forwarder often still files the entry. Then ask the prep questions: FNSKU, bag, storage days, and the outbound to the fulfillment center Amazon assigns, which may not be in Texas.
+For the Houston ten, the questions that matter before the per-unit rate are about the inbound. Ask whether they receive a container or only cartons and pallets after someone else has unloaded it. Ask which warehouse the driver should use, because Cypress, Katy, Stafford, and Rosenberg are not interchangeable addresses on a steamship line’s delivery order. Ask who the importer of record is. A site that mentions import, and 17 of these 22 do, has not told you that the prep center is a broker. Your forwarder often still files the entry. Then ask the prep questions: FNSKU, bag, storage days, and the outbound to the fulfillment center Amazon assigns, which may not be in Texas.
 
-For the six DFW suburbs, ask the carrier how they price Plano versus Fort Worth versus Grapevine before you assume "Dallas" is one zone. [3PL Dallas TX Logistics](/prep-centers/3pl-dallas-tx-logistics/) is in Plano and has an address on its site. The similarly named [3PL Dallas TX (FBA Prep & Fulfillment)](/prep-centers/3pl-dallas-tx-fba-prep-fulfillment/) is a different listing. None of the six own-site cities is the city of Dallas. If a quote says "our Dallas warehouse," match it to the city on the listing or get a street address.
+For the eight DFW suburbs, ask the carrier how they price Plano versus Garland versus Fort Worth versus Grapevine before you assume "Dallas" is one zone. [3PL Dallas TX Logistics](/prep-centers/3pl-dallas-tx-logistics/) is in Plano and has an address on its site. The similarly named [3PL Dallas TX (FBA Prep & Fulfillment)](/prep-centers/3pl-dallas-tx-fba-prep-fulfillment/) is a different listing. None of the eight own-site cities is the city of Dallas. If a quote says "our Dallas warehouse," match it to the city on the listing or get a street address.
 
-Georgetown, Spicewood, and Temple are not a tie-breaker between those metros. They are worth a look when your goods or your team are already on the I-35 corridor or west of Austin. [Brown Box Ninja](/prep-centers/brown-box-ninja/) in Temple mentions hazmat on its site, which is uncommon in this Texas set (4 of 16). A mention is still not an approval to send a dangerous-goods ASIN. Check the classification in Seller Central, then ask the center what they will actually receive.
+College Station, Georgetown, Spicewood, and Temple are not a tie-breaker between those metros. They are worth a look when your goods or your team are already on the I-35 corridor, in the Brazos Valley, or west of Austin. [Brown Box Ninja](/prep-centers/brown-box-ninja/) in Temple mentions hazmat on its site. Hazmat mentions in this Texas set are 6 of 22. A mention is still not an approval to send a dangerous-goods ASIN. Check the classification in Seller Central, then ask the center what they will actually receive.
 
 Whichever metro you use, send one SKU first. Texas distance makes a refused shipment expensive: the carton has already crossed the state once, and a return crosses it again. The checklist for that test is [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/).
 

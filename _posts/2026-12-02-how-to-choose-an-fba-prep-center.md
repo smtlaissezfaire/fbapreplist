@@ -3,7 +3,7 @@ layout: post
 title: "How to choose an FBA prep center"
 description: "A seller’s checklist for hiring an FBA prep center: fees, labels, minimums, storage, and what a directory listing can and cannot prove."
 date: 2026-12-02 14:20:00 -0800
-lastmod: 2026-12-02
+lastmod: 2026-12-03
 permalink: /blog/how-to-choose-an-fba-prep-center/
 section: blog
 crumbs:
@@ -30,13 +30,13 @@ Listings were checked November 24, 2026. How the directory is built is on the [a
 
 Ask for the street address that will receive your freight, and ask whether that building is theirs, a partner’s, or a desk that forwards mail. Then ask which carrier appointments they can take, and what happens to a pallet that arrives without an appointment.
 
-This directory can show a city and state when both appeared in an address on the center’s site. For 226 of 352 centers, the browsing state comes from the center’s site. For the other 126, no US address was found on the site, so the state comes from a third-party directory and the listing says so. 127 centers have no city saved. A state badge is not a dock address. If the listing says the state is from a third-party directory, get the address from the center before you book a truck. Start from [prep centers by state](/fba-prep-centers/) and open the listing.
+This directory can show a city and state when both appeared in an address on the center’s site. For 311 of 441 centers, the browsing state comes from the center’s site. For the other 130, no US address was found on the site, so the state comes from a third-party directory and the listing says so. 137 centers have no city saved. A state badge is not a dock address. If the listing says the state is from a third-party directory, get the address from the center before you book a truck. Start from [prep centers by state](/fba-prep-centers/) and open the listing.
 
 ## 2. Receiving, and when the clock starts
 
 Ask them to describe receiving in one paragraph: do they count units or cartons, do they photograph damage, do they match your packing list to the freight bill, and which day is "day one" of their turnaround promise. A "24-hour turnaround" that starts when they finish receiving, not when the truck arrives, is a different product.
 
-When a listing has a turnaround line, it is a verbatim fragment from the site, not a stopwatch we ran. 107 of 352 centers had a turnaround fragment on November 24, 2026. Read it on the listing. Then ask the center when the clock starts.
+When a listing has a turnaround line, it is a verbatim fragment from the site, not a stopwatch we ran. 138 of 441 centers had a turnaround fragment. Public pages were checked November 24, 2026 or December 2, 2026. Read it on the listing. Then ask the center when the clock starts.
 
 ## 3. The label they will apply
 
@@ -59,7 +59,7 @@ Ask for the price of each of these, even if the answer is "included" or "we don�
 - A minimum: per shipment, per month, or per invoice.
 - What they charge to fix their own mistake, and what they charge to fix yours.
 
-The per-unit number on a homepage is not this list. [What FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/) is the longer version. In this directory, 135 centers had a unit-pricing fragment, 131 had a minimum fragment, and 74 had a setup-fee fragment. Those are incomplete sentences copied from the site. A fragment can be a real rate, a question in an FAQ, or a line that got cut off mid-word. Open the listing and read it before you compare two centers.
+The per-unit number on a homepage is not this list. [What FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/) is the longer version. In this directory, 185 centers had a unit-pricing fragment, 166 had a minimum fragment, and 106 had a setup-fee fragment. Those are incomplete sentences copied from the site. A fragment can be a real rate, a question in an FAQ, or a line that got cut off mid-word. Open the listing and read it before you compare two centers.
 
 A few listings where the fragment is specific enough to start a conversation, still as a fragment from November 24, 2026:
 
