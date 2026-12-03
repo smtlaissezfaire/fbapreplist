@@ -12,6 +12,9 @@ CSV_PATH = ROOT.join("_data/centers.csv")
 HOST = "https://fbapreplist.com"
 EXPECTED_CENTERS = 441
 EXPECTED_STATES = 40
+# Copied verbatim for Startup Ranking. Not a directory page and not in the sitemap.
+VERIFICATION_HTML = "startupranking1372233222005410.html"
+VERIFICATION_BODY = "startupranking-site-verification: #{VERIFICATION_HTML}"
 
 STATES = {
   "AL" => "Alabama", "AK" => "Alaska", "AZ" => "Arizona", "AR" => "Arkansas",
@@ -223,7 +226,7 @@ end
 
 def public_url(path)
   relative = rel(path)
-  return nil if relative == "404.html"
+  return nil if relative == "404.html" || relative == VERIFICATION_HTML
   if relative == "index.html"
     "#{HOST}/"
   elsif relative.end_with?("/index.html")
@@ -328,6 +331,12 @@ if robots.file?
   fail "robots.txt does not allow all" unless robots_body.include?("Allow: /")
   fail "robots.txt missing sitemap" unless robots_body.include?("Sitemap: #{HOST}/sitemap.xml")
 end
+verification = SITE.join(VERIFICATION_HTML)
+fail "Startup Ranking verification file missing from build" unless verification.file?
+if verification.file?
+  actual = File.binread(verification)
+  fail "Startup Ranking verification file was not copied as-is" unless actual == VERIFICATION_BODY
+end
 fail "favicon missing" unless SITE.join("favicon.svg").file?
 fail "stylesheet missing" unless SITE.join("assets/css/site.css").file?
 fail "search script missing" unless SITE.join("assets/js/site.js").file?
@@ -385,6 +394,7 @@ link_count = 0
 pages.each do |file|
   body = read(file)
   relative = rel(file)
+  next if relative == VERIFICATION_HTML
   raw_title = body[/<title>(.*?)<\/title>/m, 1]
   title = CGI.unescapeHTML(raw_title.to_s).strip
   fail "Empty title in #{relative}" if title.empty?
