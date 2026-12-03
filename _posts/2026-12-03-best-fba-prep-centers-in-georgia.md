@@ -55,7 +55,7 @@ Greensboro and St. Marys are not Atlanta and not Savannah. Do not add any of the
 
 All nine with a city mention FBA prep, FBM or DTC, kitting, and storage, in the limited sense that the words appeared. Import: 7. Hazmat: 5. Returns: 5. Photography: 4. Walmart WFS: 2. TikTok Shop: 2.
 
-Seven import mentions is the number to be careful with. Georgia has the Port of Savannah and a large inland-port network, and a website that says "import" has not told you who the importer of record is. Often it is still your forwarder. Centers nationally that mention this work are on [international and import prep](/services/international-import/).
+Seven import mentions is the number to be careful with. Georgia has the Port of Savannah and a large inland-port network, and a website that says "import" has not told you who the importer of record is. Often it is still your forwarder. Centers nationally that mention this work are on [international and import prep](/services/international-import/). How to read the flag is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
 
 ## Read the fragments before you repeat them
 

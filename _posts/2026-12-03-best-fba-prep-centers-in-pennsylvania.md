@@ -41,7 +41,7 @@ Own-site cities only:
 
 ## Delaware and New Jersey are the other docks
 
-Sellers comparing Pennsylvania are usually also comparing the tax line and the port. [Delaware](/fba-prep-centers/delaware/) has 11 listings, 9 with a city, and 5 of those are Newark, Delaware. [New Jersey](/fba-prep-centers/new-jersey/) has 34 listings and 23 with a city. The articles are [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/) and [Best FBA prep centers in New Jersey](/blog/best-fba-prep-centers-in-new-jersey/). A Delaware address does not zero out marketplace tax on Amazon orders. That page says so, and it is not tax advice.
+Sellers comparing Pennsylvania are usually also comparing the tax line and the port. [Delaware](/fba-prep-centers/delaware/) has 11 listings, 9 with a city, and 5 of those are Newark, Delaware. [New Jersey](/fba-prep-centers/new-jersey/) has 34 listings and 23 with a city. The articles are [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/), [Best FBA prep centers in Delaware](/blog/best-fba-prep-centers-in-delaware/), and [Best FBA prep centers in New Jersey](/blog/best-fba-prep-centers-in-new-jersey/). A Delaware address does not zero out marketplace tax on Amazon orders. That page says so, and it is not tax advice.
 
 [New York](/fba-prep-centers/new-york/) has 13 listings and 11 with a city. The matching article is [Best FBA prep centers in New York](/blog/best-fba-prep-centers-in-new-york/). Open it when the freight is already in the boroughs or on Long Island. Do not send a Vandergrift shipment to Brooklyn because both pages say "east."
 
@@ -53,7 +53,7 @@ Sellers comparing Pennsylvania are usually also comparing the tax line and the p
 
 FBA prep is on 11 of the 12. Fulfillville is the exception, noted above. FBM or DTC: all 12. Kitting: all 12. Storage: 11. [Complete Hand Assembly & Finishing](/prep-centers/complete-hand-assembly-finishing/) is the storage gap. Its saved mentions are FBA, FBM, kitting, and import. Returns: 7. Import: 10. TikTok Shop: 4. Walmart WFS: 3. Photography: 2. Hazmat: 2.
 
-Ten import mentions, on a state between the New Jersey ports and an inland highway network, still only means the word appeared. Ask who files the entry. The national list is [international and import prep](/services/international-import/).
+Ten import mentions, on a state between the New Jersey ports and an inland highway network, still only means the word appeared. Ask who files the entry. The national list is [international and import prep](/services/international-import/). How to read the flag is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
 
 ## Fragments worth reading slowly
 

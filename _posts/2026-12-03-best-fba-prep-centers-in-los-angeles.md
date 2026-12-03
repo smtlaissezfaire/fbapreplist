@@ -49,7 +49,7 @@ FBA prep: 33 of the 35. The two without that flag are [Ecom Prep'n Pack](/prep-c
 
 Storage: all 35. That means the word appeared. It does not mean 35 buildings have space this month. FBM or DTC: 34. Import: 31. Kitting: 31. Returns: 28. TikTok Shop: 18. Photography: 9. Hazmat: 9. Walmart WFS: 4.
 
-Thirty-one import mentions are the Southern California fact. The ports are here, and a website that says import is not a broker. Who files the entry is a question for your forwarder. The national list is [international and import prep](/services/international-import/).
+Thirty-one import mentions are the Southern California fact. The ports are here, and a website that says import is not a broker. Who files the entry is a question for your forwarder. The national list is [international and import prep](/services/international-import/). How to read the flag is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
 
 Fifteen of the 35 have a unit-pricing fragment and 10 have a minimum fragment. The California article quotes 3PLCity, FBAZoom, The Three Logistics, ASTORAGE, and A&M Prep Services as fragments, including lines that cut off mid-sentence. Do not average them. The cost guide is [what FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/).
 
@@ -104,6 +104,6 @@ Sorted by city, then name. "Yes" means a fragment was saved, not that we called 
 
 ## How to choose inside the belt
 
-Ignore "best" and run [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). If the goods are a container, ask the import question before the per-unit question. If you are comparing Southern California with Oregon because of sales tax, read [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/) and price the freight. Oregon has 15 listings, 9 with a city on the site. The dray can spend the tax difference.
+Ignore "best" and run [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). If the goods are a container, ask the import question before the per-unit question. If you are comparing Southern California with Oregon because of sales tax, read [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/) and price the freight. Oregon has 15 listings, 9 with a city on the site. The Oregon guide is [Best FBA prep centers in Oregon](/blog/best-fba-prep-centers-in-oregon/). The dray can spend the tax difference.
 
 The label spec is [Amazon FBA prep requirements in 2026](/blog/amazon-fba-prep-requirements/). The method for the directory is on the [about page](/about/).

@@ -53,7 +53,7 @@ If your freight is already in Central Florida, start with Orlando, Sanford, and 
 
 Among the 42 with a city on the site: all 42 mention FBA prep and all 42 mention storage, in the limited sense that the words appeared. Kitting is 41. The exception is [PREPIFY Logistics](/prep-centers/prepify-logistics/) in Jacksonville, whose saved mentions are FBA, storage, and import. FBM or DTC: 37. Returns: 31. Import: 32. TikTok Shop: 19. Photography: 17. Hazmat: 13. Walmart WFS: 9.
 
-The import number is the one to be careful with. Thirty-two sites mention international or import work. That fits a state people use for ocean freight, and it is not proof that the center files customs entries or unloads containers. Ask who the importer of record is. Often it is your forwarder. Centers nationally that mention this work are on [international and import prep](/services/international-import/).
+The import number is the one to be careful with. Thirty-two sites mention international or import work. That fits a state people use for ocean freight, and it is not proof that the center files customs entries or unloads containers. Ask who the importer of record is. Often it is your forwarder. Centers nationally that mention this work are on [international and import prep](/services/international-import/). How to read the flag is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
 
 ## The 14 directory-only listings
 

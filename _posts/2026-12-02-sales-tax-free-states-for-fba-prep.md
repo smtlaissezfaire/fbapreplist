@@ -65,15 +65,15 @@ The directory flags a center when the state used for browsing is Delaware, Monta
 
 ### Montana is not "48 warehouses"
 
-This is the number people misuse. Forty-eight listings use Montana as the browsing state. Twenty-one of them publish a city on their own site: Billings 6, Great Falls 5, Columbus 2, Joliet 2, and one each in Ballantine, Belt, Edgar, Huntley, Lavina, and Pompeys Pillar. Five more have an own-site address with no city saved. The other 22 are directory-only state. If you need a building you can put on a carrier form, start with the 21, and still confirm the dock address. Tax-free interest in Montana is real. A count of 48 warehouses is not.
+This is the number people misuse. Forty-eight listings use Montana as the browsing state. Twenty-one of them publish a city on their own site: Billings 6, Great Falls 5, Columbus 2, Joliet 2, and one each in Ballantine, Belt, Edgar, Huntley, Lavina, and Pompeys Pillar. Five more have an own-site address with no city saved. The other 22 are directory-only state. If you need a building you can put on a carrier form, start with the 21, and still confirm the dock address. Tax-free interest in Montana is real. A count of 48 warehouses is not. The city-by-city list, including the Billings fragments that share wording, is [Best FBA prep centers in Montana](/blog/best-fba-prep-centers-in-montana/).
 
 ### Oregon
 
-Fifteen listings, nine with a city on the center’s site: Portland 2, Hillsboro 2, and one each in Adrian, Fairview, Salem, Lafayette, and Sisters. Six are directory-only state. Oregon is the West Coast comparison people run against California. The California article is [Best FBA prep centers in California](/blog/best-fba-prep-centers-in-california/). Moving a container from Los Angeles to Portland to save sales tax can spend the tax savings on freight. Price the freight before you price the tax.
+Fifteen listings, nine with a city on the center’s site: Portland 2, Hillsboro 2, and one each in Adrian, Fairview, Salem, Lafayette, and Sisters. Six are directory-only state. Adrian and Sisters are not the Portland metro. The city list is [Best FBA prep centers in Oregon](/blog/best-fba-prep-centers-in-oregon/). Oregon is the West Coast comparison people run against California. The California article is [Best FBA prep centers in California](/blog/best-fba-prep-centers-in-california/). Moving a container from Los Angeles to Portland to save sales tax can spend the tax savings on freight. Price the freight before you price the tax.
 
 ### Delaware
 
-Eleven listings, nine with a city: Newark 5, Wilmington 2, and one each in Claymont and Bear. Two are directory-only. Newark’s five is a real cluster, and it is easy to confuse with New Jersey. Fort Lauderdale (7), Billings (6), and Miami (6) are larger single-city counts in this dataset. The New Jersey article is explicit that **Newark in this directory is Delaware**, not the New Jersey city of the same name. See [New Jersey](/blog/best-fba-prep-centers-in-new-jersey/) and the [New Jersey state page](/fba-prep-centers/new-jersey/).
+Eleven listings, nine with a city: Newark 5, Wilmington 2, and one each in Claymont and Bear. Two are directory-only. The nine, with the pricing fragments labeled as fragments, are in [Best FBA prep centers in Delaware](/blog/best-fba-prep-centers-in-delaware/). Newark’s five is a real cluster, and it is easy to confuse with New Jersey. Fort Lauderdale (7), Billings (6), and Miami (6) are larger single-city counts in this dataset. The New Jersey article is explicit that **Newark in this directory is Delaware**, not the New Jersey city of the same name. See [New Jersey](/blog/best-fba-prep-centers-in-new-jersey/) and the [New Jersey state page](/fba-prep-centers/new-jersey/).
 
 A few Delaware sites publish pricing fragments that show the spread, still as fragments from November 24, 2026, not as quotes:
 
@@ -86,7 +86,16 @@ FBA Prep Finder’s June 2026 index reported higher median entry rates in tax-fr
 
 ### New Hampshire
 
-Ten listings, and only four with a city on the center’s site: Nashua, Merrimack, Rochester, and Salem, one each. Six are directory-only state. Treat New Hampshire the way you should treat Montana, at a smaller scale. Four named cities is the list you can browse. Ten is the list that includes leads without an address on the site.
+Ten listings, and only four with a city on the center’s site. Six are directory-only state. Four named cities is the whole usable list, which is why New Hampshire does not have its own guide. The four centers are here.
+
+- [American Warehouse](/prep-centers/american-warehouse/) in Nashua mentions FBA, FBM, storage, and imports. No pricing fragment was saved.
+- [Heroic Prep](/prep-centers/heroic-prep/) in Merrimack mentions FBA, storage, and hazmat, and does not mention FBM. Checked November 24, 2026, the pricing fragment includes "$1.75 per unit" at 2,000 units a month and "$1.50 per unit" at 4,000. The minimum fragment is about taking clients who have sold on Amazon for at least a year. That is a seller-qualification line, not a unit minimum, and it is cut off.
+- [Prep Partners Group](/prep-centers/prep-partners-group/) in Rochester mentions FBA, FBM, storage, imports, and hazmat. No pricing fragment was saved.
+- [United States Prep](/prep-centers/united-states-prep/) in Salem has FBA as the only service flag saved. No storage flag, no import flag, and no pricing fragment.
+
+Three directory leads also say Nashua: Instant Fulfillment, One Stop Prep, and Northeast Prep Solutions. They are not American Warehouse, and they are not a second Nashua building we confirmed. Prepare Less is a Hampton directory lead. Ultimate Prep Center is a Milford directory lead. Prime Zero Prep has no city in the directory text we saved. Counting those six with the four would turn "ten New Hampshire warehouses" into the same mistake as Montana’s 48.
+
+Heroic Prep is the only one of the four with a pricing fragment. One cut-off ladder is not a New Hampshire rate.
 
 ## Alaska
 
