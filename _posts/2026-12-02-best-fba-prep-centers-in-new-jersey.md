@@ -41,7 +41,7 @@ That is 10 + 5 + 8 = 23. Carlstadt and Jersey City match a "near New York" searc
 
 [Delaware](/fba-prep-centers/delaware/) has 11 listings, 9 with a city on the site, and **5 of those are Newark**. That is the dense East Coast cluster in this dataset. It is a different state, with no general statewide sales tax. The Tax Foundation’s January 1, 2026 table, discussed in [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/), lists Delaware at 0% state and local general sales tax and describes New Jersey’s 6.625% statewide rate next to it, including Salem County’s different local rate. That contrast is why sellers shop both states. It is not tax advice, and a Delaware prep address does not zero out marketplace tax on your Amazon orders.
 
-Neighboring state pages, if the New Jersey list is the wrong dock: [New York](/fba-prep-centers/new-york/) (13 listings, 11 with a city on the site), [Pennsylvania](/fba-prep-centers/pennsylvania/) (14 listings, 12 with a city), and [Delaware](/fba-prep-centers/delaware/).
+Neighboring state pages, if the New Jersey list is the wrong dock: [New York](/fba-prep-centers/new-york/) (13 listings, 11 with a city on the site; [the New York article](/blog/best-fba-prep-centers-in-new-york/)), [Pennsylvania](/fba-prep-centers/pennsylvania/) (14 listings, 12 with a city; [the Pennsylvania article](/blog/best-fba-prep-centers-in-pennsylvania/)), and [Delaware](/fba-prep-centers/delaware/).
 
 ## What the 23 sites mention
 

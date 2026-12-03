@@ -42,7 +42,7 @@ When a listing has a turnaround line, it is a verbatim fragment from the site, n
 
 Tell them the barcode setting on the listing: manufacturer barcode, FNSKU, or Transparency. Ask who prints the label, who covers the old UPC, and where the label sits if the unit is bagged. Ask for a photo of a finished unit of a product like yours.
 
-Amazon’s public packaging overview (July 7, 2026) still requires a scannable barcode, a label on a flat face, and the label on the outside of any bag or bubble wrap. The [note on Amazon ending US prep](/blog/amazon-fba-prep-services-ended/) links that page. A center whose site mentions FBA prep is listed under [FBA prep](/services/fba-prep/). The mention means we found the words. It does not mean we watched them label a unit.
+Amazon’s public packaging overview (July 7, 2026) still requires a scannable barcode, a label on a flat face, and the label on the outside of any bag or bubble wrap. The [note on Amazon ending US prep](/blog/amazon-fba-prep-services-ended/) links that page. The checklist is [Amazon FBA prep requirements in 2026](/blog/amazon-fba-prep-requirements/). A center whose site mentions FBA prep is listed under [FBA prep](/services/fba-prep/). The mention means we found the words. It does not mean we watched them label a unit.
 
 ## 4. A written fee schedule, line by line
 
@@ -84,6 +84,7 @@ Match the center to the product, not to a slogan.
 - Storage between shipments: [storage](/services/storage/). Ask the free-day window.
 - A container, not a carton: [international and import](/services/international-import/). Ask who files customs. Often that is your forwarder, not the prep center. Do not assume a website mention means they are a licensed broker.
 - Hazmat or aerosols: [hazmat](/services/hazmat/). A mention is not an Amazon dangerous-goods approval. Confirm the ASIN’s classification in Seller Central.
+- Removals and customer returns: [returns and removals](/services/returns-and-removals/). A mention is not a promise they will inspect, relabel, or dispose. The limits of what we saved are in [FBA removal orders and returns](/blog/fba-removal-orders-and-returns/).
 - Removals coming back from a fulfillment center: [returns and removals](/services/returns-and-removals/). Ask whether they inspect and relabel, or only receive the carton.
 
 Blank means we did not find the words. It does not mean the center cannot do the work. Ask.
