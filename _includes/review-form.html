@@ -1,0 +1,54 @@
+<section class="leave-review" aria-labelledby="review-form-heading">
+  <h2 id="review-form-heading">Leave a review</h2>
+  <p id="review-thanks" class="thanks" role="status" hidden>Thank you. Reviews are checked before they appear.</p>
+  <p id="review-error" class="banner" role="alert" hidden>The review could not be sent. Try again in a moment.</p>
+  <form id="review-form" class="form-grid" action="{{ site.formspree_endpoint | escape }}" method="POST" accept-charset="UTF-8">
+    <div class="hp" aria-hidden="true">
+      <!-- Honeypot. Humans should leave this field empty. -->
+      <label for="review-gotcha">Leave this field empty</label>
+      <input id="review-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+    </div>
+    <input type="hidden" name="type" value="review">
+    <input type="hidden" name="center_id" value="{{ page.center.id | escape }}">
+    <input type="hidden" name="center_name" value="{{ page.center.name | escape }}">
+    <input type="hidden" name="_subject" value="Seller review for {{ page.center.name | escape }}">
+
+    <fieldset class="star-input">
+      <legend>Rating</legend>
+      <div class="star-row">
+        <input id="review-star-1" type="radio" name="rating" value="1" required>
+        <label for="review-star-1"><span class="sr-only">1 star</span><span aria-hidden="true">★</span></label>
+        <input id="review-star-2" type="radio" name="rating" value="2">
+        <label for="review-star-2"><span class="sr-only">2 stars</span><span aria-hidden="true">★</span></label>
+        <input id="review-star-3" type="radio" name="rating" value="3">
+        <label for="review-star-3"><span class="sr-only">3 stars</span><span aria-hidden="true">★</span></label>
+        <input id="review-star-4" type="radio" name="rating" value="4">
+        <label for="review-star-4"><span class="sr-only">4 stars</span><span aria-hidden="true">★</span></label>
+        <input id="review-star-5" type="radio" name="rating" value="5">
+        <label for="review-star-5"><span class="sr-only">5 stars</span><span aria-hidden="true">★</span></label>
+      </div>
+    </fieldset>
+    <div>
+      <label for="review-title">Title</label>
+      <input id="review-title" name="title" type="text" required maxlength="120" autocomplete="off">
+    </div>
+    <div>
+      <label for="review-text">Review</label>
+      <textarea id="review-text" name="review" required maxlength="4000"></textarea>
+    </div>
+    <div>
+      <label for="reviewer">Your name or business <span class="hint">(optional)</span></label>
+      <input id="reviewer" name="reviewer" type="text" maxlength="120" autocomplete="name">
+    </div>
+    <div>
+      <label for="review-email">Email <span class="hint">(required, not published)</span></label>
+      <input id="review-email" name="email" type="email" required autocomplete="email">
+    </div>
+    <label class="check">
+      <input type="checkbox" name="used_this_center" value="yes" required>
+      <span>I have used this prep center</span>
+    </label>
+    <p class="basis">Reviews are checked before they appear. Your email is not published. See the <a href="/privacy/">privacy</a> note.</p>
+    <button class="button" type="submit">Send review</button>
+  </form>
+</section>

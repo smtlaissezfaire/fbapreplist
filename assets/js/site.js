@@ -181,4 +181,28 @@
       });
     }
   });
+
+  var reviewForm = document.getElementById("review-form");
+  if (reviewForm && window.fetch && window.FormData) {
+    reviewForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      var thanks = document.getElementById("review-thanks");
+      var error = document.getElementById("review-error");
+      var button = reviewForm.querySelector("[type='submit']");
+      if (error) error.hidden = true;
+      if (button) button.disabled = true;
+      fetch(reviewForm.getAttribute("action"), {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: new FormData(reviewForm)
+      }).then(function (response) {
+        if (!response.ok) throw new Error("form");
+        reviewForm.hidden = true;
+        if (thanks) thanks.hidden = false;
+      }).catch(function () {
+        if (button) button.disabled = false;
+        if (error) error.hidden = false;
+      });
+    });
+  }
 })();

@@ -2,7 +2,10 @@
   Prep-center LocalBusiness. ProfessionalService is the closest subtype; it is
   deprecated on schema.org, so LocalBusiness stays in the @type array for Google.
   Omitted on purpose when the CSV has no value: streetAddress, postalCode, geo,
-  priceRange (excerpts are fragments, not a range), aggregateRating, review, image.
+  priceRange (excerpts are fragments, not a range), image.
+  Google ratings are shown on the page and are never copied into aggregateRating
+  or review. Seller reviews from _data/reviews.csv are first-party and are
+  emitted here only when this center has at least one approved review.
 {% endcomment %}
 {
   "@type": ["LocalBusiness", "ProfessionalService"],
@@ -94,5 +97,40 @@
       {%- endfor -%}
     ]
   }
+  {%- endif -%}
+  {%- if page.center.seller_reviews -%}
+  ,"aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": {{ page.center.seller_rating | jsonify }},
+    "reviewCount": {{ page.center.seller_review_count }},
+    "bestRating": 5,
+    "worstRating": 1
+  }
+  ,"review": [
+    {%- for review in page.center.seller_reviews -%}
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": {{ review.author | jsonify }}
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": {{ review.rating | jsonify }},
+        "bestRating": 5,
+        "worstRating": 1
+      }
+      {%- if review.title -%}
+      ,"name": {{ review.title | jsonify }}
+      {%- endif -%}
+      {%- if review.body -%}
+      ,"reviewBody": {{ review.body | jsonify }}
+      {%- endif -%}
+      {%- if review.date -%}
+      ,"datePublished": {{ review.date | jsonify }}
+      {%- endif -%}
+    }{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor -%}
+  ]
   {%- endif -%}
 }

@@ -119,6 +119,8 @@ module FBAPrepList
     def build(site)
       rows = load_rows(site)
       centers = rows.map { |row| decorate(row) }
+      attach_google_ratings(site, centers)
+      attach_seller_reviews(site, centers)
       assign_slugs(centers)
       states = build_states(centers)
       services = build_services(centers)
@@ -165,7 +167,9 @@ module FBAPrepList
       site.pages << raw_page(site, "/search-index.json", search_json(directory["centers"]))
       site.pages << raw_page(site, "/sitemap.xml", sitemap_xml(entries))
 
-      Jekyll.logger.info "Directory:", "#{centers.size} centers, #{states.size} states, #{services.size} service pages, #{tax_groups.sum { |g| g['count'] }} in sales-tax-free states"
+      google_count = centers.count { |center| center["google_rating"] }
+      review_count = centers.sum { |center| center["seller_review_count"].to_i }
+      Jekyll.logger.info "Directory:", "#{centers.size} centers, #{states.size} states, #{services.size} service pages, #{tax_groups.sum { |g| g['count'] }} in sales-tax-free states, #{google_count} Google ratings, #{review_count} seller reviews"
     end
 
     def load_rows(site)
@@ -196,6 +200,7 @@ module FBAPrepList
       end
 
       center = {
+        "id" => row["id"].to_s.strip,
         "name" => row["name"].to_s.strip,
         "website" => website,
         "website_label" => website ? display_url(website) : nil,
@@ -364,6 +369,130 @@ module FBAPrepList
           "centers" => list.sort_by { |c| c["name"].downcase }
         }
       end
+    end
+
+    # google_ratings.csv is optional. A row is shown only when match_status is
+    # matched and rating is present. Nothing is attached otherwise, so templates
+    # render no empty stars. These values stay out of JSON-LD.
+    def attach_google_ratings(site, centers)
+      rows = read_table(site, "google_ratings.csv")
+      return if rows.empty?
+      by_id = centers.to_h { |center| [center["id"], center] }
+      seen = {}
+      rows.each_with_index do |row, index|
+        id = present(row["id"])
+        next if id.nil?
+        next unless present(row["match_status"]) == "matched"
+        line = index + 2
+        parsed = parse_rating(row["rating"])
+        unless parsed
+          Jekyll.logger.warn "Directory:", "google_ratings.csv line #{line} is matched but has no rating from 1 to 5"
+          next
+        end
+        if seen[id]
+          Jekyll.logger.warn "Directory:", "google_ratings.csv duplicate id #{id}; keeping the first rating"
+          next
+        end
+        center = by_id[id]
+        unless center
+          Jekyll.logger.warn "Directory:", "google_ratings.csv id #{id} does not match a center"
+          next
+        end
+        seen[id] = true
+        file_name = present(row["name"])
+        if file_name && file_name != center["name"]
+          Jekyll.logger.warn "Directory:", "google_ratings.csv id #{id} name #{file_name.inspect} does not match #{center['name'].inspect}"
+        end
+        display, = parsed
+        count = parse_count(row["rating_count"])
+        label = if count
+                  noun = count == 1 ? "Google review" : "Google reviews"
+                  "#{display} (#{count} #{noun})"
+                else
+                  "#{display} Google reviews"
+                end
+        center["google_rating"] = display
+        center["google_rating_label"] = label
+      end
+    end
+
+    # reviews.csv is the approved seller-review list. The form does not publish
+    # a row by itself. Newest date first; the same date keeps later rows first.
+    def attach_seller_reviews(site, centers)
+      rows = read_table(site, "reviews.csv")
+      return if rows.empty?
+      by_id = centers.to_h { |center| [center["id"], center] }
+      grouped = {}
+      rows.each_with_index do |row, index|
+        next if row.values.all? { |value| value.to_s.strip.empty? }
+        id = present(row["center_id"])
+        line = index + 2
+        center = id && by_id[id]
+        unless center
+          Jekyll.logger.warn "Directory:", "reviews.csv line #{line} has no matching center_id"
+          next
+        end
+        parsed = parse_rating(row["rating"])
+        unless parsed
+          Jekyll.logger.warn "Directory:", "reviews.csv line #{line} has no rating from 1 to 5"
+          next
+        end
+        display, value = parsed
+        date = present(row["date"])
+        (grouped[id] ||= []) << {
+          "rating" => display,
+          "rating_value" => value,
+          "title" => present(row["title"]),
+          "body" => present(row["body"]),
+          "author" => present(row["reviewer"]) || "A seller",
+          "date" => date,
+          "date_label" => date ? date_label(date) : nil,
+          "index" => index
+        }
+      end
+      grouped.each do |id, list|
+        ordered = list.sort_by { |review| [review["date"].to_s, review["index"]] }.reverse
+        ordered.each { |review| review.delete("index") }
+        average = ordered.sum { |review| review["rating_value"] } / ordered.size
+        display = format_rating_number(average)
+        noun = ordered.size == 1 ? "seller review" : "seller reviews"
+        center = by_id[id]
+        center["seller_reviews"] = ordered
+        center["seller_review_count"] = ordered.size
+        center["seller_rating"] = display
+        center["seller_rating_label"] = "#{display} (#{ordered.size} #{noun})"
+      end
+    end
+
+    def read_table(site, filename)
+      path = File.join(site.source, "_data", filename)
+      return [] unless File.file?(path)
+      CSV.read(path, headers: true, encoding: "bom|utf-8").map(&:to_h)
+    end
+
+    def parse_rating(raw)
+      text = raw.to_s.strip
+      return nil unless text.match?(/\A\d+(?:\.\d+)?\z/)
+      value = Float(text)
+      return nil unless value.finite? && value >= 1 && value <= 5
+      display = format_rating_number(value)
+      [display, display.to_f]
+    end
+
+    def format_rating_number(value)
+      rounded = value.round(1)
+      whole = rounded.to_i
+      if (rounded - whole).abs < 0.001
+        whole.to_s
+      else
+        format("%.1f", rounded)
+      end
+    end
+
+    def parse_count(raw)
+      text = raw.to_s.strip
+      return nil unless text.match?(/\A\d+\z/)
+      text.to_i
     end
 
     def center_page(site, center)

@@ -1,0 +1,11 @@
+{% comment %}
+  Star row plus a text label. rating is a number such as 4.2 or 5.
+  kind is "google" or "seller". Omit the include when there is no rating.
+{% endcomment %}
+<p class="rating rating-{{ include.kind }}">
+  <span class="stars" style="--rating: {{ include.rating }}" role="img" aria-label="{{ include.rating }} out of 5 stars">
+    <span class="stars-base" aria-hidden="true">★★★★★</span>
+    <span class="stars-fill" aria-hidden="true">★★★★★</span>
+  </span>
+  <span class="rating-label">{{ include.label | escape }}</span>
+</p>

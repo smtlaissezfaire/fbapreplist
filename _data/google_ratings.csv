@@ -1,0 +1,5 @@
+id,name,match_status,google_name,google_address,rating,rating_count,checked_on
+1,Fulfyld,matched,Fulfyld,"511 6th St, Madison, AL 35756, USA",4.2,30,2026-12-02
+3,AZ Prep Center,matched,AZ Prep Center,"2123 S Priest Dr Ste 209, Tempe, AZ 85282, USA",5,4,2026-12-02
+4,CBO Solutions,matched,Custom BackOffice Solutions,"6050 S Country Club Rd #180, Tucson, AZ 85706, USA",4.9,19,2026-12-02
+5,3PLCity,matched,3PLCITY,"1614 W Rosecrans Ave, Gardena, CA 90249, USA",4.9,22,2026-12-02
