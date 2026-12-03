@@ -16,12 +16,14 @@ EXPECTED_STATES = 40
 # from the sitewide nofollow rule. noopener is still required.
 FEATURED_ON_HREFS = %w[
   https://turbo0.com/item/fba-prep-list
-  https://nicklaunches.com/
+  https://nicklaunches.com/products/fba-prep-list/
   https://openhunts.com
   https://fazier.com
   https://startupfa.me/s/fba-prep-list?utm_source=fbapreplist.com
   https://hicyou.com
-  https://www.cloudfindr.co/app/fba-prep-list
+  https://www.cloudfindr.co/
+  https://saaslineup.com/product/fba-prep-list?ref=badge
+  https://thesaasdir.com/product/fba-prep-list?ref=badge
 ].freeze
 FEATURED_ON_SRCS = %w[
   https://img.turbo0.com/badge-listed-light.svg
@@ -30,6 +32,8 @@ FEATURED_ON_SRCS = %w[
   https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light
   https://startupfa.me/badge?t=classic&theme=default
   https://hicyou.com/badge/featured-light.svg
+  https://saaslineup.com/badge/fba-prep-list.svg
+  https://thesaasdir.com/badge/fba-prep-list.svg
 ].freeze
 # Copied verbatim for Startup Ranking. Not a directory page and not in the sitemap.
 VERIFICATION_HTML = "startupranking1372233222005410.html"
