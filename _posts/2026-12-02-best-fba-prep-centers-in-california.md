@@ -31,7 +31,7 @@ Public pages were checked November 24, 2026 or December 2, 2026. This is not a r
 
 California prep in this dataset is a warehouse belt, not a downtown. Counting only centers with a city on their own site:
 
-- **Riverside** has four: [ARDI Express](/prep-centers/ardi-express/), [ASTORAGE](/prep-centers/astorage/), [E-Comm Fulfillment 3PL](/prep-centers/e-comm-fulfillment-3pl/), and [The Three Logistics](/prep-centers/the-three-logistics/).
+- **Riverside** has four: [ARDI Express](/prep-centers/ardi-express/), [ASTORAGEHUB](/prep-centers/astorage/), [E-Comm Fulfillment 3PL](/prep-centers/e-comm-fulfillment-3pl/), and [The Three Logistics](/prep-centers/the-three-logistics/).
 - **Los Angeles** proper has three: [7SeaCorp](/prep-centers/7seacorp/), [SHIPIT Logistics](/prep-centers/shipit-logistics/), and [Westfield Prep Center](/prep-centers/westfield-prep-center/).
 - **Chatsworth**, **Ontario**, **Santa Fe Springs**, and **South Gate** have two each.
 - **San Diego** has two: [FBAZoom](/prep-centers/fbazoom/) and [Momentum Warehousing](/prep-centers/momentum-warehousing/). **Oceanside** has one: [Blue Squirrel Storage Co](/prep-centers/blue-squirrel-storage-co/).
@@ -60,7 +60,7 @@ Among the 41 with a city on the site, the service flags (a flag means the site m
 - [3PLCity](/prep-centers/3plcity/) in Gardena: "$2 per unit, with no setup fee, no monthly minimum," and "No minimums."
 - [FBAZoom](/prep-centers/fbazoom/) in San Diego: "$ 0.35 / unit Applied to any unit handled for prep" and "$ 0.20 / unit Print & Apply one FNSKU to one product," plus "No minimums." Those look like separate line items, which is why a single "per unit" comparison would mash them together.
 - [The Three Logistics](/prep-centers/the-three-logistics/) in Riverside: "$0.25 per unit received for individual unit shipments," "$2.20 Per Unit" for a label plus bag or box, and "$2.65 Per Unit" for label plus bubble wrap.
-- [ASTORAGE](/prep-centers/astorage/) in Riverside: "$1 / unit labeling (includes visual inspection an" and the sentence stops.
+- [ASTORAGEHUB](/prep-centers/astorage/) in Riverside: "$1 / unit labeling (includes visual inspection and reporting)."
 - [A&M Prep Services](/prep-centers/a-m-prep-services/) in South Gate: "$1.25 per unit Service Includes Receiving" and a "$0.50 per unit" line, both cut off.
 
 Do not average these. The [pricing guide](/blog/fba-prep-cost-per-unit/) explains why. Get a written card for your SKU.
@@ -94,7 +94,7 @@ Sorted by city, then name. "Yes" in the last two columns means a fragment was sa
 | [Neo Logistics](/prep-centers/neo-logistics/) | Pico Rivera | FBA, FBM, returns, kitting, storage, import | Yes | No |
 | [TPFS](/prep-centers/tpfs/) | Rancho Cucamonga | FBA, FBM, returns, kitting, storage, import | No | No |
 | [ARDI Express](/prep-centers/ardi-express/) | Riverside | FBA, FBM, kitting, storage, import | Yes | No |
-| [ASTORAGE](/prep-centers/astorage/) | Riverside | FBA, FBM, TikTok, returns, kitting, storage, import | Yes | No |
+| [ASTORAGEHUB](/prep-centers/astorage/) | Riverside | FBA, FBM, TikTok, returns, kitting, storage, import | Yes | No |
 | [E-Comm Fulfillment 3PL](/prep-centers/e-comm-fulfillment-3pl/) | Riverside | FBA, FBM, TikTok, returns, kitting, storage, import | No | No |
 | [The Three Logistics](/prep-centers/the-three-logistics/) | Riverside | FBA, FBM, returns, kitting, storage, import | Yes | No |
 | [FBAZoom](/prep-centers/fbazoom/) | San Diego | FBA, FBM, TikTok, returns, kitting, photo, storage, import | Yes | Yes |
