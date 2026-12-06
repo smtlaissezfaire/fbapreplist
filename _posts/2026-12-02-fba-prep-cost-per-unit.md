@@ -25,7 +25,7 @@ faqs:
 
 The per-unit rate on a prep center’s homepage is the start of the invoice, not the invoice. A label-only line, a bag-included line, and a "from $0.40 at volume" line can all be true and still produce three different bills for the same carton. This page splits the bill into lines, cites two dated outside studies, and then shows fragments from this directory so you can see why we do not publish a median of our own.
 
-Nothing below is a quote from FBA Prep List. Outside numbers are attributed to the study that published them. Fragments from centers were copied from their sites on November 24, 2026, and many of them stop mid-sentence.
+Nothing below is a quote from FBA Prep List. Outside numbers are attributed to the study that published them. Fragments from centers were copied from their sites on November 24, 2026. They are verbatim excerpts, not complete rate cards.
 
 ## The lines on a real prep bill
 
@@ -71,28 +71,28 @@ Among 440 centers, with public pages checked November 24, 2026 or December 2, 20
 - 106 had a setup-fee fragment.
 - 138 had a turnaround fragment.
 
-A fragment is up to a few verbatim pieces of the site, often cut off. The research notes in the repo say to read them and not treat them as values. We are not going to average "$0.20 / unit Print & Apply one FNSKU" with "$2 per unit, with no setup fee" and call the result a typical prep price. The services inside those two sentences are not the same service.
+A fragment is up to a few verbatim pieces of the site. The research notes in the repo say to read them and not treat them as values. We are not going to average "$0.20 / unit Print & Apply one FNSKU" with "$2 per unit, with no setup fee" and call the result a typical prep price. The services inside those two sentences are not the same service.
 
 These are fragments, linked to the listing, not confirmed quotes:
 
 | Listing | Fragment saved November 24, 2026 |
 | --- | --- |
-| [3PLCity](/prep-centers/3plcity/), Gardena, CA | "$2 per unit, with no setup fee, no monthly minimum." Also "No minimums." |
+| [3PLCity](/prep-centers/3plcity/), Gardena, CA | "$2 per unit, with no setup fee, no monthly minimum and no long-term contract." Also "No minimums." |
 | [FBAZoom](/prep-centers/fbazoom/), San Diego | "$ 0.35 / unit Applied to any unit handled for prep" and "$ 0.20 / unit Print & Apply one FNSKU to one product." Also "No minimums." |
-| [The Three Logistics](/prep-centers/the-three-logistics/), Riverside, CA | "$0.25 per unit received for individual unit shipments" and "$2.20 Per Unit 2A-Service: Label, Bag/Box" and "$2.65 Per Unit 2B-Service: Label, Bubble Wrap." |
+| [The Three Logistics](/prep-centers/the-three-logistics/), Riverside, CA | "$0.25 per unit received for individual unit shipments No setup fees." and "$2.20 Per Unit 2A-Service: Label, Bag/Box" and "$2.65 Per Unit 2B-Service: Label, Bubble Wrap." |
 | [ASTORAGEHUB](/prep-centers/astorage/), Riverside, CA | "$1 / unit labeling (includes visual inspection and reporting)." |
-| [A&M Prep Services](/prep-centers/a-m-prep-services/), South Gate, CA | "$1.25 per unit Service Includes Receiving" and "$0.50 per unit This service is for items that do not r". Both are cut off. |
-| [Shipo](/prep-centers/shipo/), Wilmington, DE | "$0.50 / item Amazon FBA prep per unit (label, poly b". Cut off after "poly b". |
-| [Urva Prep Center](/prep-centers/urva-prep-center/), Newark, DE | "$0.55 per unit for Wholesale & Private Label" and "$1.50 per unit for Online Arbitrage, including FNSKU". A separate fragment says "A $300 monthly minimum applies". |
-| [Dollan Prep Center](/prep-centers/dollan-prep-center/), Newark, DE | The pricing fragment starts "$0.30 per unit All-In-One Services From" and does not finish. A minimum fragment says they are "onboarding clients with a minimum volume of 400 units per month." |
+| [A&M Prep Services](/prep-centers/a-m-prep-services/), South Gate, CA | "$1.25 per unit Service Includes Receiving Our Receiving team is responsible for verifying the accuracy of all inbound shipments." and "$0.50 per unit This service is for items that do not require any labels to be attached to the physical product but, do require packing or…" |
+| [Shipo](/prep-centers/shipo/), Wilmington, DE | "$0.50 / item Amazon FBA prep per unit (label, poly bag, bundle)". |
+| [Urva Prep Center](/prep-centers/urva-prep-center/), Newark, DE | "$0.55 per unit for Wholesale & Private Label and $1.50 per unit for Online Arbitrage, including FNSKU labeling and polybagging." A separate fragment says "A $300 monthly minimum applies". |
+| [Dollan Prep Center](/prep-centers/dollan-prep-center/), Newark, DE | The pricing fragment is "$0.30 per unit All-In-One Services". A minimum fragment says they are "onboarding clients with a minimum volume of 400 units per month." |
 | [Number One Prep](/prep-centers/number-one-prep/), Doral, FL | "$0.50/Unit Prep & Ship to Amazon FBA" and "$2.00/Unit Inspection". A setup fragment says they do not charge a setup fee, monthly fee, or subscription fee. |
 | [FR-Logistics](/prep-centers/fr-logistics/), Doral, FL | "$1.00/unit (1-50 units)" and "$0.60/unit (1,001-5,000 units)". |
-| [Ship Velocity](/prep-centers/ship-velocity/), Doral, FL | "$0.50 per unit for FNSKU labeling,". A minimum fragment includes "no minimums". |
+| [Ship Velocity](/prep-centers/ship-velocity/), Doral, FL | "$0.50 per unit for FNSKU labeling, $0.30–$0.75 for poly-bagging and $0.50–$1.50 for bundling, plus receiving and outbound freight." A minimum fragment includes "no minimums". |
 | [SellerShipping](/prep-centers/sellershipping/), Little Falls, NJ | "$0.65 / item 100-250 items", "$0.60 / item 250+ items", and "$0.55 / item". Also "No Monthly Minimums". |
-| [Price Point Prep](/prep-centers/price-point-prep/), Garland, TX | "$0.75 Per Unit! No Setup Fees" and "No Minimums". |
-| [Honeybee Fulfillment](/prep-centers/honeybee-fulfillment/), Plano, TX | "$ 1 /unit All-in prep: FNSKU labeling, polybag, b" which is cut off. Also "No minimums" and a setup fragment that includes "$0 setup fee". |
+| [Price Point Prep](/prep-centers/price-point-prep/), Garland, TX | "$0.75 Per Unit!" A setup fragment says "No Setup Fees." Also "No Minimums". |
+| [Honeybee Fulfillment](/prep-centers/honeybee-fulfillment/), Plano, TX | "$ 1 /unit All-in prep: FNSKU labeling, polybag, bubble-wrap, bundle, case pack, palletize." Also "No minimums" and a setup fragment that includes "$0 setup fee". |
 
-Read those as evidence that published numbers disagree about what "a unit" includes. FBAZoom’s $0.20 line is a label. The Three Logistics’ $2.20 line is label plus bag or box. Honeybee’s fragment says the dollar includes labeling and a poly bag, and then the sentence stops. Urva’s wholesale line and arbitrage line are a dollar apart on the same site, and the $300 monthly minimum sits beside them. Dollan’s "$0.30" fragment says "From" and does not finish, while another fragment sets a 400-unit onboarding floor. Averaging this table would be a nonsense number. That is why this directory does not have one.
+Read those as evidence that published numbers disagree about what "a unit" includes. FBAZoom’s $0.20 line is a label. The Three Logistics’ $2.20 line is label plus bag or box. Honeybee’s fragment says the dollar includes labeling, a poly bag, bubble-wrap, bundle, case pack, and palletize. Urva’s wholesale line and arbitrage line are a dollar apart on the same site, and the $300 monthly minimum sits beside them. Dollan’s pricing fragment is "$0.30 per unit All-In-One Services," and another fragment sets a 400-unit onboarding floor. Averaging this table would be a nonsense number. That is why this directory does not have one.
 
 Centers whose sites mention FBA prep are collected on [the FBA prep service page](/services/fba-prep/). Open a listing, read the fragment, then ask for the card that matches your unit, your volume, and your packaging.
 

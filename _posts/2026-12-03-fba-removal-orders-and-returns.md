@@ -18,7 +18,7 @@ faqs:
   - q: "How many prep centers mention returns or removals?"
     a: "254 of 440 listings have the returns-and-removals flag. The flag means the center's site mentioned that work. A blank flag means we did not find a mention. It is not proof the center refuses removals, and it is not proof they inspect, relabel, or dispose of units."
   - q: "What does a removal cost?"
-    a: "This article does not publish an Amazon removal fee. The seller-facing help for removal orders sits in Seller Central. A few prep-center sites had a per-unit fragment that uses the word removal or returns. Those fragments are quoted below, and several of them are cut off."
+    a: "This article does not publish an Amazon removal fee. The seller-facing help for removal orders sits in Seller Central. A few prep-center sites had a per-unit fragment that uses the word removal or returns. Those fragments are quoted below, and some of the saved lines still end mid-phrase or with an ellipsis."
   - q: "If I send a removal back to FBA, does it skip prep?"
     a: "No. Units that go back to a US fulfillment center still need the barcode, bag, set, and carton rules in the prep-requirements article. Amazon's US prep and item-labeling service ended January 1, 2026."
 ---
@@ -45,13 +45,13 @@ Until those answers are in an email, a "returns" badge is a mention, not a scope
 
 ## The fragments that actually say removal or returns
 
-These are verbatim pieces of the site, often cut off. They are not quotes we negotiated, and they are not Amazon's fees.
+These are verbatim pieces of the site. They are not quotes we negotiated, and they are not Amazon's fees.
 
 [Shipux](/prep-centers/shipux/) in Downers Grove, Illinois, checked November 24, 2026, has a pricing fragment that includes "$2.50/item FBA Removal Orders from" and then stops. A different fragment on the same listing is "$1.50/item Online Arbitrage (50–500 items)." The removal line does not finish, so it is not a tariff you can put in a spreadsheet. The Illinois article explains why another fragment on that listing, the one that looks like a minimum, reads like a scraped comparison rather than a policy. See [Best FBA prep centers in Illinois](/blog/best-fba-prep-centers-in-illinois/).
 
-[Dispatch Fulfillment](/prep-centers/dispatch-fulfillment/) in Vandergrift, Pennsylvania, checked December 2, 2026, has "$0.50 per item for Amazon removal (standard size)" and a note that pricing varies by complexity. A third fragment is "$0.65 per unit with a max price of" and cuts off. "Standard size" is their phrase. It does not define itself in the text we saved. The Pennsylvania article is [Best FBA prep centers in Pennsylvania](/blog/best-fba-prep-centers-in-pennsylvania/).
+[Dispatch Fulfillment](/prep-centers/dispatch-fulfillment/) in Vandergrift, Pennsylvania, checked December 2, 2026, has "$0.50 per item for Amazon removal (standard size)" and a note that pricing varies by complexity. A third fragment is "$0.65 per unit with a max price…" "Standard size" is their phrase. It does not define itself in the text we saved. The Pennsylvania article is [Best FBA prep centers in Pennsylvania](/blog/best-fba-prep-centers-in-pennsylvania/).
 
-[Hardway Enterprises](/prep-centers/hardway-enterprises/) in Homer Glen, Illinois, checked November 24, 2026, places "$0.85 / unit" next to the words "Returns Processing" in a line that is cut off, and "$0.50 / unit" next to a cut-off returns quote. We are not publishing $0.85 as their returns rate. The sentence did not end.
+[Hardway Enterprises](/prep-centers/hardway-enterprises/) in Homer Glen, Illinois, checked November 24, 2026, places "$0.85 / unit" next to the words "Returns Processing" in a line that continues "Receive, inspect, and restock or dispose of customer returns — with full visibility in…" and still ends with an ellipsis, and "$0.50 / unit Get a returns quote → ✂ Pick & Pack Same-day pick, pack, and ship across every sales channel with real-time tracking." We are not publishing $0.85 as their returns rate.
 
 Other listings mention returns without a usable price. [Price Point Prep](/prep-centers/price-point-prep/) in Garland does **not** have the returns flag. Its saved mentions are FBA, FBM, kitting, and storage. That is a useful negative example: a DFW prep center can be a real listing and still not be a removal destination in our data. The metro page is [FBA prep centers and 3PLs in Dallas–Fort Worth](/blog/fba-prep-centers-dallas-fort-worth/).
 
@@ -67,7 +67,7 @@ Amazon will ask where the inventory should go. Use a center that publishes a cit
 
 Illinois is a concrete example. Nine of the 14 centers with a city mention returns or removals, and the only removal fragment we quoted there is Shipux in Downers Grove. Chicago itself is not a saved own-site city. Do not address a removal to "Chicago" because a directory row used that word. Pennsylvania is the other example we quoted: Dispatch Fulfillment publishes Vandergrift, which is western Pennsylvania, not Philadelphia. The city on the listing is the city you verify.
 
-If the center replies with a price, ask which of the questions above it covers. A per-unit removal line that stops mid-sentence has not told you whether inspection, a new label, or a trip back to FBA is included.
+If the center replies with a price, ask which of the questions above it covers. A per-unit removal line that ends mid-phrase has not told you whether inspection, a new label, or a trip back to FBA is included.
 
 ## How to pick a center for this job
 

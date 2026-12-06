@@ -65,11 +65,11 @@ Returns matter on this list because two of the fragments below use the words. Th
 
 Five of the 14 have a unit-pricing fragment, and five have a minimum fragment. They are not the same five in every case. Fragments are incomplete sentences. Examples from pages checked November 24, 2026:
 
-- [Sprout](/prep-centers/sprout/) in Pekin: "$0.75/unit FNSKU labeling" and "$0.65/unit FNSKU labeling," both cut off after "inspection." Two label lines on one site are a reason to ask which volume each one applies to, not a reason to average them.
+- [Sprout](/prep-centers/sprout/) in Pekin: "$0.75/unit FNSKU labeling Receiving, inspection, quality control Prep turnaround time of 72 hours Outbound shipment creation Custom portal…" and "$0.65/unit FNSKU labeling Receiving, inspection, quality control Prep turnaround time of 48 hours Outbound shipment creation Custom portal…" Two label lines on one site are a reason to ask which volume each one applies to, not a reason to average them.
 - [Shipux](/prep-centers/shipux/) in Downers Grove: "$0.65 per item" next to storage wording, "$2.50/item FBA Removal Orders from" which stops there, and "$1.50/item Online Arbitrage (50–500 items)." The removal line is a fragment about removals, not a finished removal tariff. The minimum fragment on the same listing looks like a scraped comparison table, not a single Shipux policy sentence. Do not read "200 orders/month" out of that scrape as their rule until they confirm it.
-- [Hardway Enterprises](/prep-centers/hardway-enterprises/) in Homer Glen: "$0.75/unit at 1,000+" and a cut-off line that places "$0.85 / unit" next to the words "Returns Processing." Ask which service the 85 cents is for.
+- [Hardway Enterprises](/prep-centers/hardway-enterprises/) in Homer Glen: "$0.75/unit at 1,000+" and "$0.85 / unit View FBA prep → 🔄 Returns Processing Receive, inspect, and restock or dispose of customer returns — with full visibility in…" Ask which service the 85 cents is for. The saved line still ends with an ellipsis.
 - [LuckyPrep](/prep-centers/luckyprep/) in Vernon Hills: "$0.27 per unit" and "$1.58 per unit," both with a footnote marker still attached and no service named in the text we saved.
-- [PrepFort](/prep-centers/prepfort/) in Aurora: "$0.65/unit," "$0.95/unit," and "$1.25/unit," each followed by a cut-off "(+".
+- [PrepFort](/prep-centers/prepfort/) in Aurora: "$0.65/unit)," "$0.95/unit)," and "$1.25/unit)."
 - [DM Prep](/prep-centers/dm-prep/) in Libertyville has no unit-price fragment saved. The minimum fragment includes "no setup fees or monthly minimums."
 
 Do not average these. [What FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/) is why a single Illinois "per unit" number would be fake.

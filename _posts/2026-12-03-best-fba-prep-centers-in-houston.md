@@ -56,7 +56,7 @@ Public pages were checked November 24, 2026 or December 2, 2026. A saved line is
 
 - PrepFlow Prime saved "$0.10 per unit" with no service named in the fragment, and a minimum fragment that includes "No minimums". Ten cents with no job attached is not an FBA prep rate.
 - Prep Prime in Stafford saved "$ 0.20 per unit Prep to mail out (polybag or box)" and a separate "$0.10 per unit" next to weekly invoices. A photo line, "$5 per product", is in the same scrape. The minimum fragment includes "No onboarding fees" and "No monthly minimums". The $0.20 line is mail-out prep in the fragment, not a labeled FBA rate.
-- Prep Service Texas in Cypress, checked December 2, 2026, saved "$2.50 per unit" and "$0.75 per unit (FNSKU label)" and "$0.75 per unit (label)", each beside language about an estimate for small and light items, and each cut off. The minimum fragment is the question "Is there a monthly minimum order requirement" with no answer saved.
+- Prep Service Texas in Cypress, checked December 2, 2026, saved "$2.50 per unit Estimate for small & light items under 1 lb.," "$0.75 per unit (FNSKU label)," and "$0.75 per unit (label)." The minimum fragment is the question "Is there a monthly minimum order requirement" with no answer saved.
 - Global Partner Warehouse in Katy saved "$0.66 per unit" and "$0.13 per unit" next to bundling language ("Bundling, per bundle"). Those are different lines.
 - Beta Prep Center Texas in Rosenberg saved "$0.55 per item", "$0.20 per unit on average", and "$0.61 per unit". "On average" in a scrape is not a rate card.
 

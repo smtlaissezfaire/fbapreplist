@@ -77,9 +77,9 @@ Eleven listings, nine with a city: Newark 5, Wilmington 2, and one each in Claym
 
 A few Delaware sites publish pricing fragments that show the spread, still as fragments from November 24, 2026, not as quotes:
 
-- [Shipo](/prep-centers/shipo/) in Wilmington: "$0.50 / item Amazon FBA prep per unit (label, poly b" and the sentence cuts off.
-- [Urva Prep Center](/prep-centers/urva-prep-center/) in Newark: "$0.55 per unit for Wholesale & Private Label" and "$1.50 per unit for Online Arbitrage, including FNSKU", plus a fragment that a $300 monthly minimum applies.
-- [Dollan Prep Center](/prep-centers/dollan-prep-center/) in Newark: a minimum fragment about onboarding clients at 400 units per month, and a pricing fragment that starts "$0.30 per unit" and says "From" without finishing the sentence.
+- [Shipo](/prep-centers/shipo/) in Wilmington: "$0.50 / item Amazon FBA prep per unit (label, poly bag, bundle)."
+- [Urva Prep Center](/prep-centers/urva-prep-center/) in Newark: "$0.55 per unit for Wholesale & Private Label and $1.50 per unit for Online Arbitrage, including FNSKU labeling and polybagging," plus a fragment that a $300 monthly minimum applies.
+- [Dollan Prep Center](/prep-centers/dollan-prep-center/) in Newark: a minimum fragment about onboarding clients at 400 units per month, and a pricing fragment "$0.30 per unit All-In-One Services."
 - [Smart Prep Center](/prep-centers/smart-prep-center/) in Newark: a fragment that includes "$1.20 per unit Wholesale & Private Label for FBA" and another that includes the words "No minimums."
 
 FBA Prep Finder’s June 2026 index reported higher median entry rates in tax-free states than elsewhere, in their 44-center set, and told readers the pattern was observational. Hold that next to these fragments. A Delaware address is not automatically a cheaper prep fee. Compare the card. The cost guide is [what FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/).
@@ -95,7 +95,7 @@ Ten listings, and only four with a city on the center’s site. Six are director
 
 Three directory leads also say Nashua: Instant Fulfillment, One Stop Prep, and Northeast Prep Solutions. They are not American Warehouse, and they are not a second Nashua building we confirmed. Prepare Less is a Hampton directory lead. Ultimate Prep Center is a Milford directory lead. Prime Zero Prep has no city in the directory text we saved. Counting those six with the four would turn "ten New Hampshire warehouses" into the same mistake as Montana’s 48.
 
-Heroic Prep is the only one of the four with a pricing fragment. One cut-off ladder is not a New Hampshire rate.
+Heroic Prep is the only one of the four with a pricing fragment. One volume ladder is not a New Hampshire rate.
 
 ## Alaska
 

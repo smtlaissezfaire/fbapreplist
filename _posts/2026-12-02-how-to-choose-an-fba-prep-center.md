@@ -59,16 +59,16 @@ Ask for the price of each of these, even if the answer is "included" or "we donâ
 - A minimum: per shipment, per month, or per invoice.
 - What they charge to fix their own mistake, and what they charge to fix yours.
 
-The per-unit number on a homepage is not this list. [What FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/) is the longer version. In this directory, 185 centers had a unit-pricing fragment, 166 had a minimum fragment, and 106 had a setup-fee fragment. Those are incomplete sentences copied from the site. A fragment can be a real rate, a question in an FAQ, or a line that got cut off mid-word. Open the listing and read it before you compare two centers.
+The per-unit number on a homepage is not this list. [What FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/) is the longer version. In this directory, 185 centers had a unit-pricing fragment, 166 had a minimum fragment, and 106 had a setup-fee fragment. Those are verbatim fragments copied from the site. A fragment can be a real rate, a question in an FAQ, or a short phrase that is not a full rate card. Open the listing and read it before you compare two centers.
 
 A few listings where the fragment is specific enough to start a conversation, still as a fragment from November 24, 2026:
 
-- [3PLCity](/prep-centers/3plcity/) in Gardena, California: "$2 per unit, with no setup fee, no monthly minimum," and a separate fragment that says "No minimums."
+- [3PLCity](/prep-centers/3plcity/) in Gardena, California: "$2 per unit, with no setup fee, no monthly minimum and no long-term contract," and a separate fragment that says "No minimums."
 - [FBAZoom](/prep-centers/fbazoom/) in San Diego: separate fragments for "$ 0.35 / unit Applied to any unit handled for prep" and "$ 0.20 / unit Print & Apply one FNSKU to one product," plus "No minimums."
-- [Shipo](/prep-centers/shipo/) in Wilmington, Delaware: "$0.50 / item Amazon FBA prep per unit (label, poly b" which is cut off, and another fragment that includes the words "No setup fee, no minimum, no contract."
+- [Shipo](/prep-centers/shipo/) in Wilmington, Delaware: "$0.50 / item Amazon FBA prep per unit (label, poly bag, bundle)," and another fragment that includes the words "No setup fee, no minimum, no contract."
 - [SellerShipping](/prep-centers/sellershipping/) in Little Falls, New Jersey: tier fragments at "$0.65 / item 100-250 items," "$0.60 / item 250+ items," and "$0.55 / item," plus "No Monthly Minimums" and "No Set Up Fees."
-- [Price Point Prep](/prep-centers/price-point-prep/) in Garland, Texas: "$0.75 Per Unit! No Setup Fees" and "No Minimums."
-- [Urva Prep Center](/prep-centers/urva-prep-center/) in Newark, Delaware: "$0.55 per unit for Wholesale & Private Label" and "$1.50 per unit for Online Arbitrage, including FNSKU," alongside a fragment that says "A $300 monthly minimum applies." That pair is the point of the checklist. A low unit line and a monthly floor can be on the same site.
+- [Price Point Prep](/prep-centers/price-point-prep/) in Garland, Texas: "$0.75 Per Unit!" A setup fragment says "No Setup Fees." Also "No Minimums."
+- [Urva Prep Center](/prep-centers/urva-prep-center/) in Newark, Delaware: "$0.55 per unit for Wholesale & Private Label and $1.50 per unit for Online Arbitrage, including FNSKU labeling and polybagging," alongside a fragment that says "A $300 monthly minimum applies." That pair is the point of the checklist. A low unit line and a monthly floor can be on the same site.
 
 Get the full card in writing against your SKUs. Do not hire from the fragment.
 

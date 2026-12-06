@@ -76,8 +76,8 @@ Import mentions are more common on the Houston side of the Texas article, which 
 
 Four of the eight have a unit-pricing fragment. Six have a minimum fragment.
 
-- [Price Point Prep](/prep-centers/price-point-prep/) in Garland, checked November 24, 2026: "$0.75 Per Unit! No Setup Fees" and "No Minimums." A separate fragment is "$0.25 per unit" next to the words "Detailed Photos." The photo line is not the prep line.
-- [Honeybee Fulfillment](/prep-centers/honeybee-fulfillment/) in Plano, checked November 24, 2026: "$ 1 /unit All-in prep: FNSKU labeling, polybag, b" and the sentence stops. Also "No minimums." Ask what "all-in" excludes, because the sentence did not finish.
+- [Price Point Prep](/prep-centers/price-point-prep/) in Garland, checked November 24, 2026: "$0.75 Per Unit!" A setup fragment says "No Setup Fees." Also "No Minimums." A separate fragment is "$0.25 per unit Detailed Photos (Damage/Ungating)." The photo line is not the prep line.
+- [Honeybee Fulfillment](/prep-centers/honeybee-fulfillment/) in Plano, checked November 24, 2026: "$ 1 /unit All-in prep: FNSKU labeling, polybag, bubble-wrap, bundle, case pack, palletize." Also "No minimums." Ask what "all-in" excludes.
 - [Marketplace Prep](/prep-centers/marketplace-prep/) in Fort Worth, checked November 24, 2026: "$0.75 per unit depending on monthly volume," plus fragments at "$1.50/unit" and "$1.25/unit" tied to monthly bands. The bands are why one DFW average would be fake.
 - [Orderfy](/prep-centers/orderfy/) in Garland, checked December 2, 2026: a bare "$3.00 per unit" and "$0.38 per unit" next to carton-scan wording. Neither fragment names FBA prep as the service. Do not repeat $0.38 or $3.00 as the FBA rate until Orderfy says what each one buys.
 - [Our Serviceworks](/prep-centers/our-serviceworks/) in Carrollton has no unit-price fragment. The minimum fragment says space "can be costly, starting at a bare minimum of $750 per month, depending on location." That is a sentence about storage cost in general. It is not a confirmed Carrollton minimum order. Ask them.
