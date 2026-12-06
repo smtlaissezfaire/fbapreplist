@@ -762,6 +762,22 @@ module FBAPrepList
       end
     end
 
+    # Keep excerpts verbatim from the CSV, but if a length cap is applied,
+    # break on a word boundary and add an ellipsis instead of cutting mid-word.
+    EXCERPT_MAX_LENGTH = 180
+
+    def tidy_excerpt(text)
+      t = text.to_s.gsub(/\s+/, " ").strip
+      return t if t.empty? || t.length <= EXCERPT_MAX_LENGTH
+      cut = t[0, EXCERPT_MAX_LENGTH]
+      if t[EXCERPT_MAX_LENGTH] && t[EXCERPT_MAX_LENGTH] !~ /\s/ && cut.include?(" ")
+        cut = cut.sub(/\s+\S*\z/, "")
+      end
+      cut = cut.sub(/[.,;:\s]+\z/, "")
+      return t if cut.empty?
+      cut.end_with?("…", "...") ? cut : "#{cut}…"
+    end
+
     def excerpts_for(row)
       EXCERPT_FIELDS.flat_map do |text_key, url_key, label|
         raw = present(row[text_key])
@@ -769,7 +785,7 @@ module FBAPrepList
         source = http_url(row[url_key])
         parts = raw.split(" ; ").map(&:strip).reject(&:empty?)
         parts = [raw] if parts.empty?
-        parts.map { |part| { "label" => label, "text" => part, "source_url" => source } }
+        parts.map { |part| { "label" => label, "text" => tidy_excerpt(part), "source_url" => source } }
       end
     end
 
