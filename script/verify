@@ -116,13 +116,31 @@ end
 
 SELLER_REVIEWS_BY_ID = load_seller_reviews_by_id
 
+def format_rating_number(value)
+  rounded = value.round(1)
+  whole = rounded.to_i
+  if (rounded - whole).abs < 0.001
+    whole.to_s
+  else
+    format("%.1f", rounded)
+  end
+end
+
 def seller_rating_label(reviews)
   return nil if reviews.empty?
   average = reviews.sum { |review| Float(review["rating"]) } / reviews.size
-  rounded = average.round(1)
-  display = (rounded - rounded.to_i).abs < 0.001 ? rounded.to_i.to_s : format("%.1f", rounded)
+  display = format_rating_number(average)
   noun = reviews.size == 1 ? "seller review" : "seller reviews"
   "#{display} (#{reviews.size} #{noun})"
+end
+
+def google_rating_label(display, count)
+  if count
+    noun = count == 1 ? "Google review" : "Google reviews"
+    "#{display} (#{count} #{noun})"
+  else
+    "#{display} Google reviews"
+  end
 end
 
 def walk_ld(node, relative, allow_seller_reviews: false)
@@ -654,26 +672,53 @@ fail "Privacy page missing analytics disclosure" unless privacy.file? && read(pr
 fail "Privacy page missing review form disclosure" unless privacy.file? && read(privacy).include?("review form") && read(privacy).include?("not published")
 
 GOOGLE_RATING_COLUMNS = %w[id name match_status google_name google_address rating rating_count checked_on].freeze
-GOOGLE_RATING_ROWS = [
-  ["1", "Fulfyld", "matched", "Fulfyld", "511 6th St, Madison, AL 35756, USA", "4.2", "30", "2026-12-02"],
-  ["3", "AZ Prep Center", "matched", "AZ Prep Center", "2123 S Priest Dr Ste 209, Tempe, AZ 85282, USA", "5", "4", "2026-12-02"],
-  ["4", "CBO Solutions", "matched", "Custom BackOffice Solutions", "6050 S Country Club Rd #180, Tucson, AZ 85706, USA", "4.9", "19", "2026-12-02"],
-  ["5", "3PLCity", "matched", "3PLCITY", "1614 W Rosecrans Ave, Gardena, CA 90249, USA", "4.9", "22", "2026-12-02"]
-].freeze
-GOOGLE_RATING_LABELS = {
-  "prep-centers/fulfyld/index.html" => "4.2 (30 Google reviews)",
-  "prep-centers/az-prep-center/index.html" => "5 (4 Google reviews)",
-  "prep-centers/cbo-solutions/index.html" => "4.9 (19 Google reviews)",
-  "prep-centers/3plcity/index.html" => "4.9 (22 Google reviews)"
-}.freeze
 
+# google_ratings.csv is the source of truth, the same file the site reads.
+# A row is shown only when match_status is matched and the rating is 1-5.
 ratings_path = ROOT.join("_data/google_ratings.csv")
 fail "google_ratings.csv missing" unless ratings_path.file?
+GOOGLE_RATINGS_BY_ID = {}
 if ratings_path.file?
   rating_table = CSV.read(ratings_path, headers: true, encoding: "bom|utf-8")
   fail "google_ratings.csv columns" unless rating_table.headers == GOOGLE_RATING_COLUMNS
-  actual_rows = rating_table.map { |row| GOOGLE_RATING_COLUMNS.map { |column| row[column].to_s } }
-  fail "google_ratings.csv rows do not match the verified ratings" unless actual_rows == GOOGLE_RATING_ROWS
+  centers_by_id = rows.to_h { |row| [row["id"].to_s, row] }
+  seen_rating_ids = {}
+  rating_table.each_with_index do |row, index|
+    line = index + 2
+    id = row["id"].to_s.strip
+    if id.empty?
+      fail "google_ratings.csv line #{line} is missing an id"
+      next
+    end
+    if seen_rating_ids[id]
+      fail "google_ratings.csv duplicate id #{id}"
+      next
+    end
+    seen_rating_ids[id] = true
+    center = centers_by_id[id]
+    unless center
+      fail "google_ratings.csv id #{id} does not match a center"
+      next
+    end
+    file_name = row["name"].to_s.strip
+    if !file_name.empty? && file_name != center["name"]
+      fail "google_ratings.csv id #{id} name #{file_name.inspect} does not match #{center['name'].inspect}"
+    end
+    next unless row["match_status"].to_s.strip == "matched"
+    text = row["rating"].to_s.strip
+    unless text.match?(/\A\d+(?:\.\d+)?\z/)
+      fail "google_ratings.csv line #{line} is matched but has no rating from 1 to 5"
+      next
+    end
+    value = Float(text)
+    unless value.finite? && value >= 1 && value <= 5
+      fail "google_ratings.csv line #{line} is matched but has no rating from 1 to 5"
+      next
+    end
+    count_text = row["rating_count"].to_s.strip
+    count = count_text.match?(/\A\d+\z/) ? count_text.to_i : nil
+    GOOGLE_RATINGS_BY_ID[id] = google_rating_label(format_rating_number(value), count)
+  end
 end
 
 reviews_path = ROOT.join("_data/reviews.csv")
@@ -683,26 +728,25 @@ if reviews_path.file?
   fail "reviews.csv columns" unless review_header == %w[center_id rating title body reviewer date]
 end
 
-fail "Home Google rating count" unless home.scan('class="rating rating-google"').size == GOOGLE_RATING_LABELS.size
+fail "Home Google rating count" unless home.scan('class="rating rating-google"').size == GOOGLE_RATINGS_BY_ID.size
 home_ld = home.scan(%r{<script type="application/ld\+json">(.*?)</script>}m).flatten.join
 fail "Home JSON-LD includes a Google rating" if home_ld.include?("Google review") || home_ld.include?("aggregateRating")
-GOOGLE_RATING_LABELS.each_value do |label|
+GOOGLE_RATINGS_BY_ID.each_value do |label|
   fail "Home missing Google rating #{label}" unless home.include?(label)
 end
 
-{
-  "fba-prep-centers/alabama/index.html" => ["4.2 (30 Google reviews)"],
-  "fba-prep-centers/arizona/index.html" => ["5 (4 Google reviews)", "4.9 (19 Google reviews)"],
-  "fba-prep-centers/california/index.html" => ["4.9 (22 Google reviews)"]
-}.each do |relative, labels|
+state_codes.each do |code|
+  name = STATES[code] || code
+  relative = "fba-prep-centers/#{slugify(name)}/index.html"
   page = SITE.join(relative)
   fail "Missing #{relative}" unless page.file?
   next unless page.file?
   body = read(page)
+  labels = rows.select { |row| row["state_for_filtering"] == code }.filter_map { |row| GOOGLE_RATINGS_BY_ID[row["id"].to_s] }
+  fail "#{name} list Google rating count" unless body.scan('class="rating rating-google"').size == labels.size
   labels.each { |label| fail "#{relative} missing #{label}" unless body.include?(label) }
+  fail "#{name} list shows a Google rating" if labels.empty? && (body.include?("Google review") || body.include?("rating-google"))
 end
-delaware = SITE.join("fba-prep-centers/delaware/index.html")
-fail "Delaware list shows a Google rating" if delaware.file? && read(delaware).include?("Google review")
 
 center_pages.each do |file|
   body = read(file)
@@ -714,7 +758,7 @@ center_pages.each do |file|
   fail "Missing review form on #{relative}" unless body.include?("Leave a review") && body.include?('id="review-form"') && body.include?('name="_gotcha"') && body.include?('name="type" value="review"') && body.include?('name="email"') && body.include?("Thank you. Reviews are checked before they appear.") && body.include?("https://formspree.io/f/xeagvnrb")
   ld = body.scan(%r{<script type="application/ld\+json">(.*?)</script>}m).flatten.join("\n")
   fail "Google rating copied into JSON-LD on #{relative}" if ld.include?("Google review")
-  label = GOOGLE_RATING_LABELS[relative]
+  label = GOOGLE_RATINGS_BY_ID[id]
   if label
     fail "#{relative} missing Google rating" unless body.include?(label) && body.scan('class="rating rating-google"').size == 1
   else
