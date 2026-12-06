@@ -37,7 +37,7 @@ A 3PL, in the way sellers use the word, receives someone else's goods and ships 
 
 **Los Angeles, 3:** [7SeaCorp](/prep-centers/7seacorp/), [SHIPIT Logistics](/prep-centers/shipit-logistics/), and [Westfield Prep Center](/prep-centers/westfield-prep-center/).
 
-**Cities with more than one, still not "Los Angeles" on the listing:** Riverside has four: [ARDI Express](/prep-centers/ardi-express/), [ASTORAGE](/prep-centers/astorage/), [E-Comm Fulfillment 3PL](/prep-centers/e-comm-fulfillment-3pl/), and [The Three Logistics](/prep-centers/the-three-logistics/). Chatsworth, Ontario, Santa Fe Springs, and South Gate have two each. Riverside is the largest city in the California data. It is an Inland Empire city. Treating it as Los Angeles will put a driver in the wrong county.
+**Cities with more than one, still not "Los Angeles" on the listing:** Riverside has four: [ARDI Express](/prep-centers/ardi-express/), [ASTORAGEHUB](/prep-centers/astorage/), [E-Comm Fulfillment 3PL](/prep-centers/e-comm-fulfillment-3pl/), and [The Three Logistics](/prep-centers/the-three-logistics/). Chatsworth, Ontario, Santa Fe Springs, and South Gate have two each. Riverside is the largest city in the California data. It is an Inland Empire city. Treating it as Los Angeles will put a driver in the wrong county.
 
 The belt used here is the same one as the California article. It includes the LA basin and the harbor cities, Vernon, the San Fernando and Santa Clarita valleys, Palmdale, the Orange County cities on this list (Anaheim and Brea), the Inland Empire cities (Riverside, Moreno Valley, Ontario, Fontana, Jurupa Valley, Rancho Cucamonga), and the edge cities Simi Valley, Thousand Oaks, Temecula, and Valencia. That is **34** of the 41 California centers that publish a city. Left out on purpose: San Diego (2), Oceanside, San Francisco, Gilroy, Stockton, and Cutler. Temecula, Palmdale, Santa Clarita, Thousand Oaks, and Simi Valley are the edge of the belt, not downtown.
 
@@ -51,7 +51,7 @@ Storage: all 34. That means the word appeared. It does not mean 34 buildings hav
 
 Thirty import mentions are the Southern California fact. The ports are here, and a website that says import is not a broker. Who files the entry is a question for your forwarder. The national list is [international and import prep](/services/international-import/). How to read the flag is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
 
-Fifteen of the 34 have a unit-pricing fragment and 10 have a minimum fragment. The California article quotes 3PLCity, FBAZoom, The Three Logistics, ASTORAGE, and A&M Prep Services as fragments, including lines that cut off mid-sentence. Do not average them. The cost guide is [what FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/).
+Fifteen of the 34 have a unit-pricing fragment and 10 have a minimum fragment. The California article quotes 3PLCity, FBAZoom, The Three Logistics, ASTORAGEHUB, and A&M Prep Services as fragments, including lines that cut off mid-sentence. Do not average them. The cost guide is [what FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/).
 
 ## Directory-only names that sound like Los Angeles
 
@@ -85,7 +85,7 @@ Sorted by city, then name. "Yes" means a fragment was saved, not that we called 
 | [Neo Logistics](/prep-centers/neo-logistics/) | Pico Rivera | FBA, FBM, returns, kitting, storage, import | Yes | No |
 | [TPFS](/prep-centers/tpfs/) | Rancho Cucamonga | FBA, FBM, returns, kitting, storage, import | No | No |
 | [ARDI Express](/prep-centers/ardi-express/) | Riverside | FBA, FBM, kitting, storage, import | Yes | No |
-| [ASTORAGE](/prep-centers/astorage/) | Riverside | FBA, FBM, TikTok, returns, kitting, storage, import | Yes | No |
+| [ASTORAGEHUB](/prep-centers/astorage/) | Riverside | FBA, FBM, TikTok, returns, kitting, storage, import | Yes | No |
 | [E-Comm Fulfillment 3PL](/prep-centers/e-comm-fulfillment-3pl/) | Riverside | FBA, FBM, TikTok, returns, kitting, storage, import | No | No |
 | [The Three Logistics](/prep-centers/the-three-logistics/) | Riverside | FBA, FBM, returns, kitting, storage, import | Yes | No |
 | [SVO Enterprises](/prep-centers/svo-enterprises/) | Santa Clarita | FBA, FBM, TikTok, returns, kitting, storage, import | No | No |

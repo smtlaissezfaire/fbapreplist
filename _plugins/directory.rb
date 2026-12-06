@@ -90,6 +90,11 @@ module FBAPrepList
     ["turnaround_excerpt", "turnaround_source_url", "Turnaround"]
   ].freeze
 
+  # Keep a published URL when a display name is corrected.
+  SLUG_OVERRIDES = {
+    "11" => "astorage" # ASTORAGEHUB, previously listed as ASTORAGE
+  }.freeze
+
   MIN_SERVICE_COUNT = 5
   EMAIL_RE = /\A[A-Z0-9._%+\-]+@[A-Z0-9.\-]+\.[A-Z]{2,}\z/i
   # Website-builder defaults such as info@mysite.com. Not a published contact.
@@ -256,7 +261,7 @@ module FBAPrepList
     def assign_slugs(centers)
       used = {}
       centers.each do |center|
-        base = slugify(center["name"])
+        base = SLUG_OVERRIDES[center["id"]] || slugify(center["name"])
         base = "center" if base.empty?
         slug = base
         if used[slug] && center["state_code"]

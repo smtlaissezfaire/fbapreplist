@@ -80,7 +80,7 @@ These are fragments, linked to the listing, not confirmed quotes:
 | [3PLCity](/prep-centers/3plcity/), Gardena, CA | "$2 per unit, with no setup fee, no monthly minimum." Also "No minimums." |
 | [FBAZoom](/prep-centers/fbazoom/), San Diego | "$ 0.35 / unit Applied to any unit handled for prep" and "$ 0.20 / unit Print & Apply one FNSKU to one product." Also "No minimums." |
 | [The Three Logistics](/prep-centers/the-three-logistics/), Riverside, CA | "$0.25 per unit received for individual unit shipments" and "$2.20 Per Unit 2A-Service: Label, Bag/Box" and "$2.65 Per Unit 2B-Service: Label, Bubble Wrap." |
-| [ASTORAGE](/prep-centers/astorage/), Riverside, CA | "$1 / unit labeling (includes visual inspection an" and then the sentence is cut off. |
+| [ASTORAGEHUB](/prep-centers/astorage/), Riverside, CA | "$1 / unit labeling (includes visual inspection and reporting)." |
 | [A&M Prep Services](/prep-centers/a-m-prep-services/), South Gate, CA | "$1.25 per unit Service Includes Receiving" and "$0.50 per unit This service is for items that do not r". Both are cut off. |
 | [Shipo](/prep-centers/shipo/), Wilmington, DE | "$0.50 / item Amazon FBA prep per unit (label, poly b". Cut off after "poly b". |
 | [Urva Prep Center](/prep-centers/urva-prep-center/), Newark, DE | "$0.55 per unit for Wholesale & Private Label" and "$1.50 per unit for Online Arbitrage, including FNSKU". A separate fragment says "A $300 monthly minimum applies". |
