@@ -38,7 +38,7 @@ Prep Center IN is a Plainfield directory lead. It is not IDS Fulfillment. It is 
 
 ## Fragments from November 24, 2026
 
-- Pegasus Prep in Fort Wayne saved three different lines: "$0.30 / unit" next to bubble wrap, "$0.50 / unit Bundling, 2 units", and "$0.50 / unit Returns and removals processing". The minimum fragment is the question "Is there a minimum volume" with no answer in the saved text. The bundling line is a kitting scrap, not the FBA rate. See [FBA bundling and kitting](/blog/fba-bundling-and-kitting/).
+- Pegasus Prep in Fort Wayne saved three different lines: "$0.30 / unit Bubble wrap, fragile items," "$0.50 / unit Bundling, 2 units — includes the wrap base +," and "$0.50 / unit Returns and removals processing." The minimum fragment is the question "Is there a minimum volume" with no answer in the saved text. The bundling line is a kitting scrap, not the FBA rate. See [FBA bundling and kitting](/blog/fba-bundling-and-kitting/).
 - Savo Prep Center in Indianapolis saved "$2.00 Per unit Standard prep" and "$1.50 Per unit Standard prep", plus a minimum fragment that includes "$500 monthly minimum" and then "For sellers already s", where the line stops. Two "standard prep" prices and a cut-off minimum are not one number.
 - NOW Fulfillment in Liberty Center saved "$0.80 per unit" with no service named in the fragment, and "No monthly minimums."
 - FBA Indiana Prep saved a volume ladder: "$1.20/unit" for 500 to 1,000 units, "$1.00/unit" for 1,000 to 3,000, and "$0.90/unit" for 3,001 to 5,000. The fragment does not say which service the band prices. The center’s name says FBA. The scrape does not.

@@ -61,12 +61,12 @@ Fourteen listings are under Florida without a US address on the site we checked.
 
 ## Pricing fragments from South Florida sites
 
-17 of the 42 have a unit-pricing fragment. 19 have a minimum fragment. These are copies from the site, often cut off. The examples below are from pages checked November 24, 2026:
+17 of the 42 have a unit-pricing fragment. 19 have a minimum fragment. These are verbatim fragments from the site. The examples below are from pages checked November 24, 2026:
 
 - [Number One Prep](/prep-centers/number-one-prep/) in Doral: "$0.50/Unit Prep & Ship to Amazon FBA" and "$2.00/Unit Inspection." A setup fragment says they do not charge a setup fee, monthly fee, or subscription fee. Inspection and prep are different lines. Ask which units pay which.
 - [FR-Logistics](/prep-centers/fr-logistics/) in Doral: "$1.00/unit (1-50 units)" and "$0.60/unit (1,001-5,000 units)."
-- [Ship Velocity](/prep-centers/ship-velocity/) in Doral: "$0.50 per unit for FNSKU labeling," and a minimum fragment that includes "no minimums."
-- [Marcana 3PL](/prep-centers/marcana-3pl/) in Miami: "$0.35 a unit and standard prep from" (the sentence is cut off) and "$0.70 a unit at volume," plus "no minimum order."
+- [Ship Velocity](/prep-centers/ship-velocity/) in Doral: "$0.50 per unit for FNSKU labeling, $0.30–$0.75 for poly-bagging and $0.50–$1.50 for bundling, plus receiving and outbound freight," and a minimum fragment that includes "no minimums."
+- [Marcana 3PL](/prep-centers/marcana-3pl/) in Miami: "$0.35 a unit and standard prep from" (the saved line still ends there) and "$0.70 a unit at volume ( full rates )," plus "no minimum order."
 - [PrepVia](/prep-centers/prepvia/) in Miami has no unit-price fragment saved. The minimum fragment includes "No setup fee, no minimums" and "24-36 hours prep window." Absence of a price fragment means we did not capture a per-unit sentence, not that the center is free.
 - [Fast Prep USA](/prep-centers/fast-prep-usa/) in Fort Lauderdale: "No contract, No minimum."
 

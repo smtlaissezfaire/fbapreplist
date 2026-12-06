@@ -51,15 +51,15 @@ The other three are directory leads: AZK Prep Center in Illinois, Max Prep in Mo
 
 ## Fragments that actually say "bundle"
 
-These are cut-off scraps. They show that kitting is often a different line from the FBA unit price. They are not a national kit rate.
+These are verbatim fragments from the sites. They show that kitting is often a different line from the FBA unit price. They are not a national kit rate.
 
-- [Global Prep Service](/prep-centers/global-prep-service/) in Lorton, Virginia, checked November 24, 2026, saved "$0.35 per unit" next to "Bundles & multi-packs" and "$0.40 / item" next to "Kitting / bundle assembly". Two prices, two labels, both cut off.
+- [Global Prep Service](/prep-centers/global-prep-service/) in Lorton, Virginia, checked November 24, 2026, saved "$0.35 per unit Bundles & multi-packs Two-packs, variety packs and sets assembled and labeled as a single sellable unit." and "$0.40 / item Same order Kitting / bundle assembly." Two prices, two labels.
 - [Global Partner Warehouse](/prep-centers/global-partner-warehouse/) in Katy, Texas, saved "$0.13 per unit" next to "Bundling, per bundle" and a separate "$0.66 per unit" that the Houston guide does not treat as the same job. See [Houston](/blog/best-fba-prep-centers-in-houston/).
-- [Pegasus Prep](/prep-centers/pegasus-prep/) in Fort Wayne, Indiana, saved "$0.50 / unit Bundling, 2 units — includes the wrap" and the line stops, plus a "$0.30 / unit" bubble-wrap line. See [Indiana](/blog/best-fba-prep-centers-in-indiana/).
+- [Pegasus Prep](/prep-centers/pegasus-prep/) in Fort Wayne, Indiana, saved "$0.50 / unit Bundling, 2 units — includes the wrap base +," plus a "$0.30 / unit Bubble wrap, fragile items" line. The bundling line still ends at "base +." See [Indiana](/blog/best-fba-prep-centers-in-indiana/).
 - [MD3PL Services](/prep-centers/md3pl-services/) in Hanover, Maryland, checked December 2, 2026, saved "$0.55 / unit" next to "Set / Bundle of 1 Bundle + FNSKU label". "Bundle of 1" is what the fragment says. Do not expand it into a price for a six-piece set.
-- [Heroic Prep](/prep-centers/heroic-prep/) in Merrimack, New Hampshire, saved a line that ends "Bundles of 5 or less are charged as 2 u" and stops. The New Hampshire centers are listed in [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/), not in a separate state guide.
+- [Heroic Prep](/prep-centers/heroic-prep/) in Merrimack, New Hampshire, saved "$1.25 per unit Bundles of 5 or less are charged as 2 units, based on your volume pricing." The New Hampshire centers are listed in [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/), not in a separate state guide.
 
-[SL Prep](/prep-centers/sl-prep/) in Gahanna, Ohio, saved an all-inclusive prep line that runs into the words "2-Unit Bu" and stops. The two-unit price is not in the fragment. That is the Ohio pattern: the kitting flag is on the row, and the bundle math is not. See [Ohio](/blog/best-fba-prep-centers-in-ohio/).
+[SL Prep](/prep-centers/sl-prep/) in Gahanna, Ohio, saved an all-inclusive prep line that continues through "2-Unit Bundling." The two-unit price is not in the fragment. That is the Ohio pattern: the kitting flag is on the row, and the bundle math is not. See [Ohio](/blog/best-fba-prep-centers-in-ohio/).
 
 ## What to ask before you ship components
 

@@ -51,7 +51,7 @@ Storage: all 34. That means the word appeared. It does not mean 34 buildings hav
 
 Thirty import mentions are the Southern California fact. The ports are here, and a website that says import is not a broker. Who files the entry is a question for your forwarder. The national list is [international and import prep](/services/international-import/). How to read the flag is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
 
-Fifteen of the 34 have a unit-pricing fragment and 10 have a minimum fragment. The California article quotes 3PLCity, FBAZoom, The Three Logistics, ASTORAGEHUB, and A&M Prep Services as fragments, including lines that cut off mid-sentence. Do not average them. The cost guide is [what FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/).
+Fifteen of the 34 have a unit-pricing fragment and 10 have a minimum fragment. The California article quotes 3PLCity, FBAZoom, The Three Logistics, ASTORAGEHUB, and A&M Prep Services as fragments from their sites. Do not average them. The cost guide is [what FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/).
 
 ## Directory-only names that sound like Los Angeles
 

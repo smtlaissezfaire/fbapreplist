@@ -84,7 +84,7 @@ A common reason people stay with DIY is a fear that prep centers will not take a
 - [Fast Prep USA](/prep-centers/fast-prep-usa/) in Fort Lauderdale: "No contract, No minimum."
 - [Pick N Prep](/prep-centers/pick-n-prep/) in Carlstadt, New Jersey: "No setup fee and no minimum order."
 - [Prep Prime](/prep-centers/prep-prime/) in Stafford, Texas: "No onboarding fees No monthly minimums."
-- [3PLCity](/prep-centers/3plcity/) in Gardena, California: "No minimums," next to a pricing fragment of "$2 per unit, with no setup fee, no monthly minimum."
+- [3PLCity](/prep-centers/3plcity/) in Gardena, California: "No minimums," next to a pricing fragment of "$2 per unit, with no setup fee, no monthly minimum and no long-term contract."
 
 A fragment can be marketing, an FAQ heading, or a line that does not apply to FBA. [Dollan Prep Center](/prep-centers/dollan-prep-center/) in Newark, Delaware is the counterexample on the same map: a fragment says they are onboarding clients with a minimum of 400 units per month. Read the listing. Then ask what your 40-unit carton would cost, including receiving and a bag if you need one. "No minimum" can still mean a high per-unit price or a week of waiting.
 

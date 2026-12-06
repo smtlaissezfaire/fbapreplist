@@ -57,11 +57,11 @@ Among the 41 with a city on the site, the service flags (a flag means the site m
 
 17 of the 41 have a unit-pricing fragment, and 14 have a minimum fragment. Fragments are incomplete sentences from the site. Examples from pages checked November 24, 2026:
 
-- [3PLCity](/prep-centers/3plcity/) in Gardena: "$2 per unit, with no setup fee, no monthly minimum," and "No minimums."
+- [3PLCity](/prep-centers/3plcity/) in Gardena: "$2 per unit, with no setup fee, no monthly minimum and no long-term contract," and "No minimums."
 - [FBAZoom](/prep-centers/fbazoom/) in San Diego: "$ 0.35 / unit Applied to any unit handled for prep" and "$ 0.20 / unit Print & Apply one FNSKU to one product," plus "No minimums." Those look like separate line items, which is why a single "per unit" comparison would mash them together.
-- [The Three Logistics](/prep-centers/the-three-logistics/) in Riverside: "$0.25 per unit received for individual unit shipments," "$2.20 Per Unit" for a label plus bag or box, and "$2.65 Per Unit" for label plus bubble wrap.
+- [The Three Logistics](/prep-centers/the-three-logistics/) in Riverside: "$0.25 per unit received for individual unit shipments No setup fees." Also "$2.20 Per Unit" for a label plus bag or box, and "$2.65 Per Unit" for label plus bubble wrap.
 - [ASTORAGEHUB](/prep-centers/astorage/) in Riverside: "$1 / unit labeling (includes visual inspection and reporting)."
-- [A&M Prep Services](/prep-centers/a-m-prep-services/) in South Gate: "$1.25 per unit Service Includes Receiving" and a "$0.50 per unit" line, both cut off.
+- [A&M Prep Services](/prep-centers/a-m-prep-services/) in South Gate: "$1.25 per unit Service Includes Receiving Our Receiving team is responsible for verifying the accuracy of all inbound shipments." and "$0.50 per unit This service is for items that do not require any labels to be attached to the physical product but, do require packing or…"
 
 Do not average these. The [pricing guide](/blog/fba-prep-cost-per-unit/) explains why. Get a written card for your SKU.
 

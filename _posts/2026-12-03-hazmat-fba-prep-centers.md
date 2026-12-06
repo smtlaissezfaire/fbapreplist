@@ -16,7 +16,7 @@ faqs:
   - q: "How many listings mention hazmat?"
     a: "120 of 440. Eighty-nine of those publish a city on the center’s own site. Two more are own-site addresses with no city saved. Twenty-nine are a state taken from a third-party directory only."
   - q: "Can the badge and the site text disagree?"
-    a: "Yes. Elkhorn Prep and Ship in Billings has the hazmat flag and a December 2, 2026 fragment that reads \"$5.00 per item Hazmat/dangerous goods- Not currently a\" and then stops. Ask the center. Do not ship a regulated unit on the flag alone."
+    a: "Yes. Elkhorn Prep and Ship in Billings has the hazmat flag and a December 2, 2026 fragment that reads \"$5.00 per item Hazmat/dangerous goods- Not currently accepting.\" Ask the center. Do not ship a regulated unit on the flag alone."
 ---
 
 **120 of the 440 listings mention hazmat or dangerous goods. Eighty-nine of those publish a city on the center’s own site.** Two more have an own-site address with no city saved. Twenty-nine are a browsing state from a third-party directory. The flag is a mention on a public page, checked November 24, 2026 or December 2, 2026. It is not a certification, not an Amazon dangerous-goods enrollment, and not a promise that the building will take your ASIN this week.
@@ -50,15 +50,15 @@ California and Florida each have 13. Montana has 11, which is a large share of a
 
 The metro guides already name the local counts. In the Houston area, the only one of the ten with the flag is [PrepFlow Prime](/prep-centers/prepflow-prime/). See [Best FBA prep centers and 3PLs in Houston](/blog/best-fba-prep-centers-in-houston/). The Los Angeles–area article and the Miami article each include hazmat in the service counts on those pages: [Los Angeles](/blog/best-fba-prep-centers-in-los-angeles/) and [Miami](/blog/best-fba-prep-centers-in-miami/). New Jersey’s eight are in [Best FBA prep centers in New Jersey](/blog/best-fba-prep-centers-in-new-jersey/).
 
-Montana is the state where the flag is easiest to over-read. Eleven of the 21 centers with a city mention hazmat, and one of them shows why the flag is not a current "yes." [Elkhorn Prep and Ship](/prep-centers/elkhorn-prep-and-ship/) in Billings has the badge. The pricing fragment saved on December 2, 2026 includes "$5.00 per item Hazmat/dangerous goods- Not currently a" and then ends. The badge and the fragment disagree. The rest of that state’s split, including the 22 directory-only rows that must not be counted as warehouses, is in [Best FBA prep centers in Montana](/blog/best-fba-prep-centers-in-montana/).
+Montana is the state where the flag is easiest to over-read. Eleven of the 21 centers with a city mention hazmat, and one of them shows why the flag is not a current "yes." [Elkhorn Prep and Ship](/prep-centers/elkhorn-prep-and-ship/) in Billings has the badge. The pricing fragment saved on December 2, 2026 includes "$5.00 per item Hazmat/dangerous goods- Not currently accepting." The badge and the fragment disagree. The rest of that state’s split, including the 22 directory-only rows that must not be counted as warehouses, is in [Best FBA prep centers in Montana](/blog/best-fba-prep-centers-in-montana/).
 
 Oregon is a smaller version of the same caution. Five of the nine centers with a city mention hazmat, and [Proven Prep](/prep-centers/proven-prep/) in Portland is not one of them. [Network Prep](/prep-centers/network-prep/) in Lafayette mentions hazmat and does not mention FBA prep. See [Best FBA prep centers in Oregon](/blog/best-fba-prep-centers-in-oregon/).
 
 ## A fragment that names hazmat is still a fragment
 
-A few saved lines include the word. They are cut off, and they are not a national price.
+A few saved lines include the word. They are fragments, and they are not a national price.
 
-- Elkhorn, quoted above. The "$5.00 per item" is in the same broken sentence as "Not currently."
+- Elkhorn, quoted above. The "$5.00 per item" is in the same sentence as "Hazmat/dangerous goods- Not currently accepting."
 - [STIM Group](/prep-centers/stim-group/) in Las Vegas saved "$0.50 per item" next to "Oversize, Glass & Hazmat" and a separate "$1.30 per unit" next to "FBA Labeling (1000+)". Those are different lines in one scrape.
 - Ready Set Prep N Pack is a Montana directory lead, not an own-site city. Its fragment includes "$1.25 per unit received (includes hazmat)" and also "$10 per unit" and "$20 per unit" for units over a size cutoff. Do not promote a directory lead into the Billings or Great Falls counts because the fragment looks specific.
 

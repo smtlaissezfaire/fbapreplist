@@ -57,8 +57,8 @@ Seventeen import mentions on twenty-two sites is a high share, which matches Hou
 
 Eleven of the 22 have a unit-pricing fragment. Ten have a minimum fragment. Quoted as saved from pages checked November 24, 2026:
 
-- [Price Point Prep](/prep-centers/price-point-prep/) in Garland: "$0.75 Per Unit! No Setup Fees" and "No Minimums."
-- [Honeybee Fulfillment](/prep-centers/honeybee-fulfillment/) in Plano: "$ 1 /unit All-in prep: FNSKU labeling, polybag, b" and the sentence cuts off. Also "No minimums" and a setup fragment that includes "$0 setup fee." The word "all-in" is doing a lot of work. Ask what happens to an oversized unit and to storage after the first days.
+- [Price Point Prep](/prep-centers/price-point-prep/) in Garland: "$0.75 Per Unit!" A setup fragment says "No Setup Fees." Also "No Minimums."
+- [Honeybee Fulfillment](/prep-centers/honeybee-fulfillment/) in Plano: "$ 1 /unit All-in prep: FNSKU labeling, polybag, bubble-wrap, bundle, case pack, palletize." Also "No minimums" and a setup fragment that includes "$0 setup fee." The word "all-in" is doing a lot of work. Ask what happens to an oversized unit and to storage after the first days.
 - [Prep Prime](/prep-centers/prep-prime/) in Stafford: the minimum fragment says "No onboarding fees No monthly minimums." A pricing fragment on the same listing includes "$ 0.20 per unit Prep to mail out (polybag or box)" and a separate "$5 per product" line tied to pictures. Those are different services. Do not treat $0.20 as the FBA rate until the center says so.
 - [PrepFlow Prime](/prep-centers/prepflow-prime/) in Houston: "No minimums" and "No setup fees." The unit-pricing fragment is the bare phrase "$0.10 per unit" with no service attached in the text we saved. Ask what the ten cents is for before you repeat it.
 - [Marketplace Prep](/prep-centers/marketplace-prep/) in Fort Worth: a fragment says "$0.75 per unit depending on monthly volume," and other fragments show higher per-unit figures attached to monthly volume bands. Read the listing. The bands are why a single Texas "average" would be fake.

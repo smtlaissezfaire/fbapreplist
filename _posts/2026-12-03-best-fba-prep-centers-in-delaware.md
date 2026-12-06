@@ -17,7 +17,7 @@ faqs:
   - q: "Is Newark in this directory New Jersey?"
     a: "The five Newark centers on this page are Delaware. New Jersey has its own listings, and none of them is one of these five. The New Jersey guide says the same thing."
   - q: "Is a Delaware prep center cheaper because the state has no sales tax?"
-    a: "The tax and the prep fee are different. Delaware has no statewide or local general sales tax. The fragments on these sites still show per-unit lines from about $0.30 to about $1.50, several of them cut off, plus monthly minimums on some cards. Read the fragment before you assume a discount."
+    a: "The tax and the prep fee are different. Delaware has no statewide or local general sales tax. The fragments on these sites still show per-unit lines from about $0.30 to about $1.50, plus monthly minimums on some cards. Read the fragment before you assume a discount."
 ---
 
 **Delaware has 11 prep-center listings. Nine publish a city on the center’s own site.** Two are a state from a third-party directory only. Newark accounts for five of the nine. That is a real cluster. It is not the largest city count in the directory: Fort Lauderdale has seven, and Billings and Miami have six. This page is not a ranking.
@@ -50,11 +50,11 @@ Newark, Delaware sits on the I-95 side of the Delaware River, close to New Jerse
 
 ## Pricing fragments, still fragments
 
-Every line below is a cut-off scrape from November 24, 2026. None of them is a quote we retyped into a clean price.
+Every line below is a verbatim fragment from November 24, 2026. None of them is a quote we retyped into a clean price.
 
-- Shipo in Wilmington: "$0.50 / item Amazon FBA prep per unit (label, poly b" and the sentence stops. A separate fragment is "$0.18 / unit" next to pallet storage language. The minimum fragment asks whether Shipo has a minimum order volume and does not answer it in the saved text.
-- Urva Prep Center in Newark: "$0.55 per unit for Wholesale & Private Label" and "$1.50 per unit for Online Arbitrage, including FNSKU". Another fragment says a $300 monthly minimum applies. Urva is also the Newark center without an import flag.
-- Dollan Prep Center in Newark: "$0.30 per unit" with the word "From" and the sentence unfinished, plus a minimum fragment that onboarding at the time of the check was for clients at 400 units per month.
+- Shipo in Wilmington: "$0.50 / item Amazon FBA prep per unit (label, poly bag, bundle)." A separate fragment is "$0.18 / unit Storage (pallet) per active pallet, per month." The minimum fragment asks whether Shipo has a minimum order volume and does not answer it in the saved text.
+- Urva Prep Center in Newark: "$0.55 per unit for Wholesale & Private Label and $1.50 per unit for Online Arbitrage, including FNSKU labeling and polybagging." Another fragment says a $300 monthly minimum applies. Urva is also the Newark center without an import flag.
+- Dollan Prep Center in Newark: "$0.30 per unit All-In-One Services," plus a minimum fragment that onboarding at the time of the check was for clients at 400 units per month.
 - Smart Prep Center in Newark: "$1.20 per unit Wholesale & Private Label for FBA" and a separate fragment that includes "$0.50 per unit" and the words "No minimums."
 - Prep Center Tax Free in Newark: a volume ladder that includes "$0.94/unit", "$0.88/unit", and "$0.82/unit", and a minimum fragment "Monthly Minimum Fee — $24".
 - Zero Tax Prep Center in Bear: "$1.15 per unit" for a band labeled standard FBA prep in the fragment, then "$1.50 / unit" and "$1.35 / unit" on later bands. The minimum fragment mentions low monthly minimums and does not state the number.

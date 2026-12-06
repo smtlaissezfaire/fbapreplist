@@ -42,11 +42,11 @@ Storage and kitting are on eight of the nine. PrimeTime Prep is the gap on both.
 
 ## What the fragments actually say
 
-These are cut-off scraps from the public page, checked November 24, 2026 or December 2, 2026. They are not quotes of a finished rate card.
+These are verbatim fragments from the public page, checked November 24, 2026 or December 2, 2026. They are not quotes of a finished rate card.
 
 - Proven Prep in Portland saved a volume ladder: "$1.35 per unit 400–999 units:", "$1.25 per unit 1,000–1,999 units:", and "$1.10 per unit 2,000–3,999 units:". The minimum fragment is the question "Do you require minimum order volumes" with no answer in the saved text.
-- 503 Prep in Salem saved "$0.50 per unit" beside a sentence about being close to FBA warehouses, then "$2.00/unit" and "$1.00/unit" on what look like separate bands. The fragment does not say which band is FBA prep.
-- Oregon Prep Advantage in Adrian saved "$1.50 per unit ( 1-499 units per month)" and "$1.25 per unit (500-2,999 units per month)", plus a separate "$1.25 per unit" line. Plan names in the fragment are cut off.
+- 503 Prep in Salem saved "$0.50 per unit Close to FBA warehouses The nearest Amazon fulfillment centers are located within one day of delivery from us." Then "$2.00/unit 21 - 50 ->" and "$1.00/unit 51 - 100 ->" on what look like separate bands. The band lines still end with an arrow. The fragment does not say which band is FBA prep.
+- Oregon Prep Advantage in Adrian saved "$1.50 per unit ( 1-499 units per month)" and "$1.25 per unit (500-2,999 units per month)", plus a separate "$1.25 per unit, Oregon Prep Advantage delivers professional FBA prep from start to finish."
 - Oregon Prep and Ship in Sisters saved "$2.00 per unit", "$1.75 per unit", and "$1.50 per unit" with no band labels in the saved text, and a minimum fragment that work at the facility is processed a minimum of once per week. That is a cadence sentence, not a unit minimum.
 - MKZ Services in Hillsboro saved "$1.30 per item Poly-bags", "$0.65 per item Basic Removal w/ Labeling", and "$0.85 per item Enhanced Removal No Labeling". Those are three different jobs. The minimum fragment is about warehouse heat, "a minimum of 60 degrees", not an order minimum.
 - EdCo Fulfillment in Fairview, checked December 2, 2026, saved "$1.60 / unit", "$0.50 / unit inspected", and "$5 per unit" in the same scrape. The minimum fragment includes the words "No minimum term". Do not average the three prices.
