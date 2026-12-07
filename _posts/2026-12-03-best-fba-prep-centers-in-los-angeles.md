@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers and 3PLs in Los Angeles"
 description: "Three prep centers publish Los Angeles as their city. A wider LA and Inland Empire belt has 34. Compared here, not ranked."
 date: 2026-12-03 14:40:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-07
 permalink: /blog/best-fba-prep-centers-in-los-angeles/
 section: blog
 wide: true
@@ -56,6 +56,8 @@ Fifteen of the 34 have a unit-pricing fragment and 10 have a minimum fragment. T
 ## Directory-only names that sound like Los Angeles
 
 California has 14 listings whose state comes from a third-party directory. Several of the locations are cities in this belt: Prep Center LA and PPS Fulfillment (Commerce), MeisterPrep (Long Beach), FBA In and Out (Santa Ana), Warehouse Republic and PrepIt Logistics (Ontario and Riverside), ShipZag (Baldwin Park), 3PLGuys (Paramount). Those names are leads. Commerce and Long Beach are not extra rows in the 34. They are on the [California state page](/fba-prep-centers/california/) with the third-party label. Get a street address before you add one to a route.
+
+Orange County own-site cities in this file are Anaheim and Brea, both already in the 34. [FBA In and Out](/prep-centers/fba-in-and-out/) is the Santa Ana directory lead named above. [West Coast FBA Prep](/prep-centers/west-coast-fba-prep/) is a Mission Viejo directory lead, and Mission Viejo is not an own-site city and not an extra row in the 34. There is no separate Orange County page. Utah, if the freight is not in this belt, is [Best FBA prep centers in Utah](/blog/best-fba-prep-centers-in-utah/).
 
 One more California row, Delta Prep Solutions, has an own-site address and no city saved. It is not in the 34. The California article explains it.
 

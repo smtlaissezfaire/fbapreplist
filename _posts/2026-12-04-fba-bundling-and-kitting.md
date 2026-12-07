@@ -3,7 +3,7 @@ layout: post
 title: "FBA bundling and kitting"
 description: "396 listings mention bundling or kitting. Amazon’s July 7, 2026 overview says a set has to be one package, marked sold as a set. A badge is not that pack-out."
 date: 2026-12-04 12:20:00 -0800
-lastmod: 2026-12-04
+lastmod: 2026-12-07
 permalink: /blog/fba-bundling-and-kitting/
 section: blog
 crumbs:
@@ -35,7 +35,7 @@ Amazon stopped offering US prep and item labeling on January 1, 2026. The set la
 
 ## Why 396 mentions does not mean 396 kit shops
 
-Kitting is on the service menu of most sites we checked. Among centers that publish a city, the flag is on 41 in Florida, 37 in California, 22 in New Jersey, 22 in Texas, 21 in Montana, and 12 in both Illinois and Pennsylvania. Delaware’s nine own-site cities all have it. Ohio’s nine all have it. Indiana has it on six of eight. Virginia has it on six of nine.
+Kitting is on the service menu of most sites we checked. Among centers that publish a city, the flag is on 41 in Florida, 37 in California, 22 in New Jersey, 22 in Texas, 21 in Montana, and 12 in both Illinois and Pennsylvania. Delaware’s nine own-site cities all have it. Ohio’s nine all have it. Indiana has it on six of eight. Virginia has it on six of nine. North Carolina’s six all have the flag. Michigan’s six all have it. Utah has it on five of six. [Anata Inc.](/prep-centers/anata-inc/) in Lehi does not. See [North Carolina](/blog/best-fba-prep-centers-in-north-carolina/), [Michigan](/blog/best-fba-prep-centers-in-michigan/), and [Utah](/blog/best-fba-prep-centers-in-utah/).
 
 A menu item that common is a reason to ask a narrower question. "Do you kit?" will get a yes from a site that once poly-bagged a two-pack and from a site that runs a packing line. The useful question is the one in [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/): ask them to describe a two-pack they have built, including who supplied the components, who printed the sold-as-set label, and what they do with a short count on one of the pieces.
 
@@ -60,6 +60,8 @@ These are verbatim fragments from the sites. They show that kitting is often a d
 - [Heroic Prep](/prep-centers/heroic-prep/) in Merrimack, New Hampshire, saved "$1.25 per unit Bundles of 5 or less are charged as 2 units, based on your volume pricing." The New Hampshire centers are listed in [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/), not in a separate state guide.
 
 [SL Prep](/prep-centers/sl-prep/) in Gahanna, Ohio, saved an all-inclusive prep line that continues through "2-Unit Bundling." The two-unit price is not in the fragment. That is the Ohio pattern: the kitting flag is on the row, and the bundle math is not. See [Ohio](/blog/best-fba-prep-centers-in-ohio/).
+
+[Reconxx](/prep-centers/reconxx/) in Statesville, North Carolina, saved "$2.50 per unit depending on prep complexity (label only vs. full kit + poly bag + bundle)." The line names a kit and does not price the kit on its own. See [North Carolina](/blog/best-fba-prep-centers-in-north-carolina/).
 
 ## What to ask before you ship components
 

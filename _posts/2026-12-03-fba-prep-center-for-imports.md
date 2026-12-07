@@ -3,7 +3,7 @@ layout: post
 title: "FBA prep centers for imports"
 description: "269 listings mention import prep, and 209 publish a city. The flag is not a customs license. Where those centers sit, and what to ask first."
 date: 2026-12-03 19:40:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-07
 permalink: /blog/fba-prep-center-for-imports/
 section: blog
 crumbs:
@@ -64,6 +64,8 @@ Texas’s 17 is not "Houston." [Best FBA prep centers and 3PLs in Houston](/blog
 New Jersey is 18 of the 23 centers that publish a city. That is the densest state ratio in the top of this table, and the New Jersey article already says to ask whether they receive a container or a carton. See [Best FBA prep centers in New Jersey](/blog/best-fba-prep-centers-in-new-jersey/). New York is six of eleven: [Best FBA prep centers in New York](/blog/best-fba-prep-centers-in-new-york/). Pennsylvania is ten of twelve: [Best FBA prep centers in Pennsylvania](/blog/best-fba-prep-centers-in-pennsylvania/). Georgia is seven of nine: [Best FBA prep centers in Georgia](/blog/best-fba-prep-centers-in-georgia/). Delaware is eight of nine, and the missing one is Urva Prep Center in Newark: [Best FBA prep centers in Delaware](/blog/best-fba-prep-centers-in-delaware/).
 
 Oregon is six of nine, and three of those six are not in Portland. Adrian is on the Idaho line. See [Best FBA prep centers in Oregon](/blog/best-fba-prep-centers-in-oregon/). Montana is the opposite case: only three of 21 own-site cities mention imports, which is why the Montana article does not treat that state as a container gateway. See [Best FBA prep centers in Montana](/blog/best-fba-prep-centers-in-montana/).
+
+North Carolina is three of six: LogiPrep, ShipOnTime, and Reconxx. Michigan is three of six: Qualfon Logistics, Encore Business Group, and Shiplakes. Utah is four of six: Uptime Fulfillment, Channel Prep, EPS Fulfillment, and Boxio. Anata Inc. and Evobox, both in Lehi, are the Utah rows without the import flag. The guides are [North Carolina](/blog/best-fba-prep-centers-in-north-carolina/), [Michigan](/blog/best-fba-prep-centers-in-michigan/), and [Utah](/blog/best-fba-prep-centers-in-utah/).
 
 There is no city listing page for any of these ports. The links above are the guides. The rows themselves are on the state pages.
 

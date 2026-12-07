@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in Indiana"
 description: "Indiana has nine prep listings and eight with a city. Indianapolis has two. Portland on this list is Portland, Indiana, not Oregon."
 date: 2026-12-04 09:40:00 -0800
-lastmod: 2026-12-04
+lastmod: 2026-12-07
 permalink: /blog/best-fba-prep-centers-in-indiana/
 section: blog
 wide: true
@@ -72,6 +72,6 @@ A seller comparing "near Indianapolis" should stay with the four: two in the cit
 
 ## What to read next
 
-Ohio, across the line from Portland, Indiana, has nine centers that publish a city and three of them in Cincinnati. That guide is [Best FBA prep centers in Ohio](/blog/best-fba-prep-centers-in-ohio/). Illinois is [Best FBA prep centers in Illinois](/blog/best-fba-prep-centers-in-illinois/).
+Ohio, across the line from Portland, Indiana, has nine centers that publish a city and three of them in Cincinnati. That guide is [Best FBA prep centers in Ohio](/blog/best-fba-prep-centers-in-ohio/). Illinois is [Best FBA prep centers in Illinois](/blog/best-fba-prep-centers-in-illinois/). Michigan, to the north, has six centers that publish a city. Grand Rapids and Kentwood are the west-Michigan pair in that file, and they are not Indianapolis. That guide is [Best FBA prep centers in Michigan](/blog/best-fba-prep-centers-in-michigan/).
 
 Pegasus is the only Indiana row with a WFS mention, and three rows mention TikTok. Those national pages are [Walmart WFS prep](/blog/walmart-wfs-prep-centers/) and [TikTok Shop prep](/blog/tiktok-shop-prep-centers/). The vetting questions are in [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). How the rows were compiled is on [about](/about/).

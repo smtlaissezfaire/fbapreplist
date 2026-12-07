@@ -3,7 +3,7 @@ layout: post
 title: "Sales-tax-free states for FBA prep: Oregon, Delaware, Montana, and New Hampshire"
 description: "What no statewide sales tax does and does not change for FBA prep, with this directory’s counts for Oregon, Delaware, Montana, and New Hampshire."
 date: 2026-12-02 13:00:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-07
 permalink: /blog/sales-tax-free-states-for-fba-prep/
 section: blog
 wide: true
@@ -100,6 +100,8 @@ Heroic Prep is the only one of the four with a pricing fragment. One volume ladd
 ## Alaska
 
 Alaska is in the directory’s tax-free code list because it has no statewide general sales tax. The Tax Foundation table above is why it is not the same shopping decision as Oregon: local sales taxes exist, the January 1, 2026 average they publish is 1.82%, and the maximum local rate they publish is 7.85%. This directory has no Alaska prep-center listings. Do not invent one from a blog that names a city we do not list.
+
+Utah is not in the five. Every Utah row in this directory has the sales-tax-free flag set to N. The six centers that publish a city there, including EPS Fulfillment in Salt Lake City and the two in Lehi, are in [Best FBA prep centers in Utah](/blog/best-fba-prep-centers-in-utah/). A Draper or Lehi address is not an Oregon or Montana address on this list.
 
 ## How to use the 84 listings
 
