@@ -3,7 +3,7 @@ layout: post
 title: "FBA removal orders and returns: what a prep center can do"
 description: "254 centers mention returns or removals. What the saved fragments actually say, and what they do not. No invented removal fees."
 date: 2026-12-03 13:20:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-07
 permalink: /blog/fba-removal-orders-and-returns/
 section: blog
 wide: false
@@ -66,6 +66,8 @@ Tell the center which barcode the listing uses now. A unit that comes back with 
 Amazon will ask where the inventory should go. Use a center that publishes a city on its own site, then confirm the street in email before you submit the order. A directory-only state is a lead. It is a bad destination for a removal, because you do not yet have a building. The 254 includes both kinds of listing. The state page says which is which.
 
 Illinois is a concrete example. Nine of the 14 centers with a city mention returns or removals, and the only removal fragment we quoted there is Shipux in Downers Grove. Chicago itself is not a saved own-site city. Do not address a removal to "Chicago" because a directory row used that word. Pennsylvania is the other example we quoted: Dispatch Fulfillment publishes Vandergrift, which is western Pennsylvania, not Philadelphia. The city on the listing is the city you verify.
+
+The same limit shows up in the newer state guides. North Carolina's returns mentions among centers with a city are LogiPrep, ShipOnTime, and Reconxx, and Charlotte is not one of those cities. Michigan's are GrowthSpoke, Qualfon Logistics, and Shiplakes, and the city of Detroit is not a saved city. Utah's are Uptime Fulfillment, Channel Prep, and Evobox. EPS Fulfillment in Salt Lake City does not have the flag. See [North Carolina](/blog/best-fba-prep-centers-in-north-carolina/), [Michigan](/blog/best-fba-prep-centers-in-michigan/), and [Utah](/blog/best-fba-prep-centers-in-utah/).
 
 If the center replies with a price, ask which of the questions above it covers. A per-unit removal line that ends mid-phrase has not told you whether inspection, a new label, or a trip back to FBA is included.
 

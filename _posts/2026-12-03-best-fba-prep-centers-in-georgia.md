@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in Georgia"
 description: "14 Georgia prep centers in this directory, 9 with a city on their own site. Atlanta has four. Savannah is not Atlanta."
 date: 2026-12-03 12:00:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-07
 permalink: /blog/best-fba-prep-centers-in-georgia/
 section: blog
 wide: true
@@ -94,4 +94,4 @@ If you are choosing Georgia because you think the prep fee will be lower than a 
 
 ## How to use the list
 
-The method is on the [about page](/about/). We did not visit the buildings. Compare two that match the city your freight is already in, using [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). If the shipment is still at sea, start with the import question. If you are comparing Georgia with a sales-tax reason to leave the Southeast, read [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/) and price the freight before you price the tax. Florida's large own-site cluster, if the goods are already on that side of the state line, is covered in [Best FBA prep centers in Florida](/blog/best-fba-prep-centers-in-florida/) and in the Miami slice, [Best FBA prep centers and 3PLs in Miami](/blog/best-fba-prep-centers-in-miami/).
+The method is on the [about page](/about/). We did not visit the buildings. Compare two that match the city your freight is already in, using [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). If the shipment is still at sea, start with the import question. If you are comparing Georgia with a sales-tax reason to leave the Southeast, read [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/) and price the freight before you price the tax. Florida's large own-site cluster, if the goods are already on that side of the state line, is covered in [Best FBA prep centers in Florida](/blog/best-fba-prep-centers-in-florida/) and in the Miami slice, [Best FBA prep centers and 3PLs in Miami](/blog/best-fba-prep-centers-in-miami/). North Carolina, across the state line to the north, has six centers that publish a city, and Charlotte is not one of those cities. That guide is [Best FBA prep centers in North Carolina](/blog/best-fba-prep-centers-in-north-carolina/).

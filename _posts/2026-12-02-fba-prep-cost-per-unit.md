@@ -3,7 +3,7 @@ layout: post
 title: "What FBA prep costs in 2026 (and why the per-unit rate lies)"
 description: "What an FBA prep invoice actually includes in 2026, what two dated pricing studies published, and how to read this directory’s rate fragments."
 date: 2026-12-02 13:40:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-07
 permalink: /blog/fba-prep-cost-per-unit/
 section: blog
 wide: true
@@ -107,3 +107,5 @@ Three patterns that make a low headline expensive:
 - Storage and a setup fee dominate a small month. Run the small month on purpose before you sign.
 
 If you are deciding whether to pay any of this, the companion piece is [FBA prep center vs DIY](/blog/fba-prep-center-vs-diy/). If you are comparing states because of sales tax, start with the [tax-free state listings](/fba-prep-centers/sales-tax-free-states/) and remember Finder’s caveat before you assume the prep fee is lower there.
+
+State guides quote the fragments that belong to that state and still do not average them. [Best FBA prep centers in North Carolina](/blog/best-fba-prep-centers-in-north-carolina/) has a Henderson listing with two unlabeled unit lines and a saved sentence: "The monthly minimum is $150 for storage, pick-and-pack and prep fees combined." [Best FBA prep centers in Michigan](/blog/best-fba-prep-centers-in-michigan/) has a Warren listing at "$1.00/unit base rate" and a separate clause that names a $175 setup fee. [Best FBA prep centers in Utah](/blog/best-fba-prep-centers-in-utah/) has a Draper listing whose minimum fragment says no setup fee while a setup fragment names $450. None of those is a state rate.

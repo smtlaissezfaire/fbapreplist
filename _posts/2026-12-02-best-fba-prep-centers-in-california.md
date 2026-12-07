@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in California"
 description: "56 California prep centers in this directory, 41 with a city on their own site. A comparison by city and service mention, not a numbered ranking."
 date: 2026-12-02 12:20:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-07
 permalink: /blog/best-fba-prep-centers-in-california/
 section: blog
 wide: true
@@ -42,7 +42,7 @@ The north is thin. [River Source Logistics](/prep-centers/river-source-logistics
 
 ## The 14 without an address on the site
 
-Fourteen other listings use California as the browsing state because a third-party directory said so. We did not find a US street address on the site when the pages were checked. They stay on the [California state page](/fba-prep-centers/california/) with that label. A few of the directory locations are cities sellers search: Prep Center LA and PPS Fulfillment (Commerce), MeisterPrep (Long Beach), FBA In and Out (Santa Ana), DCL Logistics (Fremont), Ecom Logistics (Hayward), Warehouse Republic and PrepIt Logistics (Ontario and Riverside). Those names are leads. They are not confirmed California warehouses until the center gives you an address. Open the listing and read the third-party note before you add one to a route.
+Fourteen other listings use California as the browsing state because a third-party directory said so. We did not find a US street address on the site when the pages were checked. They stay on the [California state page](/fba-prep-centers/california/) with that label. A few of the directory locations are cities sellers search: Prep Center LA and PPS Fulfillment (Commerce), MeisterPrep (Long Beach), FBA In and Out (Santa Ana), West Coast FBA Prep (Mission Viejo), DCL Logistics (Fremont), Ecom Logistics (Hayward), Warehouse Republic and PrepIt Logistics (Ontario and Riverside). Santa Ana and Mission Viejo are Orange County leads. They are not extra own-site cities next to Anaheim and Brea. Those names are leads. They are not confirmed California warehouses until the center gives you an address. Open the listing and read the third-party note before you add one to a route.
 
 ## What the 41 sites mention
 
@@ -119,4 +119,4 @@ The same way as the rest of the directory, described on the [about page](/about/
 
 ## How to choose among them
 
-Ignore the word "best" in the title and run the checklist in [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/): dock address, when the turnaround clock starts, a written fee schedule, label placement, and a test shipment. If the goods are a container, ask the import question before you ask the per-unit question, and read [international and import prep](/services/international-import/). If you are comparing California with Oregon because of sales tax, read [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/) and price the freight. Oregon has 15 listings in this directory, 9 with a city on the site. The Oregon guide is [Best FBA prep centers in Oregon](/blog/best-fba-prep-centers-in-oregon/). Florida, the other large cluster, is covered in [Best FBA prep centers in Florida](/blog/best-fba-prep-centers-in-florida/).
+Ignore the word "best" in the title and run the checklist in [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/): dock address, when the turnaround clock starts, a written fee schedule, label placement, and a test shipment. If the goods are a container, ask the import question before you ask the per-unit question, and read [international and import prep](/services/international-import/). If you are comparing California with Oregon because of sales tax, read [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/) and price the freight. Oregon has 15 listings in this directory, 9 with a city on the site. The Oregon guide is [Best FBA prep centers in Oregon](/blog/best-fba-prep-centers-in-oregon/). Florida, the other large cluster, is covered in [Best FBA prep centers in Florida](/blog/best-fba-prep-centers-in-florida/). Utah has six centers that publish a city, and that guide is [Best FBA prep centers in Utah](/blog/best-fba-prep-centers-in-utah/). A Salt Lake City row is not a California port address.

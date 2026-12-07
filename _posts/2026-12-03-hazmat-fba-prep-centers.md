@@ -3,7 +3,7 @@ layout: post
 title: "Hazmat FBA prep centers"
 description: "120 listings mention hazmat. Amazon’s January 4, 2025 dangerous-goods page is the public rulebook. A website badge is not an FBA dangerous-goods enrollment."
 date: 2026-12-03 20:20:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-07
 permalink: /blog/hazmat-fba-prep-centers/
 section: blog
 crumbs:
@@ -53,6 +53,8 @@ The metro guides already name the local counts. In the Houston area, the only on
 Montana is the state where the flag is easiest to over-read. Eleven of the 21 centers with a city mention hazmat, and one of them shows why the flag is not a current "yes." [Elkhorn Prep and Ship](/prep-centers/elkhorn-prep-and-ship/) in Billings has the badge. The pricing fragment saved on December 2, 2026 includes "$5.00 per item Hazmat/dangerous goods- Not currently accepting." The badge and the fragment disagree. The rest of that state’s split, including the 22 directory-only rows that must not be counted as warehouses, is in [Best FBA prep centers in Montana](/blog/best-fba-prep-centers-in-montana/).
 
 Oregon is a smaller version of the same caution. Five of the nine centers with a city mention hazmat, and [Proven Prep](/prep-centers/proven-prep/) in Portland is not one of them. [Network Prep](/prep-centers/network-prep/) in Lafayette mentions hazmat and does not mention FBA prep. See [Best FBA prep centers in Oregon](/blog/best-fba-prep-centers-in-oregon/).
+
+Three newer state guides are thinner still. Michigan’s only own-site hazmat mention is [Shiplakes](/prep-centers/shiplakes/) in Warren. Utah’s only one is [Evobox](/prep-centers/evobox/) in Lehi. None of North Carolina’s six centers with a city mentions hazmat. Two North Carolina directory leads do, [DSR Prep](/prep-centers/dsr-prep/) and [J&J Prep and Ship](/prep-centers/j-j-prep-and-ship/), and a directory lead is not an own-site city. The guides are [Michigan](/blog/best-fba-prep-centers-in-michigan/), [Utah](/blog/best-fba-prep-centers-in-utah/), and [North Carolina](/blog/best-fba-prep-centers-in-north-carolina/).
 
 ## A fragment that names hazmat is still a fragment
 

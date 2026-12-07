@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in Illinois"
 description: "19 Illinois prep centers in this directory, 14 with a city on their own site. Pekin has two. None of the saved cities is Chicago."
 date: 2026-12-03 12:40:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-07
 permalink: /blog/best-fba-prep-centers-in-illinois/
 section: blog
 wide: true
@@ -99,4 +99,4 @@ Sorted by city, then name. "Yes" means a fragment was saved, not that we verifie
 
 Ignore the word "best" in the title and use [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/): dock address, when the turnaround clock starts, a written fee schedule, and a test shipment. The spec those questions are checking is [Amazon FBA prep requirements in 2026](/blog/amazon-fba-prep-requirements/). If the goods are still in a container, read [international and import prep](/services/international-import/) and [FBA prep centers for imports](/blog/fba-prep-center-for-imports/) before you compare the per-unit fragments.
 
-The method for the whole directory is on the [about page](/about/). We did not visit these buildings or score them. Georgia's matching overview, if the freight is already in the Southeast instead of the Midwest, is [Best FBA prep centers in Georgia](/blog/best-fba-prep-centers-in-georgia/).
+The method for the whole directory is on the [about page](/about/). We did not visit these buildings or score them. Georgia's matching overview, if the freight is already in the Southeast instead of the Midwest, is [Best FBA prep centers in Georgia](/blog/best-fba-prep-centers-in-georgia/). Michigan has six centers that publish a city, and the city of Detroit is not one of them, the same way Chicago is not one of these fourteen. That guide is [Best FBA prep centers in Michigan](/blog/best-fba-prep-centers-in-michigan/).

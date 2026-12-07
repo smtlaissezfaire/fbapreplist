@@ -3,7 +3,7 @@ layout: post
 title: "How to read a TikTok Shop prep mention"
 description: "148 listings mention TikTok Shop, and 116 publish a city. TikTok’s US packaging page, updated 09/03/2026, still holds the seller responsible for the pack."
 date: 2026-12-04 11:40:00 -0800
-lastmod: 2026-12-04
+lastmod: 2026-12-07
 permalink: /blog/tiktok-shop-prep-centers/
 section: blog
 crumbs:
@@ -55,7 +55,7 @@ Own-site rows that publish a city and mention TikTok: California 23, Florida 19,
 
 The metro guides already counted their own slices. South Florida’s 27 own-site centers include 14 with a TikTok mention, in [Best FBA prep centers and 3PLs in Miami](/blog/best-fba-prep-centers-in-miami/). The Los Angeles–area belt is in [Best FBA prep centers and 3PLs in Los Angeles](/blog/best-fba-prep-centers-in-los-angeles/). Houston’s ten include five: Prep Service Texas, Thrive 3PL, Global Partner Warehouse, PNP Line, and Prep Prime. See [Houston](/blog/best-fba-prep-centers-in-houston/). Delaware’s nine include five. See [Delaware](/blog/best-fba-prep-centers-in-delaware/).
 
-Newer state counts, so this page and those guides match: Ohio has two, HermesLines in Cleveland and SL Prep in Gahanna. Indiana has three, Pegasus Prep, Savo Prep Center, and MPFS. Virginia has three, ASAP 3PL and Global Prep Service in Lorton, and Sidekick Kitting in Springfield.
+Newer state counts, so this page and those guides match: Ohio has two, HermesLines in Cleveland and SL Prep in Gahanna. Indiana has three, Pegasus Prep, Savo Prep Center, and MPFS. Virginia has three, ASAP 3PL and Global Prep Service in Lorton, and Sidekick Kitting in Springfield. North Carolina has two, [LogiPrep](/prep-centers/logiprep/) in Elkin and [ShipOnTime](/prep-centers/shipontime/) in Henderson. Michigan’s three are [GrowthSpoke](/prep-centers/growthspoke/) in Grand Rapids, [Qualfon Logistics](/prep-centers/qualfon-logistics/) in Highland Park, and [Shiplakes](/prep-centers/shiplakes/) in Warren. Utah’s four, already in the count above, are [Uptime Fulfillment](/prep-centers/uptime-fulfillment/) in Draper, [Anata Inc.](/prep-centers/anata-inc/) and [Evobox](/prep-centers/evobox/) in Lehi, and [Boxio](/prep-centers/boxio/) in Springville. The guides are [North Carolina](/blog/best-fba-prep-centers-in-north-carolina/), [Michigan](/blog/best-fba-prep-centers-in-michigan/), and [Utah](/blog/best-fba-prep-centers-in-utah/).
 
 ## The three that do not mention FBA
 

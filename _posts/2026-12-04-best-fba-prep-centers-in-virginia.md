@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in Virginia"
 description: "Virginia has 11 prep listings and nine with a city. Eight of those nine are in Northern Virginia. Richmond is a directory lead, not an own-site city."
 date: 2026-12-04 10:20:00 -0800
-lastmod: 2026-12-04
+lastmod: 2026-12-07
 permalink: /blog/best-fba-prep-centers-in-virginia/
 section: blog
 wide: true
@@ -22,7 +22,7 @@ faqs:
 
 **Virginia has 11 prep-center listings. Nine publish a city on the center’s own site.** Two are a location from a third-party directory. Eight of the nine cities are in Northern Virginia. This is not a ranking, and there is no Northern Virginia city page. The state list is [FBA prep centers in Virginia](/fba-prep-centers/virginia/).
 
-Virginia is the largest state in this directory that did not already have a guide. Nine own-site cities ties Ohio, and Ohio has its own article. The next states after Virginia are Michigan, North Carolina, and Utah, at six each.
+Nine own-site cities ties Ohio. That guide is [Best FBA prep centers in Ohio](/blog/best-fba-prep-centers-in-ohio/). Michigan, North Carolina, and Utah also have six centers that publish a city. Those guides are [Best FBA prep centers in Michigan](/blog/best-fba-prep-centers-in-michigan/), [Best FBA prep centers in North Carolina](/blog/best-fba-prep-centers-in-north-carolina/), and [Best FBA prep centers in Utah](/blog/best-fba-prep-centers-in-utah/).
 
 ## Northern Virginia, then Wytheville
 
@@ -79,4 +79,4 @@ None of the nine mentions hazmat. A product Amazon may class as a dangerous good
 
 Confirm the street address. Northern Virginia covers a lot of highway between Alexandria and Gainesville, and Wytheville is a different drive. The questions are in [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). The carton and label rules those questions are checking are in [Amazon FBA prep requirements](/blog/amazon-fba-prep-requirements/).
 
-Five of the nine mention imports. A mention is not a broker. The national note is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/). The nearest state guide to the north is [Best FBA prep centers in Pennsylvania](/blog/best-fba-prep-centers-in-pennsylvania/). How these rows were compiled is on [about](/about/).
+Five of the nine mention imports. A mention is not a broker. The national note is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/). The nearest state guide to the north is [Best FBA prep centers in Pennsylvania](/blog/best-fba-prep-centers-in-pennsylvania/). The nearest to the south is [Best FBA prep centers in North Carolina](/blog/best-fba-prep-centers-in-north-carolina/). Henderson and Elkin in that file sit toward the Virginia line. Neither is a Northern Virginia address. How these rows were compiled is on [about](/about/).
