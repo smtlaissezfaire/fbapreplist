@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in California"
 description: "56 California prep centers in this directory, 41 with a city on their own site. A comparison by city and service mention, not a numbered ranking."
 date: 2026-12-02 12:20:00 -0800
-lastmod: 2026-12-07
+lastmod: 2026-12-14
 permalink: /blog/best-fba-prep-centers-in-california/
 section: blog
 wide: true
@@ -119,4 +119,4 @@ The same way as the rest of the directory, described on the [about page](/about/
 
 ## How to choose among them
 
-Ignore the word "best" in the title and run the checklist in [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/): dock address, when the turnaround clock starts, a written fee schedule, label placement, and a test shipment. If the goods are a container, ask the import question before you ask the per-unit question, and read [international and import prep](/services/international-import/). If you are comparing California with Oregon because of sales tax, read [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/) and price the freight. Oregon has 15 listings in this directory, 9 with a city on the site. The Oregon guide is [Best FBA prep centers in Oregon](/blog/best-fba-prep-centers-in-oregon/). Florida, the other large cluster, is covered in [Best FBA prep centers in Florida](/blog/best-fba-prep-centers-in-florida/). Utah has six centers that publish a city, and that guide is [Best FBA prep centers in Utah](/blog/best-fba-prep-centers-in-utah/). A Salt Lake City row is not a California port address.
+Ignore the word "best" in the title and run the checklist in [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/): dock address, when the turnaround clock starts, a written fee schedule, label placement, and a test shipment. If the goods are a container, ask the import question before you ask the per-unit question, and read [international and import prep](/services/international-import/). If you are comparing California with Oregon because of sales tax, read [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/) and price the freight. Oregon has 15 listings in this directory, 9 with a city on the site. The Oregon guide is [Best FBA prep centers in Oregon](/blog/best-fba-prep-centers-in-oregon/). Florida, the other large cluster, is covered in [Best FBA prep centers in Florida](/blog/best-fba-prep-centers-in-florida/). Utah has six centers that publish a city, and that guide is [Best FBA prep centers in Utah](/blog/best-fba-prep-centers-in-utah/). A Salt Lake City row is not a California port address. Nevada has five listings, every one with a city on the site: two in Las Vegas, two in Reno, and one in Henderson. None of them is a sales-tax-free row. That guide is [Best FBA prep centers in Nevada](/blog/best-fba-prep-centers-in-nevada/).

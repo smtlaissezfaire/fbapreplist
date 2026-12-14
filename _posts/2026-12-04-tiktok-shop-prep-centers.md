@@ -3,7 +3,7 @@ layout: post
 title: "How to read a TikTok Shop prep mention"
 description: "148 listings mention TikTok Shop, and 116 publish a city. TikTok’s US packaging page, updated 09/03/2026, still holds the seller responsible for the pack."
 date: 2026-12-04 11:40:00 -0800
-lastmod: 2026-12-07
+lastmod: 2026-12-14
 permalink: /blog/tiktok-shop-prep-centers/
 section: blog
 crumbs:
@@ -69,7 +69,7 @@ If the shipment is an FBA inbound, those three are the wrong starting row. If th
 
 ## What to send the center
 
-Tell them which program the order uses. Fulfilled by TikTok is TikTok’s building, and the packaging page says those sellers are outside these pack rules. Seller Shipping and TikTok Shipping are the seller’s pack, even when a center does the labor.
+Tell them which program the order uses. Fulfilled by TikTok is TikTok’s building, and the packaging page says those sellers are outside these pack rules. Seller Shipping and TikTok Shipping are the seller’s pack, even when a center does the labor. A TikTok order the center ships to the buyer is direct-to-consumer work. How that flag differs from an FBA inbound is [FBM and DTC fulfillment](/blog/fbm-fulfillment-prep-centers/).
 
 Then ask, against the September 3, 2026 page:
 

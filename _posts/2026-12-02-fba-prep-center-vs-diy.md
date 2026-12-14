@@ -3,7 +3,7 @@ layout: post
 title: "FBA prep center vs DIY: when to outsource"
 description: "When to label and pack FBA units yourself and when to hire a prep center, after Amazon ended US prep and labeling on January 1, 2026."
 date: 2026-12-02 09:40:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-14
 permalink: /blog/fba-prep-center-vs-diy/
 section: blog
 crumbs:
@@ -95,4 +95,4 @@ A fragment can be marketing, an FAQ heading, or a line that does not apply to FB
 3. Add freight to the center and storage days. Compare that total to your hours times a wage you would actually pay someone.
 4. If the center wins, send one SKU as a test. Scan their label. Then send the rest.
 
-If you are only outsourcing because of sales tax, stop and read [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/) first. A tax-free ship-to address does not decide whether you should be the one applying labels.
+If you are only outsourcing because of sales tax, stop and read [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/) first. A tax-free ship-to address does not decide whether you should be the one applying labels. The New Hampshire slice of that map, four centers with a city, is [Best FBA prep centers in New Hampshire](/blog/best-fba-prep-centers-in-new-hampshire/).

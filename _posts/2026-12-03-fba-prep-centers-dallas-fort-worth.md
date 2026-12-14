@@ -3,7 +3,7 @@ layout: post
 title: "FBA prep centers and 3PLs in Dallas–Fort Worth"
 description: "Eight own-site prep centers and 3PLs around Dallas–Fort Worth. None lists Frisco, McKinney, or the city of Dallas."
 date: 2026-12-03 16:00:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-14
 permalink: /blog/fba-prep-centers-dallas-fort-worth/
 section: blog
 wide: true
@@ -37,7 +37,7 @@ People searching for a prep center in this metro type "3PL Dallas," "3PL Plano,"
 
 ## Prep center and 3PL are not two lists
 
-Every company in the table below is in this directory because its site mentioned Amazon, FBA, FNSKU, or prep-center work. Some of them also do FBM fulfillment, storage, and the other jobs sellers mean by 3PL. [3PL Dallas TX Logistics](/prep-centers/3pl-dallas-tx-logistics/) puts 3PL in the name and publishes **Plano**. We do not keep a second list called "3PLs" and we do not rank either word. A 3PL that never mentioned prep would not be on this page. A prep center that never used the word 3PL still would.
+Every company in the table below is in this directory because its site mentioned Amazon, FBA, FNSKU, or prep-center work. All eight mention FBM or direct-to-consumer fulfillment. How to read that flag is [FBM and DTC fulfillment](/blog/fbm-fulfillment-prep-centers/). Storage and the other jobs sellers mean by 3PL are separate mentions. [3PL Dallas TX Logistics](/prep-centers/3pl-dallas-tx-logistics/) puts 3PL in the name and publishes **Plano**. We do not keep a second list called "3PLs" and we do not rank either word. A 3PL that never mentioned prep would not be on this page. A prep center that never used the word 3PL still would.
 
 ## The eight own-site cities
 

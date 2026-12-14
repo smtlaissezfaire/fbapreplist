@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in Montana"
 description: "Montana has 48 prep-center listings and 21 that publish a city. Billings and Great Falls, the directory-only leads, and why 48 is not 48 warehouses."
 date: 2026-12-03 17:00:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-14
 permalink: /blog/best-fba-prep-centers-in-montana/
 section: blog
 wide: true
@@ -94,4 +94,4 @@ Twenty-two rows use Montana only because a third-party directory said so. Severa
 
 Confirm the street address, the minimum, and whether the product is in scope (books, furniture, and hazmat are the fragments that already show exclusions). The questions are in [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). How these rows were compiled is on [about](/about/).
 
-The West Coast tax-free comparison is [Oregon](/blog/best-fba-prep-centers-in-oregon/). The East Coast one is [Delaware](/blog/best-fba-prep-centers-in-delaware/). New Hampshire’s four own-site cities are in the tax-free guide rather than a separate article, because four cities is the whole usable list.
+The West Coast tax-free comparison is [Oregon](/blog/best-fba-prep-centers-in-oregon/). The East Coast one is [Delaware](/blog/best-fba-prep-centers-in-delaware/). New Hampshire’s four own-site cities are in [Best FBA prep centers in New Hampshire](/blog/best-fba-prep-centers-in-new-hampshire/). Four cities is the whole usable list there, and six more rows are directory leads.

@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in New York"
 description: "13 New York prep centers in this directory, 11 with a city on their own site. Five are in the boroughs. Compare New Jersey too."
 date: 2026-12-03 11:20:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-14
 permalink: /blog/best-fba-prep-centers-in-new-york/
 section: blog
 wide: true
@@ -53,7 +53,7 @@ Pennsylvania is the other neighbor, with 14 listings and 12 cities on the site. 
 
 FBA prep is mentioned on 10 of the 11. The exception is [PartnerShip Inc](/prep-centers/partnership-inc/) in Stony Point, which has no service flag saved. A blank flag means we did not find the mention. It is not proof the company does nothing, and it is not an FBA-prep badge. Ask them what they actually receive.
 
-[Good To Go Packaging](/prep-centers/good-to-go-packaging/) in Brooklyn does have the FBA and FBM flags, and it does not have storage or kitting saved. The other mentions among the 11: FBM or DTC 10, kitting 9, storage 9, returns 5, import 6, Walmart WFS 3, TikTok Shop 2, photography 2, hazmat 1. Six import mentions is a question for your forwarder, not a headline that New York is the import state. The national page is [international and import prep](/services/international-import/). How to read the flag is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
+[Good To Go Packaging](/prep-centers/good-to-go-packaging/) in Brooklyn does have the FBA and FBM flags, and it does not have storage or kitting saved. The other mentions among the 11: FBM or DTC 10, kitting 9, storage 9, returns 5, import 6, Walmart WFS 3, TikTok Shop 2, photography 2, hazmat 1. How to read the FBM flag, including why a New York search still has to pick a city, is [FBM and DTC fulfillment](/blog/fbm-fulfillment-prep-centers/). Six import mentions is a question for your forwarder, not a headline that New York is the import state. The national page is [international and import prep](/services/international-import/). How to read the flag is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
 
 ## Fragments from Brooklyn, Queens, and Long Island
 

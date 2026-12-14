@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in Delaware"
 description: "Eleven Delaware listings, nine with a city. Newark has five. How that cluster sits next to New Jersey, and what the pricing fragments actually say."
 date: 2026-12-03 18:20:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-14
 permalink: /blog/best-fba-prep-centers-in-delaware/
 section: blog
 wide: true
@@ -81,4 +81,4 @@ FBA Prep Finder’s June 12, 2026 index, on 44 verified US centers, reported a h
 
 Confirm the dock address and whether your unit count clears the minimum the site actually states. The checklist is [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). Eight of these nine mention imports, which still does not make them the importer of record. That distinction is in [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
 
-The other tax-free state guides are [Montana](/blog/best-fba-prep-centers-in-montana/) and [Oregon](/blog/best-fba-prep-centers-in-oregon/). New Hampshire’s four own-site cities stay inside the tax-free guide. How these rows were compiled is on [about](/about/).
+The other tax-free state guides are [Montana](/blog/best-fba-prep-centers-in-montana/), [Oregon](/blog/best-fba-prep-centers-in-oregon/), and [New Hampshire](/blog/best-fba-prep-centers-in-new-hampshire/). New Hampshire has four own-site cities. How these rows were compiled is on [about](/about/).
