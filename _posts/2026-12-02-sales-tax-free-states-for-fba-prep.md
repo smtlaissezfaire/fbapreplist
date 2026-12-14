@@ -3,7 +3,7 @@ layout: post
 title: "Sales-tax-free states for FBA prep: Oregon, Delaware, Montana, and New Hampshire"
 description: "What no statewide sales tax does and does not change for FBA prep, with this directory’s counts for Oregon, Delaware, Montana, and New Hampshire."
 date: 2026-12-02 13:00:00 -0800
-lastmod: 2026-12-07
+lastmod: 2026-12-14
 permalink: /blog/sales-tax-free-states-for-fba-prep/
 section: blog
 wide: true
@@ -86,12 +86,12 @@ FBA Prep Finder’s June 2026 index reported higher median entry rates in tax-fr
 
 ### New Hampshire
 
-Ten listings, and only four with a city on the center’s site. Six are directory-only state. Four named cities is the whole usable list, which is why New Hampshire does not have its own guide. The four centers are here.
+Ten listings, and only four with a city on the center’s site. Six are directory-only state. Four named cities is the whole usable list. The city write-up is [Best FBA prep centers in New Hampshire](/blog/best-fba-prep-centers-in-new-hampshire/). The four centers are here.
 
-- [American Warehouse](/prep-centers/american-warehouse/) in Nashua mentions FBA, FBM, storage, and imports. No pricing fragment was saved.
-- [Heroic Prep](/prep-centers/heroic-prep/) in Merrimack mentions FBA, storage, and hazmat, and does not mention FBM. Checked November 24, 2026, the pricing fragment includes "$1.75 per unit" at 2,000 units a month and "$1.50 per unit" at 4,000. The minimum fragment is about taking clients who have sold on Amazon for at least a year. That is a seller-qualification line, not a unit minimum, and it is cut off.
-- [Prep Partners Group](/prep-centers/prep-partners-group/) in Rochester mentions FBA, FBM, storage, imports, and hazmat. No pricing fragment was saved.
-- [United States Prep](/prep-centers/united-states-prep/) in Salem has FBA as the only service flag saved. No storage flag, no import flag, and no pricing fragment.
+- [American Warehouse](/prep-centers/american-warehouse/) in Nashua mentions FBA, FBM, returns, kitting, storage, and imports. No pricing fragment was saved.
+- [Heroic Prep](/prep-centers/heroic-prep/) in Merrimack mentions FBA, kitting, storage, and hazmat, and does not mention FBM. Checked November 24, 2026, the pricing fragment includes "$1.75 per unit" at 2,000 units a month and "$1.50 per unit" at 4,000. The minimum fragment is about taking clients who have sold on Amazon for at least a year. That is a seller-qualification line, not a unit minimum, and it is cut off.
+- [Prep Partners Group](/prep-centers/prep-partners-group/) in Rochester mentions FBA, FBM, TikTok, returns, kitting, storage, imports, and hazmat. No pricing fragment was saved.
+- [United States Prep](/prep-centers/united-states-prep/) in Salem has FBA and kitting saved. No FBM flag, no storage flag, no import flag, and no pricing fragment.
 
 Three directory leads also say Nashua: Instant Fulfillment, One Stop Prep, and Northeast Prep Solutions. They are not American Warehouse, and they are not a second Nashua building we confirmed. Prepare Less is a Hampton directory lead. Ultimate Prep Center is a Milford directory lead. Prime Zero Prep has no city in the directory text we saved. Counting those six with the four would turn "ten New Hampshire warehouses" into the same mistake as Montana’s 48.
 

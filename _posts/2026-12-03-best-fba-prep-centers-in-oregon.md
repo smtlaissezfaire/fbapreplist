@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in Oregon"
 description: "Oregon has 15 FBA prep listings and nine with a city. Portland and Hillsboro are four of them. Adrian and Sisters are not the Portland metro."
 date: 2026-12-03 17:40:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-14
 permalink: /blog/best-fba-prep-centers-in-oregon/
 section: blog
 wide: true
@@ -22,7 +22,7 @@ faqs:
 
 **Oregon has 15 prep-center listings. Nine publish a city on the center’s own site.** The other six are a browsing state from a third-party directory. This is not a ranking. Portland’s own-site count is two centers, not a metro of fifteen.
 
-Oregon is in the tax-free set with Delaware, Montana, and New Hampshire. The tax article is [prep centers in states with no statewide sales tax](/blog/sales-tax-free-states-for-fba-prep/). The state list is [FBA prep centers in Oregon](/fba-prep-centers/oregon/). There is no Portland city page.
+Oregon is in the tax-free set with Delaware, Montana, and New Hampshire. The tax article is [prep centers in states with no statewide sales tax](/blog/sales-tax-free-states-for-fba-prep/). New Hampshire’s four own-site cities are in [Best FBA prep centers in New Hampshire](/blog/best-fba-prep-centers-in-new-hampshire/). The state list is [FBA prep centers in Oregon](/fba-prep-centers/oregon/). There is no Portland city page.
 
 ## Where the nine actually are
 

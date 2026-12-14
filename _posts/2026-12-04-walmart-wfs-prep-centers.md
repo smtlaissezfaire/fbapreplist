@@ -3,7 +3,7 @@ layout: post
 title: "How to read a Walmart WFS prep mention"
 description: "82 listings mention Walmart WFS, and 58 of those publish a city. Every one of the 82 also mentions FBA. The badge is not a Walmart label job."
 date: 2026-12-04 11:00:00 -0800
-lastmod: 2026-12-07
+lastmod: 2026-12-14
 permalink: /blog/walmart-wfs-prep-centers/
 section: blog
 crumbs:
@@ -49,7 +49,7 @@ Those named centers are examples of where the flag landed. They are not the 58, 
 
 Amazon’s packaging overview, dated [July 7, 2026](https://sell.amazon.com/blog/fba-packaging-prep-labeling){:rel="nofollow noopener" target="_blank"}, still requires a scannable barcode on the unit, with the label on the outside of any bag or bubble. That is the FBA inbound. The walk-through is [Amazon FBA prep requirements](/blog/amazon-fba-prep-requirements/). Amazon stopped offering its own US prep and item-labeling service on January 1, 2026, which is why a prep center is in the FBA path at all. That change is [Amazon FBA prep services ended](/blog/amazon-fba-prep-services-ended/).
 
-Walmart’s overview describes a different outbound: Walmart-branded packaging for a Walmart.com order, after the seller has sent inventory in. Printing an FNSKU does not answer Walmart’s inbound. A center can mention both, and all 82 WFS rows in this directory also mention FBA, which only means both words appeared. It does not mean one work instruction covers both channels.
+Walmart’s overview describes a different outbound: Walmart-branded packaging for a Walmart.com order, after the seller has sent inventory in. Printing an FNSKU does not answer Walmart’s inbound. A center can mention both, and all 82 WFS rows in this directory also mention FBA, which only means both words appeared. It does not mean one work instruction covers both channels. Merchant-fulfilled and direct-to-consumer orders are a third handoff. The flag for that work is [FBM and DTC fulfillment](/blog/fbm-fulfillment-prep-centers/).
 
 ## What to ask
 

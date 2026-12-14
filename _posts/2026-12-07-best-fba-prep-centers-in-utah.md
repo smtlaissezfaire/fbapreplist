@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in Utah"
 description: "Utah has eight prep listings and six with a city. Lehi has two. Enoch is in Iron County, not on the Salt Lake City corridor."
 date: 2026-12-07 10:20:00 -0800
-lastmod: 2026-12-07
+lastmod: 2026-12-14
 permalink: /blog/best-fba-prep-centers-in-utah/
 section: blog
 wide: true
@@ -89,7 +89,7 @@ Every Utah row in this file has the sales-tax-free flag set to N. The states whe
 
 ## Utah next to the other western guides
 
-California has 41 centers that publish a city. The Los Angeles–area belt inside that count is 34, and it already includes the two Orange County cities this directory has on an own-site address, Anaheim and Brea. Those guides are [Best FBA prep centers in California](/blog/best-fba-prep-centers-in-california/) and [Best FBA prep centers and 3PLs in Los Angeles](/blog/best-fba-prep-centers-in-los-angeles/). A container that has to move inland to Utah is a freight decision this directory does not price.
+California has 41 centers that publish a city. The Los Angeles–area belt inside that count is 34, and it already includes the two Orange County cities this directory has on an own-site address, Anaheim and Brea. Those guides are [Best FBA prep centers in California](/blog/best-fba-prep-centers-in-california/) and [Best FBA prep centers and 3PLs in Los Angeles](/blog/best-fba-prep-centers-in-los-angeles/). A container that has to move inland to Utah is a freight decision this directory does not price. Nevada has five own-site cities and no directory-only rows. Las Vegas and Reno are both in that file, and Henderson is not Las Vegas. The guide is [Best FBA prep centers in Nevada](/blog/best-fba-prep-centers-in-nevada/). Every Nevada row has the sales-tax-free flag set to N, the same as every Utah row.
 
 Michigan and North Carolina also have six centers that publish a city. Those guides are [Best FBA prep centers in Michigan](/blog/best-fba-prep-centers-in-michigan/) and [Best FBA prep centers in North Carolina](/blog/best-fba-prep-centers-in-north-carolina/).
 

@@ -3,7 +3,7 @@ layout: post
 title: "FBA bundling and kitting"
 description: "396 listings mention bundling or kitting. Amazon’s July 7, 2026 overview says a set has to be one package, marked sold as a set. A badge is not that pack-out."
 date: 2026-12-04 12:20:00 -0800
-lastmod: 2026-12-07
+lastmod: 2026-12-14
 permalink: /blog/fba-bundling-and-kitting/
 section: blog
 crumbs:
@@ -57,7 +57,7 @@ These are verbatim fragments from the sites. They show that kitting is often a d
 - [Global Partner Warehouse](/prep-centers/global-partner-warehouse/) in Katy, Texas, saved "$0.13 per unit" next to "Bundling, per bundle" and a separate "$0.66 per unit" that the Houston guide does not treat as the same job. See [Houston](/blog/best-fba-prep-centers-in-houston/).
 - [Pegasus Prep](/prep-centers/pegasus-prep/) in Fort Wayne, Indiana, saved "$0.50 / unit Bundling, 2 units — includes the wrap base +," plus a "$0.30 / unit Bubble wrap, fragile items" line. The bundling line still ends at "base +." See [Indiana](/blog/best-fba-prep-centers-in-indiana/).
 - [MD3PL Services](/prep-centers/md3pl-services/) in Hanover, Maryland, checked December 2, 2026, saved "$0.55 / unit" next to "Set / Bundle of 1 Bundle + FNSKU label". "Bundle of 1" is what the fragment says. Do not expand it into a price for a six-piece set.
-- [Heroic Prep](/prep-centers/heroic-prep/) in Merrimack, New Hampshire, saved "$1.25 per unit Bundles of 5 or less are charged as 2 units, based on your volume pricing." The New Hampshire centers are listed in [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/), not in a separate state guide.
+- [Heroic Prep](/prep-centers/heroic-prep/) in Merrimack, New Hampshire, saved "$1.25 per unit Bundles of 5 or less are charged as 2 units, based on your volume pricing." The New Hampshire centers are in [Best FBA prep centers in New Hampshire](/blog/best-fba-prep-centers-in-new-hampshire/) and in [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/).
 
 [SL Prep](/prep-centers/sl-prep/) in Gahanna, Ohio, saved an all-inclusive prep line that continues through "2-Unit Bundling." The two-unit price is not in the fragment. That is the Ohio pattern: the kitting flag is on the row, and the bundle math is not. See [Ohio](/blog/best-fba-prep-centers-in-ohio/).
 

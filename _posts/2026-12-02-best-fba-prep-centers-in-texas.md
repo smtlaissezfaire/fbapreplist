@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in Texas"
 description: "39 Texas prep centers in this directory, and 22 with a city on their own site. Houston and Dallas–Fort Worth, separated from directory-only leads."
 date: 2026-12-02 11:00:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-14
 permalink: /blog/best-fba-prep-centers-in-texas/
 section: blog
 wide: true
@@ -38,6 +38,8 @@ Own-site cities only:
 **Elsewhere, 4.** [Eagle Fulfillment Solutions](/prep-centers/eagle-fulfillment-solutions/) in College Station, [e53 Fulfillment](/prep-centers/e53-fulfillment/) in Georgetown, [eFulfillment Pro](/prep-centers/efulfillment-pro/) in Spicewood, and [Brown Box Ninja](/prep-centers/brown-box-ninja/) in Temple. College Station and Georgetown are not Houston. Spicewood is west of Austin, in the Hill Country. Temple is on the I-35 corridor between Austin and Waco. Do not fold them into either metro to make the metro look larger.
 
 10 + 8 + 4 = 22.
+
+Twenty of these 22 mention FBM or direct-to-consumer fulfillment. The two that do not are [PrepFlow Prime](/prep-centers/prepflow-prime/) and [Rollun](/prep-centers/rollun/), both in Houston. All eight Dallas–Fort Worth own-site rows mention it, and none of those cities is Dallas. How to read that flag is [FBM and DTC fulfillment](/blog/fbm-fulfillment-prep-centers/).
 
 ## The 17 without an address on the site
 
