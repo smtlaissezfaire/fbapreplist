@@ -87,7 +87,8 @@ module FBAPrepList
     ["unit_pricing_excerpt", "pricing_source_url", "Unit pricing"],
     ["minimum_excerpt", "minimum_source_url", "Minimums"],
     ["setup_fee_excerpt", "setup_source_url", "Setup fee"],
-    ["turnaround_excerpt", "turnaround_source_url", "Turnaround"]
+    ["turnaround_excerpt", "turnaround_source_url", "Turnaround"],
+    ["warehouse_excerpt", "warehouse_source_url", "Warehouses"]
   ].freeze
 
   # Keep a published URL when a display name is corrected.
@@ -815,6 +816,7 @@ module FBAPrepList
       add.call(row["minimum_source_url"], "Minimums")
       add.call(row["setup_source_url"], "Setup fee")
       add.call(row["turnaround_source_url"], "Turnaround")
+      add.call(row["warehouse_source_url"], "Warehouses")
       bucket.map do |url, labels|
         { "url" => url, "label" => "#{labels.join(', ')} — #{display_url(url)}" }
       end
