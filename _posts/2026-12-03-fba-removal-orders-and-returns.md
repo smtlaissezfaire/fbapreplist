@@ -3,7 +3,7 @@ layout: post
 title: "FBA removal orders and returns: what a prep center can do"
 description: "254 centers mention returns or removals. What the saved fragments actually say, and what they do not. No invented removal fees."
 date: 2026-12-03 13:20:00 -0800
-lastmod: 2026-12-07
+lastmod: 2026-12-16
 permalink: /blog/fba-removal-orders-and-returns/
 section: blog
 wide: false
@@ -47,7 +47,7 @@ Until those answers are in an email, a "returns" badge is a mention, not a scope
 
 These are verbatim pieces of the site. They are not quotes we negotiated, and they are not Amazon's fees.
 
-[Shipux](/prep-centers/shipux/) in Downers Grove, Illinois, checked November 24, 2026, has a pricing fragment that includes "$2.50/item FBA Removal Orders from" and then stops. A different fragment on the same listing is "$1.50/item Online Arbitrage (50–500 items)." The removal line does not finish, so it is not a tariff you can put in a spreadsheet. The Illinois article explains why another fragment on that listing, the one that looks like a minimum, reads like a scraped comparison rather than a policy. See [Best FBA prep centers in Illinois](/blog/best-fba-prep-centers-in-illinois/).
+[Shipux](/prep-centers/shipux/) in Downers Grove, Illinois, checked November 24, 2026, has a pricing fragment that includes "$2.50/item FBA Removal Orders from" and then stops. A different fragment on the same listing is "$1.50/item Online Arbitrage (50–500 items)." The removal line does not finish, so it is not a tariff you can put in a spreadsheet. Shipux confirmed on December 14, 2026 that there is no monthly minimum, and the scraped comparison line that mentioned 200 orders per month is no longer on the listing. See [Best FBA prep centers in Illinois](/blog/best-fba-prep-centers-in-illinois/).
 
 [Dispatch Fulfillment](/prep-centers/dispatch-fulfillment/) in Vandergrift, Pennsylvania, checked December 2, 2026, has "$0.50 per item for Amazon removal (standard size)" and a note that pricing varies by complexity. A third fragment is "$0.65 per unit with a max price…" "Standard size" is their phrase. It does not define itself in the text we saved. The Pennsylvania article is [Best FBA prep centers in Pennsylvania](/blog/best-fba-prep-centers-in-pennsylvania/).
 

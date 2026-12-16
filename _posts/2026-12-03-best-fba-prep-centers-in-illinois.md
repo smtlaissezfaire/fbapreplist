@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in Illinois"
 description: "19 Illinois prep centers in this directory, 14 with a city on their own site. Pekin has two. None of the saved cities is Chicago."
 date: 2026-12-03 12:40:00 -0800
-lastmod: 2026-12-07
+lastmod: 2026-12-16
 permalink: /blog/best-fba-prep-centers-in-illinois/
 section: blog
 wide: true
@@ -66,7 +66,7 @@ Returns matter on this list because two of the fragments below use the words. Th
 Five of the 14 have a unit-pricing fragment, and five have a minimum fragment. They are not the same five in every case. Fragments are incomplete sentences. Examples from pages checked November 24, 2026:
 
 - [Sprout](/prep-centers/sprout/) in Pekin: "$0.75/unit FNSKU labeling Receiving, inspection, quality control Prep turnaround time of 72 hours Outbound shipment creation Custom portal…" and "$0.65/unit FNSKU labeling Receiving, inspection, quality control Prep turnaround time of 48 hours Outbound shipment creation Custom portal…" Two label lines on one site are a reason to ask which volume each one applies to, not a reason to average them.
-- [Shipux](/prep-centers/shipux/) in Downers Grove: "$0.65 per item" next to storage wording, "$2.50/item FBA Removal Orders from" which stops there, and "$1.50/item Online Arbitrage (50–500 items)." The removal line is a fragment about removals, not a finished removal tariff. The minimum fragment on the same listing looks like a scraped comparison table, not a single Shipux policy sentence. Do not read "200 orders/month" out of that scrape as their rule until they confirm it.
+- [Shipux](/prep-centers/shipux/) in Downers Grove: "$0.65 per item" next to storage wording, "$2.50/item FBA Removal Orders from" which stops there, and "$1.50/item Online Arbitrage (50–500 items)." The removal line is a fragment about removals, not a finished removal tariff. Shipux confirmed on December 14, 2026 that they have no monthly minimum and no setup fees. The listing no longer includes the scraped comparison line that mentioned 200 orders per month.
 - [Hardway Enterprises](/prep-centers/hardway-enterprises/) in Homer Glen: "$0.75/unit at 1,000+" and "$0.85 / unit View FBA prep → 🔄 Returns Processing Receive, inspect, and restock or dispose of customer returns — with full visibility in…" Ask which service the 85 cents is for. The saved line still ends with an ellipsis.
 - [LuckyPrep](/prep-centers/luckyprep/) in Vernon Hills: "$0.27 per unit" and "$1.58 per unit," both with a footnote marker still attached and no service named in the text we saved.
 - [PrepFort](/prep-centers/prepfort/) in Aurora: "$0.65/unit)," "$0.95/unit)," and "$1.25/unit)."
