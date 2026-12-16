@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "How to read an FBM and DTC fulfillment mention"
-description: "392 listings mention FBM or direct-to-consumer fulfillment, and 281 publish a city. The badge is a customer shipment, not an FBA inbound."
+description: "391 listings mention FBM or direct-to-consumer fulfillment, and 280 publish a city. The badge is a customer shipment, not an FBA inbound."
 date: 2026-12-14 10:20:00 -0800
-lastmod: 2026-12-14
+lastmod: 2026-12-16
 permalink: /blog/fbm-fulfillment-prep-centers/
 section: blog
 crumbs:
@@ -12,16 +12,16 @@ crumbs:
   - { label: FBM, url: /blog/fbm-fulfillment-prep-centers/ }
 faqs:
   - q: "Does an FBM badge mean the center preps FBA shipments?"
-    a: "No. It means the website mentioned FBM or direct-to-consumer fulfillment. 382 of the 392 also mention FBA prep. Ten do not. A sentence about shipping a customer order is not an FNSKU job."
+    a: "No. It means the website mentioned FBM or direct-to-consumer fulfillment. 382 of the 391 also mention FBA prep. Nine do not. A sentence about shipping a customer order is not an FNSKU job."
   - q: "How many listings mention FBM or DTC fulfillment?"
-    a: "392 of 440. 281 publish a city on the center’s own site. Five more have an own-site address with no city saved. 106 are a state from a third-party directory."
+    a: "391 of 439. 280 publish a city on the center’s own site. Five more have an own-site address with no city saved. 106 are a state from a third-party directory."
   - q: "Is there an own-site center in the city of Dallas with this flag?"
     a: "No. All eight Dallas–Fort Worth centers that publish a city mention FBM, and none of those cities is Dallas. Plano and Garland have two each. Fort Worth, Carrollton, Grapevine, and Lewisville have one each."
 ---
 
-**392 of the 440 listings mention FBM or direct-to-consumer fulfillment.** 286 of those take the state from an address on the center’s own site. 281 of the 286 publish a city. Five have an own-site address and no city saved. 106 are a browsing state from a third-party directory. The badge is a sentence on a public page, checked November 24, 2026 or December 2, 2026. It is not an audit of a pick-and-pack line.
+**391 of the 439 listings mention FBM or direct-to-consumer fulfillment.** 285 of those take the state from an address on the center’s own site. 280 of the 285 publish a city. Five have an own-site address and no city saved. 106 are a browsing state from a third-party directory. The badge is a sentence on a public page, checked November 24, 2026 or December 2, 2026. It is not an audit of a pick-and-pack line.
 
-The filter is [FBM and DTC fulfillment centers](/services/fbm-dtc-fulfillment/). This page is how to read it. It is not a ranking of the 392.
+The filter is [FBM and DTC fulfillment centers](/services/fbm-dtc-fulfillment/). This page is how to read it. It is not a ranking of the 391.
 
 ## What Amazon’s page says FBM is
 
@@ -37,7 +37,7 @@ FBA prep is the inbound to Amazon. Amazon’s packaging overview, dated [July 7,
 
 FBM and DTC fulfillment are the outbound to the person who bought the item. Someone picks the unit, packs that order, and hands it to a carrier inside a handling time. Amazon’s page puts the confirm-shipment clock on the seller’s account. A center can do the labor. The account Amazon measures is still the seller’s.
 
-382 of the 392 also mention FBA prep. Both words on one website are not one work instruction. Ten mention FBM and do not mention FBA. If the shipment is an FBA inbound, those ten are the wrong starting row. If the shipment is a customer order, the missing FBA badge was never the requirement.
+382 of the 391 also mention FBA prep. Both words on one website are not one work instruction. Nine mention FBM and do not mention FBA. If the shipment is an FBA inbound, those nine are the wrong starting row. If the shipment is a customer order, the missing FBA badge was never the requirement.
 
 48 listings do not mention FBM or DTC at all. 24 of those are own-site rows. 24 are directory leads. A center can be a fit for an FBA inbound and still have no saved mention of shipping a customer order. Ask before you send both jobs to the same dock.
 
@@ -65,16 +65,15 @@ These five mention FBM and have an address on the site with no city saved. They 
 - [Mountain Home Prep and Ship](/prep-centers/mountain-home-prep-and-ship/), Montana
 - [Spring Creek Prep and Ship](/prep-centers/spring-creek-prep-and-ship/), Montana
 
-281 + 5 = 286 own-site rows with the flag. The other 106 are directory leads.
+280 + 5 = 285 own-site rows with the flag. The other 106 are directory leads.
 
-## The ten that do not mention FBA
+## The nine that do not mention FBA
 
-A fulfillment mention is not an FBA mention. These ten have the FBM flag and not the FBA flag:
+A fulfillment mention is not an FBA mention. These nine have the FBM flag and not the FBA flag:
 
 - [Ecom Prep'n Pack](/prep-centers/ecom-prep-n-pack/) in Chatsworth, California, own site
 - [Medallion Fulfillment & Logistics](/prep-centers/medallion-fulfillment-logistics/) in Chatsworth, California, own site
 - [Resin Logistics](/prep-centers/resin-logistics/) in Peoria, Illinois, own site
-- [Indy Prep](/prep-centers/indy-prep/) in Noblesville, Indiana, own site
 - [Network Prep](/prep-centers/network-prep/) in Lafayette, Oregon, own site
 - [Fulfillville](/prep-centers/fulfillville/) in Philadelphia, Pennsylvania, own site
 - [Noah's Ark Fulfillment Warehouse LLC](/prep-centers/noah-s-ark-fulfillment-warehouse-llc/) in Herndon, Virginia, own site
@@ -86,24 +85,24 @@ Three of these are also the TikTok-without-FBA rows named in [TikTok Shop prep](
 
 ## What else the flag is not
 
-366 of the 392 also mention storage. 26 do not. A fulfillment sentence is not a storage sentence.
+365 of the 391 also mention storage. 26 do not. A fulfillment sentence is not a storage sentence.
 
 244 mention returns or removals. See [FBA removal orders and returns](/blog/fba-removal-orders-and-returns/). Amazon’s FBM page says it automatically enrolls sellers in a prepaid returns label program for US sales, and that the seller needs to respond to return requests within 24 hours. A directory badge is not that response.
 
-79 also mention Walmart WFS. 147 also mention TikTok Shop. Those channels have their own pack rules. See [Walmart WFS prep](/blog/walmart-wfs-prep-centers/) and [TikTok Shop prep](/blog/tiktok-shop-prep-centers/).
+80 also mention Walmart WFS. 147 also mention TikTok Shop. Those channels have their own pack rules. See [Walmart WFS prep](/blog/walmart-wfs-prep-centers/) and [TikTok Shop prep](/blog/tiktok-shop-prep-centers/).
 
 360 also mention kitting. A kit that ships to a customer is still a kit. See [FBA bundling and kitting](/blog/fba-bundling-and-kitting/).
 
 ## What to ask a provider
 
-Ask when the order does not go to an Amazon fulfillment center. Amazon’s page names heavy, bulky, slow-moving, and temperature-sensitive products that cannot be sold through FBA as products sellers fulfill themselves. That list is Amazon’s. It is not a finding we counted on these 392 sites.
+Ask when the order does not go to an Amazon fulfillment center. Amazon’s page names heavy, bulky, slow-moving, and temperature-sensitive products that cannot be sold through FBA as products sellers fulfill themselves. That list is Amazon’s. It is not a finding we counted on these 391 sites.
 
 Ask in writing when the same building is supposed to prep FBA inbounds and ship customer orders. 382 sites mentioned both. The mention is the start of the question.
 
 1. Is this carton an FBA inbound, an Amazon FBM order, or a non-Amazon order? If it is more than one, ask for two pack specs.
 2. Who buys the label, and whose handling time is on the selling account? Amazon’s page puts the confirm-shipment clock on the seller.
-3. Where does the unit sit between orders, and is that storage the same minimum as the FBA account? 26 of the 392 have no storage mention.
+3. Where does the unit sit between orders, and is that storage the same minimum as the FBA account? 26 of the 391 have no storage mention.
 4. Where does a return go, and who answers the buyer? 244 mentioned returns. The mention is not a same-day reply on the seller’s account.
 5. If the order is Walmart or TikTok, which pack rules apply? The WFS and TikTok guides are the citations. An FBM flag does not replace them.
 
-Open [FBM and DTC fulfillment centers](/services/fbm-dtc-fulfillment/), then the state page, then the center. Prefer a row with a city on the center’s site when you are ready to ship. The rest of the vetting list is [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). Per-unit scraps in this directory are mostly FBA lines. An FBM mention next to a dollar fragment is not a pick-and-pack price unless the words next to the number say so. How the 392 flags were saved is on [about](/about/).
+Open [FBM and DTC fulfillment centers](/services/fbm-dtc-fulfillment/), then the state page, then the center. Prefer a row with a city on the center’s site when you are ready to ship. The rest of the vetting list is [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). Per-unit scraps in this directory are mostly FBA lines. An FBM mention next to a dollar fragment is not a pick-and-pack price unless the words next to the number say so. How the 391 flags were saved is on [about](/about/).
