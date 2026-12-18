@@ -20,7 +20,7 @@ bundle exec jekyll serve
 
 ## Data
 
-`_data/centers.csv` is the publishable subset: rows whose `url_status` is `ok`. This edition has 439 centers in 40 states. December 16, 2026 owner corrections updated Shipux, NOW Fulfillment, and LuckyPrep, and removed Indy Prep. Column notes are in `_data/centers-README.md`.
+`_data/centers.csv` is the publishable subset: rows whose `url_status` is `ok`. This edition has 438 centers in 40 states. December 18, 2026 owner corrections updated MGM Prep and Ship and removed Big Sky Prep N Ship. December 16, 2026 owner corrections updated Shipux, NOW Fulfillment, and LuckyPrep, and removed Indy Prep. Column notes are in `_data/centers-README.md`.
 
 To refresh the directory:
 

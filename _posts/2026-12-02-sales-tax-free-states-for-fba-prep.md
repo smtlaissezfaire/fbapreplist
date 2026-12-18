@@ -3,7 +3,7 @@ layout: post
 title: "Sales-tax-free states for FBA prep: Oregon, Delaware, Montana, and New Hampshire"
 description: "What no statewide sales tax does and does not change for FBA prep, with this directory’s counts for Oregon, Delaware, Montana, and New Hampshire."
 date: 2026-12-02 13:00:00 -0800
-lastmod: 2026-12-14
+lastmod: 2026-12-18
 permalink: /blog/sales-tax-free-states-for-fba-prep/
 section: blog
 wide: true
@@ -18,9 +18,9 @@ faqs:
   - q: "Does a prep center in Oregon or Delaware make my Amazon sales tax-free?"
     a: "No. A state with no general statewide sales tax is not the same thing as tax-free Amazon orders. Marketplace tax on the customer, and your own nexus and use tax, are questions for a CPA. This page is not tax advice."
   - q: "How many tax-free-state prep centers are in this directory?"
-    a: "84 listings are flagged because their filtering state is Delaware, Montana, New Hampshire, or Oregon. The split is Montana 48, Oregon 15, Delaware 11, and New Hampshire 10. Alaska is on the site’s tax-free list and has zero listings. Many of the Montana rows do not have a city on the center’s own site."
+    a: "83 listings are flagged because their filtering state is Delaware, Montana, New Hampshire, or Oregon. The split is Montana 47, Oregon 15, Delaware 11, and New Hampshire 10. Alaska is on the site’s tax-free list and has zero listings. Many of the Montana rows do not have a city on the center’s own site."
   - q: "Why is Montana’s count misleading?"
-    a: "48 centers are filed under Montana. 21 have a city on their own website. Five more have an own-site address with no city saved. The other 22 use a state from a third-party directory because no US address was found on the site. Read the directory-only listings as leads, not as confirmed Montana warehouses."
+    a: "47 centers are filed under Montana. 20 have a city on their own website. Five more have an own-site address with no city saved. The other 22 use a state from a third-party directory because no US address was found on the site. Read the directory-only listings as leads, not as confirmed Montana warehouses."
 ---
 
 Oregon, Delaware, Montana, and New Hampshire do not levy a general statewide sales tax. Sellers ship inventory to prep centers in those states hoping the wholesale purchase, the supplies, or the prep charge will not pick up a state sales tax. That hope is narrower than the ads. It does not make the customer’s Amazon order tax-free, and it does not erase nexus or use tax anywhere else. This page is background, not tax advice. The listings behind it are on [prep centers in states with no statewide sales tax](/fba-prep-centers/sales-tax-free-states/).
@@ -52,20 +52,20 @@ The [disclaimer](/disclaimer/) says the same thing in shorter form: the tax-free
 
 ## How many centers we list, and how many have an address
 
-The directory flags a center when the state used for browsing is Delaware, Montana, New Hampshire, Oregon, or Alaska. Alaska has **zero** listings. The other four sum to **84**:
+The directory flags a center when the state used for browsing is Delaware, Montana, New Hampshire, Oregon, or Alaska. Alaska has **zero** listings. The other four sum to **83**:
 
 | State | Listings | Own-site address, with a city | Own-site address, no city saved | State from a third-party directory only | State page |
 | --- | --- | --- | --- | --- | --- |
-| Montana | 48 | 21 | 5 | 22 | [Montana](/fba-prep-centers/montana/) |
+| Montana | 47 | 20 | 5 | 22 | [Montana](/fba-prep-centers/montana/) |
 | Oregon | 15 | 9 | 0 | 6 | [Oregon](/fba-prep-centers/oregon/) |
 | Delaware | 11 | 9 | 0 | 2 | [Delaware](/fba-prep-centers/delaware/) |
 | New Hampshire | 10 | 4 | 0 | 6 | [New Hampshire](/fba-prep-centers/new-hampshire/) |
 
 "Own-site address, with a city" means the center’s website contained a US city and state. "No city saved" means we found an address on the site and did not save a city from it. "Third-party directory only" means we did not find a US address on the site, so the state is the one a discovery directory published, and the listing says so. Those rows are leads. They are not confirmed warehouses in that state.
 
-### Montana is not "48 warehouses"
+### Montana is not "47 warehouses"
 
-This is the number people misuse. Forty-eight listings use Montana as the browsing state. Twenty-one of them publish a city on their own site: Billings 6, Great Falls 5, Columbus 2, Joliet 2, and one each in Ballantine, Belt, Edgar, Huntley, Lavina, and Pompeys Pillar. Five more have an own-site address with no city saved. The other 22 are directory-only state. If you need a building you can put on a carrier form, start with the 21, and still confirm the dock address. Tax-free interest in Montana is real. A count of 48 warehouses is not. The city-by-city list, including the Billings fragments that share wording, is [Best FBA prep centers in Montana](/blog/best-fba-prep-centers-in-montana/).
+This is the number people misuse. Forty-seven listings use Montana as the browsing state. Twenty of them publish a city on their own site: Billings 6, Great Falls 5, Columbus 2, Joliet 2, and one each in Ballantine, Belt, Edgar, Huntley, and Pompeys Pillar. Five more have an own-site address with no city saved. The other 22 are directory-only state. If you need a building you can put on a carrier form, start with the 20, and still confirm the dock address. Tax-free interest in Montana is real. A count of 47 warehouses is not. The city-by-city list, including the Billings fragments that share wording, is [Best FBA prep centers in Montana](/blog/best-fba-prep-centers-in-montana/). Lavina is not on that list: Big Sky Prep N Ship was removed on December 18, 2026 at the owner’s request.
 
 ### Oregon
 
@@ -93,7 +93,7 @@ Ten listings, and only four with a city on the center’s site. Six are director
 - [Prep Partners Group](/prep-centers/prep-partners-group/) in Rochester mentions FBA, FBM, TikTok, returns, kitting, storage, imports, and hazmat. No pricing fragment was saved.
 - [United States Prep](/prep-centers/united-states-prep/) in Salem has FBA and kitting saved. No FBM flag, no storage flag, no import flag, and no pricing fragment.
 
-Three directory leads also say Nashua: Instant Fulfillment, One Stop Prep, and Northeast Prep Solutions. They are not American Warehouse, and they are not a second Nashua building we confirmed. Prepare Less is a Hampton directory lead. Ultimate Prep Center is a Milford directory lead. Prime Zero Prep has no city in the directory text we saved. Counting those six with the four would turn "ten New Hampshire warehouses" into the same mistake as Montana’s 48.
+Three directory leads also say Nashua: Instant Fulfillment, One Stop Prep, and Northeast Prep Solutions. They are not American Warehouse, and they are not a second Nashua building we confirmed. Prepare Less is a Hampton directory lead. Ultimate Prep Center is a Milford directory lead. Prime Zero Prep has no city in the directory text we saved. Counting those six with the four would turn "ten New Hampshire warehouses" into the same mistake as Montana’s 47.
 
 Heroic Prep is the only one of the four with a pricing fragment. One volume ladder is not a New Hampshire rate.
 
@@ -103,7 +103,7 @@ Alaska is in the directory’s tax-free code list because it has no statewide ge
 
 Utah is not in the five. Every Utah row in this directory has the sales-tax-free flag set to N. The six centers that publish a city there, including EPS Fulfillment in Salt Lake City and the two in Lehi, are in [Best FBA prep centers in Utah](/blog/best-fba-prep-centers-in-utah/). A Draper or Lehi address is not an Oregon or Montana address on this list.
 
-## How to use the 84 listings
+## How to use the 83 listings
 
 Open the [tax-free index](/fba-prep-centers/sales-tax-free-states/), then the state page, then the center. Prefer rows with a city on the center’s site when you are ready to ship. For a directory-only row, email the center and ask for the street address before you promise a carrier anything.
 
