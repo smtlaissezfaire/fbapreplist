@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "Best FBA prep centers in Montana"
-description: "Montana has 48 prep-center listings and 21 that publish a city. Billings and Great Falls, the directory-only leads, and why 48 is not 48 warehouses."
+description: "Montana has 47 prep-center listings and 20 that publish a city. Billings and Great Falls, the directory-only leads, and why 47 is not 47 warehouses."
 date: 2026-12-03 17:00:00 -0800
-lastmod: 2026-12-14
+lastmod: 2026-12-18
 permalink: /blog/best-fba-prep-centers-in-montana/
 section: blog
 wide: true
@@ -12,27 +12,27 @@ crumbs:
   - { label: Blog, url: /blog/ }
   - { label: Montana, url: /blog/best-fba-prep-centers-in-montana/ }
 faqs:
-  - q: "Are there 48 FBA prep warehouses in Montana?"
-    a: "No. The directory has 48 Montana listings. Twenty-one publish a city on the center’s own site, five more have an own-site address with no city saved, and 22 are a state taken from a third-party directory only. Those 22 are leads, not confirmed warehouses."
+  - q: "Are there 47 FBA prep warehouses in Montana?"
+    a: "No. The directory has 47 Montana listings. Twenty publish a city on the center’s own site, five more have an own-site address with no city saved, and 22 are a state taken from a third-party directory only. Those 22 are leads, not confirmed warehouses."
   - q: "Which Montana cities have the most own-site prep centers?"
-    a: "Billings has six and Great Falls has five. Columbus and Joliet have two each. Ballantine, Belt, Edgar, Huntley, Lavina, and Pompeys Pillar have one each. Helena, Red Lodge, and Laurel show up only as directory locations, not as own-site cities."
+    a: "Billings has six and Great Falls has five. Columbus and Joliet have two each. Ballantine, Belt, Edgar, Huntley, and Pompeys Pillar have one each. Helena, Red Lodge, and Laurel show up only as directory locations, not as own-site cities. Lavina’s Big Sky Prep N Ship was removed on December 18, 2026 at the owner’s request."
   - q: "Does a Montana address mean the prep fee is lower?"
     a: "No. Montana has no statewide or local general sales tax, which is a tax question, not a prep-rate question. The pricing fragments on these sites run from well under a dollar to a few dollars. Read the card, then the tax guide."
 ---
 
-**Montana has 48 listings in this directory. Twenty-one of them publish a city on the center’s own site.** Five more have an own-site address with no city saved. The other **22** are a browsing state taken from a third-party directory, with no US address saved from the center’s site. A search for “tax free FBA prep Montana” often treats 48 as 48 warehouses. It is not. This page is a comparison of the 21, not a ranking and not an endorsement.
+**Montana has 47 listings in this directory. Twenty of them publish a city on the center’s own site.** Five more have an own-site address with no city saved. The other **22** are a browsing state taken from a third-party directory, with no US address saved from the center’s site. A search for “tax free FBA prep Montana” often treats 47 as 47 warehouses. It is not. This page is a comparison of the 20, not a ranking and not an endorsement.
 
 The tax context lives in [prep centers in states with no statewide sales tax](/blog/sales-tax-free-states-for-fba-prep/). The full state list is [FBA prep centers in Montana](/fba-prep-centers/montana/). There is no city listing page.
 
-## What the 21 look like
+## What the 20 look like
 
-Every one of the 21 mentions FBA prep and kitting on the site we checked. Eighteen mention FBM, and eighteen mention storage. The three without a storage mention are [Wildcat Prep and Ship](/prep-centers/wildcat-prep-and-ship/) in Edgar, and both Columbus centers, [Express Prep and Ship](/prep-centers/express-prep-and-ship/) and [Rockin BB Prep and Ship](/prep-centers/rockin-bb-prep-and-ship/).
+Every one of the 20 mentions FBA prep and kitting on the site we checked. Seventeen mention FBM, and seventeen mention storage. The three without a storage mention are [Wildcat Prep and Ship](/prep-centers/wildcat-prep-and-ship/) in Edgar, and both Columbus centers, [Express Prep and Ship](/prep-centers/express-prep-and-ship/) and [Rockin BB Prep and Ship](/prep-centers/rockin-bb-prep-and-ship/).
 
-Imports are the thin flag. Only three of the 21 mention international or import prep: Express Prep and Ship, [Montana Logistics Pro](/prep-centers/montana-logistics-pro/) in Great Falls, and [Steadfast Prep and Pack](/prep-centers/steadfast-prep-and-pack/) in Great Falls. Montana is a tax-free comparison, not a container gateway. If the freight is a container, start with the [import guide](/blog/fba-prep-center-for-imports/) and the port clusters that actually mention intake.
+Imports are the thin flag. Only three of the 20 mention international or import prep: Express Prep and Ship, [Montana Logistics Pro](/prep-centers/montana-logistics-pro/) in Great Falls, and [Steadfast Prep and Pack](/prep-centers/steadfast-prep-and-pack/) in Great Falls. Montana is a tax-free comparison, not a container gateway. If the freight is a container, start with the [import guide](/blog/fba-prep-center-for-imports/) and the port clusters that actually mention intake.
 
-Eleven of the 21 mention hazmat. That flag is a sentence on a website. [Elkhorn Prep and Ship](/prep-centers/elkhorn-prep-and-ship/) in Billings has the flag and also a pricing fragment, checked December 2, 2026, that reads "$5.00 per item Hazmat/dangerous goods- Not currently accepting." The badge and the fragment do not agree. Ask the center before you ship a regulated product. The longer explanation is [hazmat FBA prep](/blog/hazmat-fba-prep-centers/).
+Eleven of the 20 mention hazmat. That flag is a sentence on a website. [Elkhorn Prep and Ship](/prep-centers/elkhorn-prep-and-ship/) in Billings has the flag and also a pricing fragment, checked December 2, 2026, that reads "$5.00 per item Hazmat/dangerous goods- Not currently accepting." The badge and the fragment do not agree. Ask the center before you ship a regulated product. The longer explanation is [hazmat FBA prep](/blog/hazmat-fba-prep-centers/).
 
-Returns mentions are also thin: five of the 21. A returns badge is not a promise to inspect, regrade, or liquidate. See [FBA removal orders and returns](/blog/fba-removal-orders-and-returns/).
+Returns mentions are also thin: five of the 20. A returns badge is not a promise to inspect, regrade, or liquidate. See [FBA removal orders and returns](/blog/fba-removal-orders-and-returns/).
 
 ## Billings and Great Falls
 
@@ -54,7 +54,9 @@ Great Falls has five:
 
 Columbus has Express Prep and Ship and Rockin BB Prep and Ship. Joliet has [1889 Packing](/prep-centers/1889-packing/) and [D&M Prep Montana](/prep-centers/d-m-prep-montana/). 1889’s only saved commercial fragment is a minimum line, "Minimum charge of $20", not a per-unit prep rate.
 
-One center each: [Highline Packaging](/prep-centers/highline-packaging/) in Ballantine, [Montana Ship Smart](/prep-centers/montana-ship-smart/) in Belt, Wildcat in Edgar, [All Seasons Prep and Ship](/prep-centers/all-seasons-prep-and-ship/) in Huntley, [Big Sky Prep N Ship](/prep-centers/big-sky-prep-n-ship/) in Lavina, and [Rivers Edge Prep & Ship](/prep-centers/rivers-edge-prep-ship/) in Pompeys Pillar. Highline’s pricing fragment includes "$2/item per month" beside a copyright line, so it reads like a storage scrap, not a confirmed FBA prep rate. Big Sky saved "$ 0.50 per unit ​ Storage Fee: First 2 weeks are free then products needs to be sent in."
+One center each: [Highline Packaging](/prep-centers/highline-packaging/) in Ballantine, [Montana Ship Smart](/prep-centers/montana-ship-smart/) in Belt, Wildcat in Edgar, [All Seasons Prep and Ship](/prep-centers/all-seasons-prep-and-ship/) in Huntley, and [Rivers Edge Prep & Ship](/prep-centers/rivers-edge-prep-ship/) in Pompeys Pillar. Highline’s pricing fragment includes "$2/item per month" beside a copyright line, so it reads like a storage scrap, not a confirmed FBA prep rate.
+
+Big Sky Prep N Ship in Lavina is not listed. The owner, Jill Davis, said on December 17, 2026 that she is semi-retired and asked to be removed from the directory.
 
 Five own-site rows have an address and no city saved: Cole Creek Prep, Giant Springs Fulfillment Services, Mountain Home Prep and Ship, Southwestern Montana Prep and Pack, and Spring Creek Prep and Ship. They are on the state page. They are not in the table below, because a table that invents a city would be worse than a blank.
 
@@ -62,7 +64,7 @@ Five own-site rows have an address and no city saved: Cole Creek Prep, Giant Spr
 
 Twenty-two rows use Montana only because a third-party directory said so. Several of those locations are Billings or Great Falls. Counting them with the own-site cities would turn Billings into something larger than six and Great Falls into something larger than five, without an address on the center’s site. Helena appears as Montana Prep Solutions and Ready Set Prep N Pack, both directory-only. Red Lodge appears as RLC Prep & Ship. Laurel appears as Flatwillow Prep and Ship. None of those is an own-site city in this file. The state page labels each one.
 
-## The 21 centers
+## The 20 centers
 
 "Yes" means a fragment was saved. It does not mean the price was verified. Public pages were checked November 24, 2026 or December 2, 2026.
 
@@ -87,7 +89,6 @@ Twenty-two rows use Montana only because a third-party directory said so. Severa
 | [All Seasons Prep and Ship](/prep-centers/all-seasons-prep-and-ship/) | Huntley | FBA, FBM, kitting, storage, hazmat | No | No |
 | [1889 Packing](/prep-centers/1889-packing/) | Joliet | FBA, FBM, kitting, storage | No | Yes |
 | [D&M Prep Montana](/prep-centers/d-m-prep-montana/) | Joliet | FBA, FBM, TikTok, kitting, storage | No | No |
-| [Big Sky Prep N Ship](/prep-centers/big-sky-prep-n-ship/) | Lavina | FBA, FBM, kitting, storage | Yes | No |
 | [Rivers Edge Prep & Ship](/prep-centers/rivers-edge-prep-ship/) | Pompeys Pillar | FBA, FBM, kitting, storage, hazmat | No | No |
 
 ## How to use this list

@@ -80,7 +80,8 @@ module FBAPrepList
     { "key" => "photography", "slug" => "photography", "name" => "Photography", "title" => "Prep centers with product photography" },
     { "key" => "storage", "slug" => "storage", "name" => "Storage", "title" => "Prep centers with storage" },
     { "key" => "international_import", "slug" => "international-import", "name" => "International / import", "title" => "International and import prep centers" },
-    { "key" => "hazmat", "slug" => "hazmat", "name" => "Hazmat", "title" => "Hazmat prep centers" }
+    { "key" => "hazmat", "slug" => "hazmat", "name" => "Hazmat", "title" => "Hazmat prep centers" },
+    { "key" => "wholesale_prep", "slug" => "wholesale-prep", "name" => "Wholesale prep", "title" => "Wholesale prep centers" }
   ].freeze
 
   EXCERPT_FIELDS = [

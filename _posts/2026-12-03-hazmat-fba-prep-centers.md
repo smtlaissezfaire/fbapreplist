@@ -3,7 +3,7 @@ layout: post
 title: "Hazmat FBA prep centers"
 description: "120 listings mention hazmat. Amazon’s January 4, 2025 dangerous-goods page is the public rulebook. A website badge is not an FBA dangerous-goods enrollment."
 date: 2026-12-03 20:20:00 -0800
-lastmod: 2026-12-07
+lastmod: 2026-12-18
 permalink: /blog/hazmat-fba-prep-centers/
 section: blog
 crumbs:
@@ -46,11 +46,11 @@ That article is dated January 4, 2025. It predates the January 1, 2026 end of Am
 
 These are own-site rows that publish a city and mention hazmat. They are not a quality score.
 
-California and Florida each have 13. Montana has 11, which is a large share of a state whose own-site city list is only 21. New Jersey has 8. Texas has 6. Georgia and Oregon have 5 each. Delaware has 4. The two own-site hazmat rows with no city saved are both Montana: [Cole Creek Prep](/prep-centers/cole-creek-prep/) and [Mountain Home Prep and Ship](/prep-centers/mountain-home-prep-and-ship/). They are not in the 11.
+California and Florida each have 13. Montana has 11, which is a large share of a state whose own-site city list is only 20. New Jersey has 8. Texas has 6. Georgia and Oregon have 5 each. Delaware has 4. The two own-site hazmat rows with no city saved are both Montana: [Cole Creek Prep](/prep-centers/cole-creek-prep/) and [Mountain Home Prep and Ship](/prep-centers/mountain-home-prep-and-ship/). They are not in the 11.
 
 The metro guides already name the local counts. In the Houston area, the only one of the ten with the flag is [PrepFlow Prime](/prep-centers/prepflow-prime/). See [Best FBA prep centers and 3PLs in Houston](/blog/best-fba-prep-centers-in-houston/). The Los Angeles–area article and the Miami article each include hazmat in the service counts on those pages: [Los Angeles](/blog/best-fba-prep-centers-in-los-angeles/) and [Miami](/blog/best-fba-prep-centers-in-miami/). New Jersey’s eight are in [Best FBA prep centers in New Jersey](/blog/best-fba-prep-centers-in-new-jersey/).
 
-Montana is the state where the flag is easiest to over-read. Eleven of the 21 centers with a city mention hazmat, and one of them shows why the flag is not a current "yes." [Elkhorn Prep and Ship](/prep-centers/elkhorn-prep-and-ship/) in Billings has the badge. The pricing fragment saved on December 2, 2026 includes "$5.00 per item Hazmat/dangerous goods- Not currently accepting." The badge and the fragment disagree. The rest of that state’s split, including the 22 directory-only rows that must not be counted as warehouses, is in [Best FBA prep centers in Montana](/blog/best-fba-prep-centers-in-montana/).
+Montana is the state where the flag is easiest to over-read. Eleven of the 20 centers with a city mention hazmat, and one of them shows why the flag is not a current "yes." [Elkhorn Prep and Ship](/prep-centers/elkhorn-prep-and-ship/) in Billings has the badge. The pricing fragment saved on December 2, 2026 includes "$5.00 per item Hazmat/dangerous goods- Not currently accepting." The badge and the fragment disagree. The rest of that state’s split, including the 22 directory-only rows that must not be counted as warehouses, is in [Best FBA prep centers in Montana](/blog/best-fba-prep-centers-in-montana/).
 
 Oregon is a smaller version of the same caution. Five of the nine centers with a city mention hazmat, and [Proven Prep](/prep-centers/proven-prep/) in Portland is not one of them. [Network Prep](/prep-centers/network-prep/) in Lafayette mentions hazmat and does not mention FBA prep. See [Best FBA prep centers in Oregon](/blog/best-fba-prep-centers-in-oregon/).
 
