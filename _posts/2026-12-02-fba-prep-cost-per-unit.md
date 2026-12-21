@@ -3,7 +3,7 @@ layout: post
 title: "What FBA prep costs in 2026 (and why the per-unit rate lies)"
 description: "What an FBA prep invoice actually includes in 2026, what two dated pricing studies published, and how to read this directory’s rate fragments."
 date: 2026-12-02 13:40:00 -0800
-lastmod: 2026-12-07
+lastmod: 2026-12-21
 permalink: /blog/fba-prep-cost-per-unit/
 section: blog
 wide: true
@@ -40,7 +40,7 @@ Ask for each line even if you expect the answer "included."
 7. **Setup and minimums.** A one-time onboarding fee, a monthly floor, or a minimum shipment. At 80 units, a $250 setup fee is larger than the per-unit line.
 8. **Exceptions.** Oversize, heavy, hazmat, expiration dates, and retail stickers that have to be removed. Arbitrage and wholesale are different amounts of labor. A card that does not say which one you are is not finished.
 
-[How to choose a prep center](/blog/how-to-choose-an-fba-prep-center/) turns that list into questions. [Storage](/services/storage/) is its own page because 316 centers mention it, which is common enough that the mention alone does not tell you the rate or the free days.
+[How to choose a prep center](/blog/how-to-choose-an-fba-prep-center/) turns that list into questions. [Storage](/services/storage/) is its own page because 397 centers mention it, which is common enough that the mention alone does not tell you the rate or the free days. The storage lines centers did publish, from 3 to 14 free days to pallet, carton, and cubic-foot rates, are in [FBA prep center storage and warehousing](/blog/fba-prep-center-storage-and-warehousing/).
 
 ## Two published benchmarks, with dates
 

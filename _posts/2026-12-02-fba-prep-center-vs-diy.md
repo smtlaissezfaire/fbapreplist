@@ -3,7 +3,7 @@ layout: post
 title: "FBA prep center vs DIY: when to outsource"
 description: "When to label and pack FBA units yourself and when to hire a prep center, after Amazon ended US prep and labeling on January 1, 2026."
 date: 2026-12-02 09:40:00 -0800
-lastmod: 2026-12-14
+lastmod: 2026-12-21
 permalink: /blog/fba-prep-center-vs-diy/
 section: blog
 crumbs:
@@ -70,7 +70,7 @@ Send it out when most of these are true:
 - You are bagging, bubbling, or building sets, or the goods arrive as retail units that need to be opened and relabeled.
 - Volume makes the hours unreasonable, using the timing test above, not a number from a blog.
 - Goods can move from the supplier to the center without detouring through your apartment. That is the usual private-label and wholesale pattern.
-- You need storage between the day the goods land and the day you are ready to create the FBA shipment. [Storage](/services/storage/) is a separate mention from prep.
+- You need storage between the day the goods land and the day you are ready to create the FBA shipment. [Storage](/services/storage/) is a separate mention from prep. How free days and pallet or carton rates are written is in [FBA prep center storage and warehousing](/blog/fba-prep-center-storage-and-warehousing/).
 - You are sending removals back out of a fulfillment center for inspection. That is a different workflow, listed under [returns and removals](/services/returns-and-removals/).
 - Your last DIY shipment was refused or had units stranded over labels.
 

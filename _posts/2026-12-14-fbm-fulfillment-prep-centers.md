@@ -3,7 +3,7 @@ layout: post
 title: "How to read an FBM and DTC fulfillment mention"
 description: "391 listings mention FBM or direct-to-consumer fulfillment, and 280 publish a city. The badge is a customer shipment, not an FBA inbound."
 date: 2026-12-14 10:20:00 -0800
-lastmod: 2026-12-16
+lastmod: 2026-12-21
 permalink: /blog/fbm-fulfillment-prep-centers/
 section: blog
 crumbs:
@@ -51,7 +51,7 @@ Of the 22 Texas centers that publish a city, 20 mention FBM. The two that do not
 
 **New York.** New York has 11 listings with the flag: 10 publish a city, and one is a directory lead. [Lulux Warehouse](/prep-centers/lulux-warehouse/) is that lead, with a directory location of Long Island, which is not a city. Of the 11 own-site New York centers, 10 mention FBM. The exception is [PartnerShip Inc](/prep-centers/partnership-inc/) in Stony Point, which has no service flag saved. The cities on the rows that have the flag are Brooklyn, Queens, Ozone Park, Staten Island, Deer Park, Farmingdale, Rochester, and Plattsburgh. The guide is [Best FBA prep centers in New York](/blog/best-fba-prep-centers-in-new-york/). A search for a New York fulfillment warehouse still has to name one of those cities. Rochester is not a borough.
 
-**Larger own-site counts.** California has 40 own-site cities with the flag. Florida has 37. New Jersey has 20, the same own-site city count as Texas. Those guides are [California](/blog/best-fba-prep-centers-in-california/), [Florida](/blog/best-fba-prep-centers-in-florida/), and [New Jersey](/blog/best-fba-prep-centers-in-new-jersey/). The service page is the full list. These posts are the rows that already have a city on the site.
+**Larger own-site counts.** California has 41 own-site cities with the flag. Florida has 37. New Jersey has 20, the same own-site city count as Texas. Those guides are [California](/blog/best-fba-prep-centers-in-california/), [Florida](/blog/best-fba-prep-centers-in-florida/), and [New Jersey](/blog/best-fba-prep-centers-in-new-jersey/). The service page is the full list. These posts are the rows that already have a city on the site.
 
 **Two smaller states.** Nevada’s five own-site centers all mention FBM. Las Vegas has two, Reno has two, and Henderson is not Las Vegas. There is no directory-only Nevada row. See [Best FBA prep centers in Nevada](/blog/best-fba-prep-centers-in-nevada/). New Hampshire has four own-site cities, and two of them mention FBM: [American Warehouse](/prep-centers/american-warehouse/) in Nashua and [Prep Partners Group](/prep-centers/prep-partners-group/) in Rochester. [Heroic Prep](/prep-centers/heroic-prep/) in Merrimack does not. See [Best FBA prep centers in New Hampshire](/blog/best-fba-prep-centers-in-new-hampshire/).
 
@@ -85,11 +85,11 @@ Three of these are also the TikTok-without-FBA rows named in [TikTok Shop prep](
 
 ## What else the flag is not
 
-365 of the 391 also mention storage. 26 do not. A fulfillment sentence is not a storage sentence.
+365 of the 391 also mention storage. 26 do not. A fulfillment sentence is not a storage sentence. Free days, pallet rates, and how prep center storage sits next to FBA storage are in [FBA prep center storage and warehousing](/blog/fba-prep-center-storage-and-warehousing/).
 
 244 mention returns or removals. See [FBA removal orders and returns](/blog/fba-removal-orders-and-returns/). Amazon’s FBM page says it automatically enrolls sellers in a prepaid returns label program for US sales, and that the seller needs to respond to return requests within 24 hours. A directory badge is not that response.
 
-80 also mention Walmart WFS. 147 also mention TikTok Shop. Those channels have their own pack rules. See [Walmart WFS prep](/blog/walmart-wfs-prep-centers/) and [TikTok Shop prep](/blog/tiktok-shop-prep-centers/).
+81 also mention Walmart WFS. 147 also mention TikTok Shop. Those channels have their own pack rules. See [Walmart WFS prep](/blog/walmart-wfs-prep-centers/) and [TikTok Shop prep](/blog/tiktok-shop-prep-centers/).
 
 360 also mention kitting. A kit that ships to a customer is still a kit. See [FBA bundling and kitting](/blog/fba-bundling-and-kitting/).
 
