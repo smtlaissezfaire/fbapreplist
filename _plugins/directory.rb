@@ -94,7 +94,8 @@ module FBAPrepList
 
   # Keep a published URL when a display name is corrected.
   SLUG_OVERRIDES = {
-    "11" => "astorage" # ASTORAGEHUB, previously listed as ASTORAGE
+    "11" => "astorage", # ASTORAGEHUB, previously listed as ASTORAGE
+    "279" => "proven-prep" # Proven Prep Center, previously listed as Proven Prep
   }.freeze
 
   MIN_SERVICE_COUNT = 5

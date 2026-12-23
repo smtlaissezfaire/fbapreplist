@@ -20,7 +20,7 @@ bundle exec jekyll serve
 
 ## Data
 
-`_data/centers.csv` is the publishable subset: rows whose `url_status` is `ok`. This edition has 439 centers in 40 states. December 16, 2026 owner corrections updated Shipux, NOW Fulfillment, and LuckyPrep, and removed Indy Prep. On December 18, 2026, Abanro Inc. in Irvine, California was added from an owner listing request after its public pages were checked, MGM Prep and Ship was updated, and Big Sky Prep N Ship was removed. Column notes are in `_data/centers-README.md`.
+`_data/centers.csv` is the publishable subset: rows whose `url_status` is `ok`. This edition has 439 centers in 40 states. December 16, 2026 owner corrections updated Shipux, NOW Fulfillment, and LuckyPrep, and removed Indy Prep. On December 18, 2026, Abanro Inc. in Irvine, California was added from an owner listing request after its public pages were checked, MGM Prep and Ship was updated, and Big Sky Prep N Ship was removed. On December 22, 2026, Kyle Curtis corrected Proven Prep Center in Portland, Oregon. Column notes are in `_data/centers-README.md`.
 
 To refresh the directory:
 
