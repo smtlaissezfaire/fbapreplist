@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in Oregon"
 description: "Oregon has 15 FBA prep listings and nine with a city. Portland and Hillsboro are four of them. Adrian and Sisters are not the Portland metro."
 date: 2026-12-03 17:40:00 -0800
-lastmod: 2026-12-14
+lastmod: 2026-12-22
 permalink: /blog/best-fba-prep-centers-in-oregon/
 section: blog
 wide: true
@@ -26,25 +26,25 @@ Oregon is in the tax-free set with Delaware, Montana, and New Hampshire. The tax
 
 ## Where the nine actually are
 
-Two cities have more than one center. Portland has [PrimeTime Prep](/prep-centers/primetime-prep/) and [Proven Prep](/prep-centers/proven-prep/). Hillsboro has [MKZ Services](/prep-centers/mkz-services/) and [Pacific Prep Services](/prep-centers/pacific-prep-services/). [EdCo Fulfillment](/prep-centers/edco-fulfillment/) is in Fairview, east of Portland. Those five are the Portland-area set in this file.
+Two cities have more than one center. Portland has [PrimeTime Prep](/prep-centers/primetime-prep/) and [Proven Prep Center](/prep-centers/proven-prep/). Hillsboro has [MKZ Services](/prep-centers/mkz-services/) and [Pacific Prep Services](/prep-centers/pacific-prep-services/). [EdCo Fulfillment](/prep-centers/edco-fulfillment/) is in Fairview, east of Portland. Those five are the Portland-area set in this file.
 
 The other four are not Portland. [503 Prep](/prep-centers/503-prep/) is in Salem. [Network Prep](/prep-centers/network-prep/) is in Lafayette, in the Willamette Valley between Salem and Portland. [Oregon Prep and Ship](/prep-centers/oregon-prep-and-ship/) is in Sisters. [Oregon Prep Advantage](/prep-centers/oregon-prep-advantage/) is in Adrian, on the Idaho line. A seller comparing "Portland 3PL" against Los Angeles should not add Adrian or Sisters to the Portland count.
 
 Eight of the nine mention FBA prep. Network Prep in Lafayette does not. Its saved flags are FBM, kitting, storage, and hazmat. PrimeTime Prep in Portland mentions FBA and FBM only. No storage flag and no kitting flag were saved for that row.
 
-Six of the nine mention imports: EdCo, MKZ, Pacific Prep Services, Proven Prep, 503 Prep, and Oregon Prep Advantage. Network Prep, PrimeTime Prep, and Oregon Prep and Ship do not. A mention is not a customs license. The national note is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
+Five of the nine mention imports: EdCo, MKZ, Pacific Prep Services, 503 Prep, and Oregon Prep Advantage. Network Prep, PrimeTime Prep, Proven Prep Center, and Oregon Prep and Ship do not. Kyle Curtis of Proven Prep Center wrote on December 22, 2026 that they receive stock from overseas after it has cleared customs, and that they do not act as the importer. The import flag is off that listing for that reason. A mention is not a customs license. The national note is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
 
-Five mention hazmat: Oregon Prep Advantage, EdCo, MKZ, Pacific Prep Services, and Network Prep. Proven Prep does not, even though it is one of the two Portland centers. See [hazmat FBA prep](/blog/hazmat-fba-prep-centers/).
+Five mention hazmat: Oregon Prep Advantage, EdCo, MKZ, Pacific Prep Services, and Network Prep. Proven Prep Center does not, even though it is one of the two Portland centers. See [hazmat FBA prep](/blog/hazmat-fba-prep-centers/).
 
 Five mention returns. The four without that flag are Network Prep, PrimeTime Prep, 503 Prep, and Oregon Prep and Ship. A returns mention is not a promise to inspect or liquidate a removal. See [FBA removal orders and returns](/blog/fba-removal-orders-and-returns/).
 
-Storage and kitting are on eight of the nine. PrimeTime Prep is the gap on both. Walmart WFS is on two, Pacific Prep Services and Proven Prep. TikTok Shop is on three: EdCo, Pacific Prep Services, and Proven Prep. Photography is on three: EdCo, MKZ, and Proven Prep. A seller who needs WFS and a Portland address has one own-site option in the city, Proven Prep, and one more in Hillsboro.
+Storage and kitting are on eight of the nine. PrimeTime Prep is the gap on both. Walmart WFS is on two, Pacific Prep Services and Proven Prep Center. TikTok Shop is on three: EdCo, Pacific Prep Services, and Proven Prep Center. Photography is on two: EdCo and MKZ. Kyle Curtis wrote on December 22, 2026 that photography is not a service they list. A seller who needs WFS and a Portland address has one own-site option in the city, Proven Prep Center, and one more in Hillsboro.
 
 ## What the fragments actually say
 
-These are verbatim fragments from the public page, checked November 24, 2026 or December 2, 2026. They are not quotes of a finished rate card.
+These are verbatim fragments from the public page, checked November 24, 2026 or December 2, 2026, except where a later owner correction is named. They are not quotes of a finished rate card.
 
-- Proven Prep in Portland saved a volume ladder: "$1.35 per unit 400–999 units:", "$1.25 per unit 1,000–1,999 units:", and "$1.10 per unit 2,000–3,999 units:". The minimum fragment is the question "Do you require minimum order volumes" with no answer in the saved text.
+- Proven Prep Center in Portland: Kyle Curtis confirmed the Amazon FBA unit-price tiers on December 22, 2026: "$1.35 per unit for up to 399 units a month", "$1.25 per unit for 400 to 999 units", "$1.10 per unit for 1,000 to 1,999 units", "$1.00 per unit for 2,000 to 3,999 units", and "$0.85 per unit for 4,000 or more units". The minimum fragment is the question "Do you require minimum order volumes" with no answer in the saved text.
 - 503 Prep in Salem saved "$0.50 per unit Close to FBA warehouses The nearest Amazon fulfillment centers are located within one day of delivery from us." Then "$2.00/unit 21 - 50 ->" and "$1.00/unit 51 - 100 ->" on what look like separate bands. The band lines still end with an arrow. The fragment does not say which band is FBA prep.
 - Oregon Prep Advantage in Adrian saved "$1.50 per unit ( 1-499 units per month)" and "$1.25 per unit (500-2,999 units per month)", plus a separate "$1.25 per unit, Oregon Prep Advantage delivers professional FBA prep from start to finish."
 - Oregon Prep and Ship in Sisters saved "$2.00 per unit", "$1.75 per unit", and "$1.50 per unit" with no band labels in the saved text, and a minimum fragment that work at the facility is processed a minimum of once per week. That is a cadence sentence, not a unit minimum.
@@ -55,7 +55,7 @@ These are verbatim fragments from the public page, checked November 24, 2026 or 
 
 ## Directory leads, kept out of the nine
 
-HexPrep is a Hillsboro directory lead, separate from MKZ and Pacific Prep Services. Oregon Prep Center is a Portland directory lead, separate from PrimeTime and Proven Prep. Snake River Pack and Ship is an Adrian directory lead, separate from Oregon Prep Advantage. PrepWorx is Independence. Stock and Ship is Springfield. Prep Ninjas has no city in the directory text we saved. None of the six is in the table.
+HexPrep is a Hillsboro directory lead, separate from MKZ and Pacific Prep Services. Oregon Prep Center is a Portland directory lead, separate from PrimeTime and Proven Prep Center. Snake River Pack and Ship is an Adrian directory lead, separate from Oregon Prep Advantage. PrepWorx is Independence. Stock and Ship is Springfield. Prep Ninjas has no city in the directory text we saved. None of the six is in the table.
 
 ## The nine centers
 
@@ -67,7 +67,7 @@ HexPrep is a Hillsboro directory lead, separate from MKZ and Pacific Prep Servic
 | [Pacific Prep Services](/prep-centers/pacific-prep-services/) | Hillsboro | FBA, FBM, WFS, TikTok, returns, kitting, storage, import, hazmat | No | Yes |
 | [Network Prep](/prep-centers/network-prep/) | Lafayette | FBM, kitting, storage, hazmat | No | Yes |
 | [PrimeTime Prep](/prep-centers/primetime-prep/) | Portland | FBA, FBM | No | No |
-| [Proven Prep](/prep-centers/proven-prep/) | Portland | FBA, FBM, WFS, TikTok, returns, kitting, photo, storage, import | Yes | Yes |
+| [Proven Prep Center](/prep-centers/proven-prep/) | Portland | FBA, FBM, WFS, TikTok, returns, kitting, storage | Yes | Yes |
 | [503 Prep](/prep-centers/503-prep/) | Salem | FBA, FBM, kitting, storage, import | Yes | No |
 | [Oregon Prep and Ship](/prep-centers/oregon-prep-and-ship/) | Sisters | FBA, FBM, kitting, storage | Yes | Yes |
 
