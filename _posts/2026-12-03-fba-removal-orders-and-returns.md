@@ -3,7 +3,7 @@ layout: post
 title: "FBA removal orders and returns: what a prep center can do"
 description: "254 centers mention returns or removals. What the saved fragments actually say, and what they do not. No invented removal fees."
 date: 2026-12-03 13:20:00 -0800
-lastmod: 2026-12-16
+lastmod: 2026-12-23
 permalink: /blog/fba-removal-orders-and-returns/
 section: blog
 wide: false
@@ -51,7 +51,7 @@ These are verbatim pieces of the site. They are not quotes we negotiated, and th
 
 [Dispatch Fulfillment](/prep-centers/dispatch-fulfillment/) in Vandergrift, Pennsylvania, checked December 2, 2026, has "$0.50 per item for Amazon removal (standard size)" and a note that pricing varies by complexity. A third fragment is "$0.65 per unit with a max price…" "Standard size" is their phrase. It does not define itself in the text we saved. The Pennsylvania article is [Best FBA prep centers in Pennsylvania](/blog/best-fba-prep-centers-in-pennsylvania/).
 
-[Hardway Enterprises](/prep-centers/hardway-enterprises/) in Homer Glen, Illinois, checked November 24, 2026, places "$0.85 / unit" next to the words "Returns Processing" in a line that continues "Receive, inspect, and restock or dispose of customer returns — with full visibility in…" and still ends with an ellipsis, and "$0.50 / unit Get a returns quote → ✂ Pick & Pack Same-day pick, pack, and ship across every sales channel with real-time tracking." We are not publishing $0.85 as their returns rate.
+[Hardway Enterprises](/prep-centers/hardway-enterprises/) in Homer Glen, Illinois, was rechecked on December 23, 2026. Hardway Enterprises Client Support wrote that day that a previously saved 50-cent figure was the additional-item pick-and-pack fee, not a returns rate. Their current pricing page lists pick and pack from $2.50 per order plus $0.50 per additional item. Ask them for the returns fee in writing before you send a removal.
 
 Other listings mention returns without a usable price. [Price Point Prep](/prep-centers/price-point-prep/) in Garland does **not** have the returns flag. Its saved mentions are FBA, FBM, kitting, and storage. That is a useful negative example: a DFW prep center can be a real listing and still not be a removal destination in our data. The metro page is [FBA prep centers and 3PLs in Dallas–Fort Worth](/blog/fba-prep-centers-dallas-fort-worth/).
 
