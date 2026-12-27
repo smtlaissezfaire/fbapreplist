@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in Nevada"
 description: "Nevada has five prep listings, all with a city on the site. Las Vegas has two, Reno has two, and Henderson is not Las Vegas."
 date: 2026-12-14 09:40:00 -0800
-lastmod: 2026-12-21
+lastmod: 2026-12-27
 permalink: /blog/best-fba-prep-centers-in-nevada/
 section: blog
 wide: true
@@ -26,7 +26,7 @@ The state page is [FBA prep centers in Nevada](/fba-prep-centers/nevada/). There
 
 ## Las Vegas, Henderson, and Reno
 
-Las Vegas has [STIM Group](/prep-centers/stim-group/) and [Safir Logistics](/prep-centers/safir-logistics/). Those are the only two rows whose saved city is Las Vegas.
+Las Vegas has [STIM Group](/prep-centers/stim-group/) and [Safir Logistics](/prep-centers/safir-logistics/). Those are the only two rows whose saved city is Las Vegas. [FlexDock](/prep-centers/flexdock/) also publishes a Las Vegas warehouse at 3170 Polaris Ave, Unit 11, checked December 27, 2026. That listing's saved city is Staten Island, so it stays on the New York list.
 
 [TCB Global](/prep-centers/tcb-global/) publishes Henderson. Henderson is a separate city from Las Vegas. It is not a third Las Vegas building.
 

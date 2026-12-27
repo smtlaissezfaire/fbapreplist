@@ -163,7 +163,7 @@ id,name,match_status,google_name,google_address,rating,rating_count,checked_on
 251,ArcWorks,matched,"ArcWorks, a division of The Arc of Monroe","1651 Lyell Ave, Rochester, NY 14606",4.3,17,2026-12-03
 252,FBA Prep NY,matched,FBA PREP NY HUB,570 Main St Unit c,5.0,3,2026-12-03
 253,FIFO 3PL,matched,FIFO3PL,"87 N Industry Ct suite a, Deer Park, NY 11729",5.0,5,2026-12-03
-254,Flexdock,matched,Flexdock,"101M Ellis St, Staten Island, NY 10307",4.5,6,2026-12-03
+254,FlexDock,matched,Flexdock,"101M Ellis St, Staten Island, NY 10307",4.5,6,2026-12-03
 258,PartnerShip Inc,matched,PartnerShip Warehousing Inc,"50 Holt Dr, Stony Point, NY 10980",5.0,3,2026-12-03
 259,365PrepCenter LLC,matched,365PrepCenter,"3515 Columbia Rd Unit 2105, Lebanon, OH 45036",5.0,5,2026-12-03
 260,FBAPrep4U,matched,FBAPrep4u,"1685 Taylor Rd, Gahanna, OH 43230",4.6,11,2026-12-03
