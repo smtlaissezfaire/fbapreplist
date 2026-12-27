@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in New York"
 description: "13 New York prep centers in this directory, 11 with a city on their own site. Five are in the boroughs. Compare New Jersey too."
 date: 2026-12-03 11:20:00 -0800
-lastmod: 2026-12-14
+lastmod: 2026-12-27
 permalink: /blog/best-fba-prep-centers-in-new-york/
 section: blog
 wide: true
@@ -25,13 +25,13 @@ faqs:
 
 This directory lists **13** prep centers under New York. **11** publish a city on their own website. **Two** are under New York only because a third-party directory named the state. The geographic fact is that "New York prep" is not one dock. Five of the 11 are in the boroughs. The other six are Long Island, the Hudson Valley, Rochester, or Plattsburgh.
 
-Public pages were checked November 24, 2026 or December 2, 2026. Listings are not endorsements, not paid placements, and not Amazon. The index is [FBA prep centers in New York](/fba-prep-centers/new-york/).
+Public pages were checked November 24, 2026 or December 2, 2026. FlexDock in Staten Island was rechecked on December 27, 2026. Listings are not endorsements, not paid placements, and not Amazon. The index is [FBA prep centers in New York](/fba-prep-centers/new-york/).
 
 ## Eleven cities, from Brooklyn to Plattsburgh
 
 Own-site cities only. This is geography, not a ranking.
 
-**New York City boroughs, 5.** Brooklyn has two: [AMZ Prep](/prep-centers/amz-prep/) and [Good To Go Packaging](/prep-centers/good-to-go-packaging/). [MK Prep Center](/prep-centers/mk-prep-center/) publishes Queens. [Smart Prep Services](/prep-centers/smart-prep-services/) publishes Ozone Park, which is in Queens and is not the same row as MK Prep Center. [Flexdock](/prep-centers/flexdock/) publishes Staten Island. There is no own-site row whose saved city is Manhattan, and none whose saved city is the Bronx.
+**New York City boroughs, 5.** Brooklyn has two: [AMZ Prep](/prep-centers/amz-prep/) and [Good To Go Packaging](/prep-centers/good-to-go-packaging/). [MK Prep Center](/prep-centers/mk-prep-center/) publishes Queens. [Smart Prep Services](/prep-centers/smart-prep-services/) publishes Ozone Park, which is in Queens and is not the same row as MK Prep Center. [FlexDock](/prep-centers/flexdock/) publishes Staten Island. There is no own-site row whose saved city is Manhattan, and none whose saved city is the Bronx.
 
 **Long Island, 2.** [FIFO 3PL](/prep-centers/fifo-3pl/) is in Deer Park. [3P Shipping](/prep-centers/3p-shipping/) is in Farmingdale. The names say 3PL and 3P. In this directory that is the company's wording, not a separate certification. Both are still prep-center listings because the site talked about Amazon-related work. Deer Park and Farmingdale are not a Brooklyn commute.
 
@@ -53,16 +53,17 @@ Pennsylvania is the other neighbor, with 14 listings and 12 cities on the site. 
 
 FBA prep is mentioned on 10 of the 11. The exception is [PartnerShip Inc](/prep-centers/partnership-inc/) in Stony Point, which has no service flag saved. A blank flag means we did not find the mention. It is not proof the company does nothing, and it is not an FBA-prep badge. Ask them what they actually receive.
 
-[Good To Go Packaging](/prep-centers/good-to-go-packaging/) in Brooklyn does have the FBA and FBM flags, and it does not have storage or kitting saved. The other mentions among the 11: FBM or DTC 10, kitting 9, storage 9, returns 5, import 6, Walmart WFS 3, TikTok Shop 2, photography 2, hazmat 1. How to read the FBM flag, including why a New York search still has to pick a city, is [FBM and DTC fulfillment](/blog/fbm-fulfillment-prep-centers/). Six import mentions is a question for your forwarder, not a headline that New York is the import state. The national page is [international and import prep](/services/international-import/). How to read the flag is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
+[Good To Go Packaging](/prep-centers/good-to-go-packaging/) in Brooklyn does have the FBA and FBM flags, and it does not have storage or kitting saved. The other mentions among the 11: FBM or DTC 10, kitting 9, storage 9, returns 6, import 6, Walmart WFS 3, TikTok Shop 3, photography 2, hazmat 1. How to read the FBM flag, including why a New York search still has to pick a city, is [FBM and DTC fulfillment](/blog/fbm-fulfillment-prep-centers/). Six import mentions is a question for your forwarder, not a headline that New York is the import state. The national page is [international and import prep](/services/international-import/). How to read the flag is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
 
 ## Fragments from Brooklyn, Queens, and Long Island
 
-Three of the 11 have a unit-pricing fragment. Four have a minimum fragment. "Yes" means we saved text. Quoted from the check date on the listing:
+Three of the 11 have a unit-pricing fragment. Five have a minimum fragment. "Yes" means we saved text. Quoted from the check date on the listing:
 
 - [AMZ Prep](/prep-centers/amz-prep/) in Brooklyn, checked December 2, 2026: "$0.40 per item" and a second "$0.40 per item" line about case forwarding. The minimum fragment says they have a minimum monthly commitment of 300 items or orders for Amazon FBA prep. Read the listing before you assume a one-off carton qualifies.
 - [MK Prep Center](/prep-centers/mk-prep-center/) in Queens, checked December 2, 2026: "$0.40/unit Poly bagging," "$0.45/unit Protective packaging," and "$1.00/unit Compliance labeling." Those are different lines. A minimum fragment includes "No minimum order."
 - [Smart Prep Services](/prep-centers/smart-prep-services/) in Ozone Park, checked December 2, 2026: "$0.40 / unit at 500+ units" and "$0.60 / unit," plus a minimum fragment that includes "No monthly minimum" and "No setup fees." The 500-unit phrase and the "no minimum" phrase can both be true if they apply to different things. Ask which is the order minimum and which is a price tier.
 - [FIFO 3PL](/prep-centers/fifo-3pl/) in Deer Park has no unit-price fragment saved. The minimum fragment includes "No minimums," "No deposit required," and "No long-term contracts."
+- [FlexDock](/prep-centers/flexdock/) in Staten Island, checked December 27, 2026: the minimum fragment is "$0 monthly minimums." The turnaround fragment is "Orders Are Picked, Packed and Shipped in 24 Hours or Less." The warehouse excerpt records 101M Ellis St, STE-9, Staten Island, NY 10307, and 3170 Polaris Ave, Unit 11, Las Vegas, NV 89102. The saved city stays Staten Island.
 
 Do not average the forty-cent lines. [What FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/) is the reason.
 
@@ -79,7 +80,7 @@ Do not average the forty-cent lines. [What FBA prep costs in 2026](/blog/fba-pre
 | [MK Prep Center](/prep-centers/mk-prep-center/) | Queens | FBA, FBM, kitting, storage | Yes | Yes |
 | [ArcWorks](/prep-centers/arcworks/) | Rochester | FBA, FBM, kitting, storage | No | No |
 | [FULLFILLONUS](/prep-centers/fullfillonus/) | Rochester | FBA, FBM, returns, kitting, storage, import | No | No |
-| [Flexdock](/prep-centers/flexdock/) | Staten Island | FBA, FBM, kitting, storage, import | No | No |
+| [FlexDock](/prep-centers/flexdock/) | Staten Island | FBA, FBM, TikTok, returns, kitting, storage, import | No | Yes |
 | [PartnerShip Inc](/prep-centers/partnership-inc/) | Stony Point | none saved | No | No |
 
 ## 3PL in the name is not a different list
