@@ -3,7 +3,7 @@ layout: post
 title: "Sales-tax-free states for FBA prep: Oregon, Delaware, Montana, and New Hampshire"
 description: "What no statewide sales tax does and does not change for FBA prep, with this directory’s counts for Oregon, Delaware, Montana, and New Hampshire."
 date: 2026-12-02 13:00:00 -0800
-lastmod: 2026-12-18
+lastmod: 2026-12-28
 permalink: /blog/sales-tax-free-states-for-fba-prep/
 section: blog
 wide: true
@@ -109,4 +109,4 @@ Open the [tax-free index](/fba-prep-centers/sales-tax-free-states/), then the st
 
 Service badges on those pages work the same way as everywhere else. [FBA prep](/services/fba-prep/) means the site mentioned the service. It does not mean we audited a warehouse or filed a return for you.
 
-If you want the vetting questions after you pick a state, use [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/).
+If you want the vetting questions after you pick a state, use [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). If you are weighing a tax-free state against a center closer to the freight, read [FBA prep center near me](/blog/fba-prep-center-near-me/).
