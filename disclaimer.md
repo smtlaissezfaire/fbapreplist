@@ -19,4 +19,4 @@ FBA Prep List is not affiliated with, endorsed by, or sponsored by Amazon. Amazo
 
 Nothing on this site is tax, legal, or financial advice. The page about states with no general statewide sales tax is background information. Talk to a qualified adviser about your own obligations.
 
-Outbound links, phone numbers, and email addresses point to information the center published. We do not control those sites.
+Outbound links, phone numbers, WhatsApp links, and email addresses point to information the center published. We do not control those sites.

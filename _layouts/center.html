@@ -28,6 +28,12 @@ layout: default
           {% endfor %}
         </p>
       {% endif %}
+      {% if page.center.whatsapp %}
+        <p class="contact-line">
+          <span>WhatsApp Business</span>
+          {% include business-link.html href=page.center.whatsapp.href text=page.center.whatsapp.text name=outbound_name slug=outbound_slug location=outbound_location rel="nofollow noopener" new_tab=true %}
+        </p>
+      {% endif %}
       {% if page.center.emails.size > 0 %}
         <p class="contact-line">
           <span>Email</span>

@@ -214,6 +214,7 @@ module FBAPrepList
         "website_label" => website ? display_url(website) : nil,
         "phones" => phones_for(row["phone"]),
         "emails" => emails_for(row["email"]),
+        "whatsapp" => whatsapp_for(row["whatsapp"]),
         "show_address" => show_address,
         "hq_city" => city,
         "hq_state" => region,
@@ -763,6 +764,16 @@ module FBAPrepList
         href = digits.match?(/\d/) ? "tel:#{digits}" : nil
         { "text" => text, "href" => href }
       end
+    end
+
+    # Optional WhatsApp Business contact. Blank on every listing that does not
+    # publish one. A phone number becomes a https://wa.me/<digits> link.
+    def whatsapp_for(raw)
+      text = present(raw)
+      return nil unless text
+      digits = text.gsub(/\D/, "")
+      return nil if digits.empty?
+      { "text" => text, "href" => "https://wa.me/#{digits}" }
     end
 
     # Keep excerpts verbatim from the CSV, but if a length cap is applied,
