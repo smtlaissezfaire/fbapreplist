@@ -3,7 +3,7 @@ layout: post
 title: "How to choose an FBA prep center"
 description: "A seller’s checklist for hiring an FBA prep center: fees, labels, minimums, storage, and what a directory listing can and cannot prove."
 date: 2026-12-02 14:20:00 -0800
-lastmod: 2026-12-07
+lastmod: 2026-12-28
 permalink: /blog/how-to-choose-an-fba-prep-center/
 section: blog
 crumbs:
@@ -101,4 +101,4 @@ Send one SKU you understand, with a packing list, a label file, and photos of ho
 
 If you are weighing the decision to outsource at all, use [prep center vs DIY](/blog/fba-prep-center-vs-diy/). If the reason you are shopping is a state with no general sales tax, read [sales-tax-free states for FBA prep](/blog/sales-tax-free-states-for-fba-prep/) and the [tax-free listings](/fba-prep-centers/sales-tax-free-states/) before you move inventory. That choice is a tax question for your CPA, not a badge on a website.
 
-If the freight is already in one state, start with that state’s guide. Three short own-site lists: [Best FBA prep centers in North Carolina](/blog/best-fba-prep-centers-in-north-carolina/) has six cities, and Charlotte is a directory lead. [Best FBA prep centers in Michigan](/blog/best-fba-prep-centers-in-michigan/) has six cities, and the city of Detroit is not one of them. [Best FBA prep centers in Utah](/blog/best-fba-prep-centers-in-utah/) has six cities, one of them Salt Lake City, and Enoch is not on that corridor.
+If you are searching by location, [FBA prep center near me](/blog/fba-prep-center-near-me/) covers when distance matters and links every state page and guide. If the freight is already in one state, start with that state’s guide. Three short own-site lists: [Best FBA prep centers in North Carolina](/blog/best-fba-prep-centers-in-north-carolina/) has six cities, and Charlotte is a directory lead. [Best FBA prep centers in Michigan](/blog/best-fba-prep-centers-in-michigan/) has six cities, and the city of Detroit is not one of them. [Best FBA prep centers in Utah](/blog/best-fba-prep-centers-in-utah/) has six cities, one of them Salt Lake City, and Enoch is not on that corridor.

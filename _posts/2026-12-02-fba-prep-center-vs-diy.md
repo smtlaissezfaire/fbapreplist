@@ -3,7 +3,7 @@ layout: post
 title: "FBA prep center vs DIY: when to outsource"
 description: "When to label and pack FBA units yourself and when to hire a prep center, after Amazon ended US prep and labeling on January 1, 2026."
 date: 2026-12-02 09:40:00 -0800
-lastmod: 2026-12-21
+lastmod: 2026-12-28
 permalink: /blog/fba-prep-center-vs-diy/
 section: blog
 crumbs:
@@ -46,7 +46,7 @@ Score the SKU, not your whole account. A case of identical boxed supplements and
 
 **The cost of being wrong.** A wrong label or a missing bag can mean a refused shipment, return freight, and a stockout. On a small test order you can absorb that once. On a container you cannot. The overview’s remedy is refuse, return, or repack at your expense. Put a dollar figure on one failure for this SKU. If that figure is larger than a year of prep fees, you are buying insurance, not just labor.
 
-**Freight, counted twice.** DIY ships once, from you to the fulfillment center, if the goods are already at your door. A prep center adds a leg: supplier or house to the center, then center to Amazon. That second inbound can erase a cheap per-unit rate, especially on light goods. It can also be the point of a prep center when the supplier is overseas and the center is the first US stop. Centers that mention import intake are under [international and import](/services/international-import/). Ask who clears customs. That is often the forwarder, not the prep desk.
+**Freight, counted twice.** DIY ships once, from you to the fulfillment center, if the goods are already at your door. A prep center adds a leg: supplier or house to the center, then center to Amazon. That second inbound can erase a cheap per-unit rate, especially on light goods. It can also be the point of a prep center when the supplier is overseas and the center is the first US stop. When a closer center is worth it, and when it is not, is in [FBA prep center near me](/blog/fba-prep-center-near-me/). Centers that mention import intake are under [international and import](/services/international-import/). Ask who clears customs. That is often the forwarder, not the prep desk.
 
 **The SKU count.** Fifty units of one SKU is an evening. Fifty units across 40 SKUs is a labeling puzzle, and it is where home prep usually breaks. Minimums at prep centers often break the other way: a center priced for pallet-in, pallet-out is a bad fit for 40 tiny SKUs, and a center that advertises no minimum may still be slow or expensive on them. Ask with the actual list.
 

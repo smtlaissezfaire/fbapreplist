@@ -3,7 +3,7 @@ layout: post
 title: "FBA prep centers for imports"
 description: "269 listings mention import prep, and 209 publish a city. The flag is not a customs license. Where those centers sit, and what to ask first."
 date: 2026-12-03 19:40:00 -0800
-lastmod: 2026-12-22
+lastmod: 2026-12-28
 permalink: /blog/fba-prep-center-for-imports/
 section: blog
 crumbs:
@@ -67,7 +67,7 @@ Oregon is five of nine. Proven Prep Center in Portland is not one of the five: K
 
 North Carolina is three of six: LogiPrep, ShipOnTime, and Reconxx. Michigan is three of six: Qualfon Logistics, Encore Business Group, and Shiplakes. Utah is four of six: Uptime Fulfillment, Channel Prep, EPS Fulfillment, and Boxio. Anata Inc. and Evobox, both in Lehi, are the Utah rows without the import flag. The guides are [North Carolina](/blog/best-fba-prep-centers-in-north-carolina/), [Michigan](/blog/best-fba-prep-centers-in-michigan/), and [Utah](/blog/best-fba-prep-centers-in-utah/).
 
-There is no city listing page for any of these ports. The links above are the guides. The rows themselves are on the state pages.
+The Southern California rows away from the harbor are in [Best FBA prep centers and 3PLs in the Inland Empire](/blog/best-fba-prep-centers-in-inland-empire/), where all eleven mention imports. How to weigh the port against your own address is in [FBA prep center near me](/blog/fba-prep-center-near-me/). There is no city listing page for any of these ports. The links above are the guides. The rows themselves are on the state pages.
 
 ## What to ask before the ship arrives
 
