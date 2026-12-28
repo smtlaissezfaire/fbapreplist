@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in Oregon"
 description: "Oregon has 15 FBA prep listings and nine with a city. Portland and Hillsboro are four of them. Adrian and Sisters are not the Portland metro."
 date: 2026-12-03 17:40:00 -0800
-lastmod: 2026-12-22
+lastmod: 2026-12-28
 permalink: /blog/best-fba-prep-centers-in-oregon/
 section: blog
 wide: true
@@ -34,7 +34,7 @@ Eight of the nine mention FBA prep. Network Prep in Lafayette does not. Its save
 
 Five of the nine mention imports: EdCo, MKZ, Pacific Prep Services, 503 Prep, and Oregon Prep Advantage. Network Prep, PrimeTime Prep, Proven Prep Center, and Oregon Prep and Ship do not. Kyle Curtis of Proven Prep Center wrote on December 22, 2026 that they receive stock from overseas after it has cleared customs, and that they do not act as the importer. The import flag is off that listing for that reason. A mention is not a customs license. The national note is [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
 
-Five mention hazmat: Oregon Prep Advantage, EdCo, MKZ, Pacific Prep Services, and Network Prep. Proven Prep Center does not, even though it is one of the two Portland centers. See [hazmat FBA prep](/blog/hazmat-fba-prep-centers/).
+Four mention hazmat: Oregon Prep Advantage, MKZ, Pacific Prep Services, and Network Prep. Edward at EdCo Fulfillment wrote on December 28, 2026 that they do not accept hazardous materials or loose lithium batteries. The hazmat flag is off that listing for that reason. Proven Prep Center does not, even though it is one of the two Portland centers. See [hazmat FBA prep](/blog/hazmat-fba-prep-centers/).
 
 Five mention returns. The four without that flag are Network Prep, PrimeTime Prep, 503 Prep, and Oregon Prep and Ship. A returns mention is not a promise to inspect or liquidate a removal. See [FBA removal orders and returns](/blog/fba-removal-orders-and-returns/).
 
@@ -49,7 +49,7 @@ These are verbatim fragments from the public page, checked November 24, 2026 or 
 - Oregon Prep Advantage in Adrian saved "$1.50 per unit ( 1-499 units per month)" and "$1.25 per unit (500-2,999 units per month)", plus a separate "$1.25 per unit, Oregon Prep Advantage delivers professional FBA prep from start to finish."
 - Oregon Prep and Ship in Sisters saved "$2.00 per unit", "$1.75 per unit", and "$1.50 per unit" with no band labels in the saved text, and a minimum fragment that work at the facility is processed a minimum of once per week. That is a cadence sentence, not a unit minimum.
 - MKZ Services in Hillsboro saved "$1.30 per item Poly-bags", "$0.65 per item Basic Removal w/ Labeling", and "$0.85 per item Enhanced Removal No Labeling". Those are three different jobs. The minimum fragment is about warehouse heat, "a minimum of 60 degrees", not an order minimum.
-- EdCo Fulfillment in Fairview, checked December 2, 2026, saved "$1.60 / unit", "$0.50 / unit inspected", and "$5 per unit" in the same scrape. The minimum fragment includes the words "No minimum term". Do not average the three prices.
+- EdCo Fulfillment in Fairview: Edward at EdCo Fulfillment confirmed the published monthly FBA prep tiers on December 28, 2026: "$1.60 per unit for units 1-300", "$1.35 per unit for units 301-1,000", and "$1.10 per unit from unit 1,001". The minimum fragment is "$45.00 minimum per batch from the second batch". They do not use ShipBob.
 - Network Prep’s minimum fragment includes "Minimum of 500 Units/Month" and "$99 Sign Up Fee". No unit-price fragment was saved, and the FBA flag is absent.
 - Pacific Prep Services has no pricing fragment. Its minimum fragment is page text about "custom mailers no minimum", which is not a prep policy.
 
@@ -62,7 +62,7 @@ HexPrep is a Hillsboro directory lead, separate from MKZ and Pacific Prep Servic
 | Center | City | Site mentions | Pricing fragment | Minimum fragment |
 | --- | --- | --- | --- | --- |
 | [Oregon Prep Advantage](/prep-centers/oregon-prep-advantage/) | Adrian | FBA, returns, kitting, storage, import, hazmat | Yes | No |
-| [EdCo Fulfillment](/prep-centers/edco-fulfillment/) | Fairview | FBA, FBM, TikTok, returns, kitting, photo, storage, import, hazmat | Yes | Yes |
+| [EdCo Fulfillment](/prep-centers/edco-fulfillment/) | Fairview | FBA, FBM, TikTok, returns, kitting, photo, storage, import | Yes | Yes |
 | [MKZ Services](/prep-centers/mkz-services/) | Hillsboro | FBA, FBM, returns, kitting, photo, storage, import, hazmat | Yes | Yes |
 | [Pacific Prep Services](/prep-centers/pacific-prep-services/) | Hillsboro | FBA, FBM, WFS, TikTok, returns, kitting, storage, import, hazmat | No | Yes |
 | [Network Prep](/prep-centers/network-prep/) | Lafayette | FBM, kitting, storage, hazmat | No | Yes |
