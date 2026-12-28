@@ -25,7 +25,7 @@ faqs:
 
 This directory lists **56** prep centers under Florida. **42** publish a city on their own website. **14** use Florida only because a third-party directory said so, and the listing is labeled that way. The geographic story is South Florida: **27** of the 42 sit in a Miami, Doral, and Fort Lauderdale cluster. Orlando, Tampa, and Jacksonville are real but smaller in this dataset.
 
-Public pages were checked November 24, 2026 or December 2, 2026. PREPIFY Logistics in Jacksonville was updated on December 24, 2026. This is not a ranking, a star rating, or a set of reviews. Listings are not endorsements, not paid placements, and not Amazon. Every row is also on [FBA prep centers in Florida](/fba-prep-centers/florida/).
+Public pages were checked November 24, 2026 or December 2, 2026. PREPIFY Logistics in Jacksonville was updated on December 27, 2026. This is not a ranking, a star rating, or a set of reviews. Listings are not endorsements, not paid placements, and not Amazon. Every row is also on [FBA prep centers in Florida](/fba-prep-centers/florida/).
 
 ## South Florida is the cluster
 
