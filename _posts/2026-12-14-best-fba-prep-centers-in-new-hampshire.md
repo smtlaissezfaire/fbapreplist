@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in New Hampshire"
 description: "New Hampshire has 10 prep listings and four with a city. It has no statewide sales tax. Six rows are directory leads, not confirmed warehouses."
 date: 2026-12-14 09:00:00 -0800
-lastmod: 2026-12-14
+lastmod: 2026-12-29
 permalink: /blog/best-fba-prep-centers-in-new-hampshire/
 section: blog
 wide: true
@@ -28,13 +28,13 @@ New Hampshire is one of the four states with no statewide and no local general s
 
 [American Warehouse](/prep-centers/american-warehouse/) publishes Nashua. [Heroic Prep](/prep-centers/heroic-prep/) publishes Merrimack. [Prep Partners Group](/prep-centers/prep-partners-group/) publishes Rochester. [United States Prep](/prep-centers/united-states-prep/) publishes Salem. Salem here is New Hampshire. The Oregon guide’s Salem row is [503 Prep](/prep-centers/503-prep/), a different center. See [Best FBA prep centers in Oregon](/blog/best-fba-prep-centers-in-oregon/).
 
-All four mention FBA and kitting. Public pages were checked November 24, 2026. A flag is a mention on the site, not an audit.
+All four mention FBA and kitting. Public pages were checked November 24, 2026, except Prep Partners Group, which was checked December 29, 2026 after an owner correction. A flag is a mention on the site, not an audit.
 
 Two mention FBM or direct-to-consumer fulfillment: American Warehouse and Prep Partners Group. Heroic Prep and United States Prep do not. How to read that flag is [FBM and DTC fulfillment](/blog/fbm-fulfillment-prep-centers/). A Merrimack address with a per-unit fragment is an FBA ladder on this row, and the row has no FBM flag.
 
 Three mention storage. United States Prep does not. Two mention returns and imports: American Warehouse and Prep Partners Group. Heroic Prep and United States Prep do not. An import mention is not a customs entry. See [FBA prep centers for imports](/blog/fba-prep-center-for-imports/). A returns mention is not a promise to inspect a removal. See [FBA removal orders and returns](/blog/fba-removal-orders-and-returns/).
 
-Two mention hazmat: Heroic Prep and Prep Partners Group. See [hazmat FBA prep](/blog/hazmat-fba-prep-centers/). One mentions TikTok Shop: Prep Partners Group. See [TikTok Shop prep](/blog/tiktok-shop-prep-centers/). None of the four mentions Walmart WFS. None of the ten New Hampshire rows mentions photography. The only WFS mention in the state is Instant Fulfillment, and that row is a directory lead, not American Warehouse. See [Walmart WFS prep](/blog/walmart-wfs-prep-centers/).
+One mentions hazmat: Heroic Prep. Matt Brandenburg at Prep Partners Group wrote on December 29, 2026 that they do not accept Class I or Class II hazardous materials. The hazmat flag is off that listing for that reason. See [hazmat FBA prep](/blog/hazmat-fba-prep-centers/). One mentions TikTok Shop: Prep Partners Group. See [TikTok Shop prep](/blog/tiktok-shop-prep-centers/). None of the four mentions Walmart WFS. None of the ten New Hampshire rows mentions photography. The only WFS mention in the state is Instant Fulfillment, and that row is a directory lead, not American Warehouse. See [Walmart WFS prep](/blog/walmart-wfs-prep-centers/).
 
 1 + 1 + 1 + 1 = 4.
 
@@ -76,7 +76,7 @@ All six directory leads mention FBM. That does not put a confirmed dock in New H
 | --- | --- | --- | --- | --- |
 | [Heroic Prep](/prep-centers/heroic-prep/) | Merrimack | FBA, kitting, storage, hazmat | Yes | Yes |
 | [American Warehouse](/prep-centers/american-warehouse/) | Nashua | FBA, FBM, returns, kitting, storage, import | No | No |
-| [Prep Partners Group](/prep-centers/prep-partners-group/) | Rochester | FBA, FBM, TikTok, returns, kitting, storage, import, hazmat | No | No |
+| [Prep Partners Group](/prep-centers/prep-partners-group/) | Rochester | FBA, FBM, TikTok, returns, kitting, storage, import | No | No |
 | [United States Prep](/prep-centers/united-states-prep/) | Salem | FBA, kitting | No | No |
 
 ## How to use the four
