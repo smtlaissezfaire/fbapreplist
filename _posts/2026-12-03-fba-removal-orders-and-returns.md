@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "FBA removal orders and returns: what a prep center can do"
-description: "254 centers mention returns or removals. What the saved fragments actually say, and what they do not. No invented removal fees."
+description: "257 centers mention returns or removals. What the saved fragments actually say, and what they do not. No invented removal fees."
 date: 2026-12-03 13:20:00 -0800
-lastmod: 2026-12-23
+lastmod: 2026-12-30
 permalink: /blog/fba-removal-orders-and-returns/
 section: blog
 wide: false
@@ -16,7 +16,7 @@ crumbs:
     url: /blog/fba-removal-orders-and-returns/
 faqs:
   - q: "How many prep centers mention returns or removals?"
-    a: "254 of 440 listings have the returns-and-removals flag. The flag means the center's site mentioned that work. A blank flag means we did not find a mention. It is not proof the center refuses removals, and it is not proof they inspect, relabel, or dispose of units."
+    a: "257 of 441 listings have the returns-and-removals flag. The flag means the center's site mentioned that work. A blank flag means we did not find a mention. It is not proof the center refuses removals, and it is not proof they inspect, relabel, or dispose of units."
   - q: "What does a removal cost?"
     a: "This article does not publish an Amazon removal fee. The seller-facing help for removal orders sits in Seller Central. A few prep-center sites had a per-unit fragment that uses the word removal or returns. Those fragments are quoted below, and some of the saved lines still end mid-phrase or with an ellipsis."
   - q: "If I send a removal back to FBA, does it skip prep?"
@@ -25,13 +25,13 @@ faqs:
 
 A removal order is the seller's request that Amazon send FBA inventory back out, or dispose of it, instead of keeping it for sale. The buttons, the fees, and the current disposal rules live in Seller Central. This article does not quote an Amazon fee schedule for that, because the public page we would need is not the one in front of sellers who are logged out. What we can say from this directory is narrower, and it is more useful than a made-up price: which centers' own sites mention returns or removals, and what the saved sentences actually contain.
 
-Of **440** listings, **254** have the returns-and-removals flag. A flag means the center's own pages mentioned the service. A blank means we found no mention, which is not proof they do not offer it. The full list is [returns and removals centers](/services/returns-and-removals/). A listing is not an endorsement, a paid placement, or a promise that they will take your next removal.
+Of **441** listings, **257** have the returns-and-removals flag. A flag means the center's own pages mentioned the service. A blank means we found no mention, which is not proof they do not offer it. The full list is [returns and removals centers](/services/returns-and-removals/). A listing is not an endorsement, a paid placement, or a promise that they will take your next removal.
 
 Public pages behind those listings were checked November 24, 2026 or December 2, 2026.
 
 ## What the flag does not mean
 
-Sellers hope a prep center will receive the removal, inspect it, regrade it, relabel the sellable units, and ship them back to FBA, or liquidate or dispose of the rest. That menu is a reasonable list of questions. It is not what the flag records. We did not save, for those 254 sites, a line that says they regrade, liquidate, or dispose. If a site does those things, it was not in the fragment we kept, and this article will not pretend it was.
+Sellers hope a prep center will receive the removal, inspect it, regrade it, relabel the sellable units, and ship them back to FBA, or liquidate or dispose of the rest. That menu is a reasonable list of questions. It is not what the flag records. We did not save, for those 257 sites, a line that says they regrade, liquidate, or dispose. If a site does those things, it was not in the fragment we kept, and this article will not pretend it was.
 
 Ask the center, in writing, before you put their dock on the removal order:
 
@@ -63,7 +63,7 @@ Tell the center which barcode the listing uses now. A unit that comes back with 
 
 ## Put a real street on the removal
 
-Amazon will ask where the inventory should go. Use a center that publishes a city on its own site, then confirm the street in email before you submit the order. A directory-only state is a lead. It is a bad destination for a removal, because you do not yet have a building. The 254 includes both kinds of listing. The state page says which is which.
+Amazon will ask where the inventory should go. Use a center that publishes a city on its own site, then confirm the street in email before you submit the order. A directory-only state is a lead. It is a bad destination for a removal, because you do not yet have a building. The 257 includes both kinds of listing. The state page says which is which.
 
 Illinois is a concrete example. Nine of the 14 centers with a city mention returns or removals, and the only removal fragment we quoted there is Shipux in Downers Grove. Chicago itself is not a saved own-site city. Do not address a removal to "Chicago" because a directory row used that word. Pennsylvania is the other example we quoted: Dispatch Fulfillment publishes Vandergrift, which is western Pennsylvania, not Philadelphia. The city on the listing is the city you verify.
 

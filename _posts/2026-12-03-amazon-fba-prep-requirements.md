@@ -3,7 +3,7 @@ layout: post
 title: "Amazon FBA prep requirements in 2026"
 description: "What US FBA units still need in 2026: barcodes, labels, bags, sets, and cartons. Amazon no longer does that prep for you."
 date: 2026-12-03 14:00:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-30
 permalink: /blog/amazon-fba-prep-requirements/
 section: blog
 wide: false
@@ -82,6 +82,6 @@ Use this with a supplier or a prep center. It is the July 7, 2026 overview, turn
 7. Are the extra barcodes on the carton covered?
 8. Who pays if Amazon refuses the carton?
 
-Centers whose sites mention FBA prep are on [the FBA prep service page](/services/fba-prep/). As of this directory's current data, that is 425 of 440 listings. A badge means we found the words. It does not mean we placed a test order. [FBA prep center vs DIY](/blog/fba-prep-center-vs-diy/) is the decision about whether you should be the person holding the labeler.
+Centers whose sites mention FBA prep are on [the FBA prep service page](/services/fba-prep/). As of this directory's current data, that is 427 of 441 listings. A badge means we found the words. It does not mean we placed a test order. [FBA prep center vs DIY](/blog/fba-prep-center-vs-diy/) is the decision about whether you should be the person holding the labeler.
 
 Nothing here is Amazon policy advice beyond the two public pages linked above.
