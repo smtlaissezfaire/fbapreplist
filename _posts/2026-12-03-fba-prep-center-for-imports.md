@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "FBA prep centers for imports"
-description: "269 listings mention import prep, and 209 publish a city. The flag is not a customs license. Where those centers sit, and what to ask first."
+description: "272 listings mention import prep, and 212 publish a city. The flag is not a customs license. Where those centers sit, and what to ask first."
 date: 2026-12-03 19:40:00 -0800
-lastmod: 2026-12-28
+lastmod: 2026-12-30
 permalink: /blog/fba-prep-center-for-imports/
 section: blog
 crumbs:
@@ -14,14 +14,14 @@ faqs:
   - q: "Does an import badge mean the prep center is a customs broker?"
     a: "No. The flag means the center’s website mentioned international or import prep when the page was checked. It does not record a broker license, an importer-of-record agreement, or a container appointment. Ask who files the customs entry before you route a shipment there."
   - q: "Where do the own-site import mentions cluster?"
-    a: "Of the centers that publish a city and mention imports, California has 37, Florida 32, New Jersey 18, and Texas 17. Inside the metros already written up, the Los Angeles-area belt has 30 of 34, South Florida has 23 of 27, and the Houston area has 8 of 10."
+    a: "Of the centers that publish a city and mention imports, California has 39, Florida 33, New Jersey 18, and Texas 17. Inside the metros already written up, the Los Angeles-area belt has 32 of 36, South Florida has 23 of 27, and the Houston area has 8 of 10."
   - q: "Should the prep center be the importer of record?"
-    a: "Usually no, and this directory does not tell you which of the 269 have agreed to be. The forwarder or the seller is the party that typically files the entry. Get that answer in writing from the people who will actually file, not from a badge on a directory row."
+    a: "Usually no, and this directory does not tell you which of the 272 have agreed to be. The forwarder or the seller is the party that typically files the entry. Get that answer in writing from the people who will actually file, not from a badge on a directory row."
 ---
 
-**269 of the 440 prep-center listings mention international or import work. 209 of those 269 publish a city on the center’s own site.** Fifty-nine are a browsing state from a third-party directory. One has an own-site address with no city saved. The badge is a sentence we found on a public page. It is not a customs-broker license, not a drayage quote, and not a promise that the building can take a floor-loaded container.
+**272 of the 441 prep-center listings mention international or import work. 212 of those 272 publish a city on the center’s own site.** Fifty-nine are a browsing state from a third-party directory. One has an own-site address with no city saved. The badge is a sentence we found on a public page. It is not a customs-broker license, not a drayage quote, and not a promise that the building can take a floor-loaded container.
 
-The filter for every row with the mention is [international and import prep](/services/international-import/). This article is how to read that filter. It is not a ranking of the 269.
+The filter for every row with the mention is [international and import prep](/services/international-import/). This article is how to read that filter. It is not a ranking of the 272.
 
 ## What the flag is
 
@@ -36,16 +36,16 @@ The page we saved is usually a services list: "import," "container receiving," "
 
 A homepage that says "import" does not say which of those four the center will do for your next shipment. The only way to know is to ask, with the bill of lading in front of you.
 
-This directory did not verify a broker license for any of the 269. Do not treat a city next to a port as that verification either.
+This directory did not verify a broker license for any of the 272. Do not treat a city next to a port as that verification either.
 
-## Where the 209 actually sit
+## Where the 212 actually sit
 
 These counts are centers that both publish a city on their own site and mention imports. They are not the state totals.
 
 | State | Own-site cities that mention imports |
 | --- | ---: |
-| California | 37 |
-| Florida | 32 |
+| California | 39 |
+| Florida | 33 |
 | New Jersey | 18 |
 | Texas | 17 |
 | Pennsylvania | 10 |
@@ -55,9 +55,9 @@ These counts are centers that both publish a city on their own site and mention 
 | New York | 6 |
 | Oregon | 6 |
 
-California’s 37 is not "Los Angeles." The Los Angeles–area belt defined in [Best FBA prep centers and 3PLs in Los Angeles](/blog/best-fba-prep-centers-in-los-angeles/) is 34 centers, and 30 of those 34 mention imports. The state article is [Best FBA prep centers in California](/blog/best-fba-prep-centers-in-california/).
+California’s 39 is not "Los Angeles." The Los Angeles–area belt defined in [Best FBA prep centers and 3PLs in Los Angeles](/blog/best-fba-prep-centers-in-los-angeles/) is 36 centers, and 32 of those 36 mention imports. The state article is [Best FBA prep centers in California](/blog/best-fba-prep-centers-in-california/).
 
-Florida’s 32 is not "Miami." The South Florida cluster in [Best FBA prep centers and 3PLs in Miami](/blog/best-fba-prep-centers-in-miami/) is 27 centers, and 23 of those 27 mention imports. The rest of the state’s own-site cities are in [Best FBA prep centers in Florida](/blog/best-fba-prep-centers-in-florida/).
+Florida’s 33 is not "Miami." The South Florida cluster in [Best FBA prep centers and 3PLs in Miami](/blog/best-fba-prep-centers-in-miami/) is 27 centers, and 23 of those 27 mention imports. The rest of the state’s own-site cities are in [Best FBA prep centers in Florida](/blog/best-fba-prep-centers-in-florida/).
 
 Texas’s 17 is not "Houston." [Best FBA prep centers and 3PLs in Houston](/blog/best-fba-prep-centers-in-houston/) is ten centers, and eight of them mention imports. Ecomlabs and Rollun, both in the city of Houston, do not. The other Texas metro is [Dallas–Fort Worth](/blog/fba-prep-centers-dallas-fort-worth/), where six of the eight mention imports. The state article is [Best FBA prep centers in Texas](/blog/best-fba-prep-centers-in-texas/).
 
@@ -67,7 +67,7 @@ Oregon is five of nine. Proven Prep Center in Portland is not one of the five: K
 
 North Carolina is three of six: LogiPrep, ShipOnTime, and Reconxx. Michigan is three of six: Qualfon Logistics, Encore Business Group, and Shiplakes. Utah is four of six: Uptime Fulfillment, Channel Prep, EPS Fulfillment, and Boxio. Anata Inc. and Evobox, both in Lehi, are the Utah rows without the import flag. The guides are [North Carolina](/blog/best-fba-prep-centers-in-north-carolina/), [Michigan](/blog/best-fba-prep-centers-in-michigan/), and [Utah](/blog/best-fba-prep-centers-in-utah/).
 
-The Southern California rows away from the harbor are in [Best FBA prep centers and 3PLs in the Inland Empire](/blog/best-fba-prep-centers-in-inland-empire/), where all eleven mention imports. How to weigh the port against your own address is in [FBA prep center near me](/blog/fba-prep-center-near-me/). There is no city listing page for any of these ports. The links above are the guides. The rows themselves are on the state pages.
+The Southern California rows away from the harbor are in [Best FBA prep centers and 3PLs in the Inland Empire](/blog/best-fba-prep-centers-in-inland-empire/), where all twelve mention imports. How to weigh the port against your own address is in [FBA prep center near me](/blog/fba-prep-center-near-me/). There is no city listing page for any of these ports. The links above are the guides. The rows themselves are on the state pages.
 
 ## What to ask before the ship arrives
 

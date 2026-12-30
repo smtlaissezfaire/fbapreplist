@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers and 3PLs in Orange County"
 description: "Orange County has three own-site prep listings: Anaheim, Brea, and Irvine. Santa Ana and Mission Viejo are directory leads, and Garden Grove has none."
 date: 2026-12-21 09:00:00 -0800
-lastmod: 2026-12-28
+lastmod: 2026-12-30
 permalink: /blog/best-fba-prep-centers-in-orange-county/
 section: blog
 wide: true
@@ -17,7 +17,7 @@ faqs:
   - q: "Is there a 3PL in Mission Viejo or Garden Grove in this directory?"
     a: "Mission Viejo has one directory lead, West Coast FBA Prep, and no own-site address. Garden Grove has no row at all, own-site or directory. Neither city is a confirmed dock in this file."
   - q: "Is Orange County part of the Los Angeles list?"
-    a: "The Los Angeles guide uses a wide Southern California belt that includes the Orange County own-site cities. Orange County is three of the 35 rows in that belt. Most of the belt is the Los Angeles basin and the Inland Empire."
+    a: "The Los Angeles guide uses a wide Southern California belt that includes the Orange County own-site cities. Orange County is three of the 36 rows in that belt. Most of the belt is the Los Angeles basin and the Inland Empire."
 ---
 
 **Three prep-center listings publish an Orange County city on the center’s own site.** They are one each in Anaheim, Brea, and Irvine. Two more name an Orange County city only in a third-party directory: Santa Ana and Mission Viejo. This is not a ranking. Garden Grove, Fullerton, Costa Mesa, Huntington Beach, Orange, and Tustin have no row in this file at all.
@@ -80,13 +80,13 @@ Garden Grove has no row, own-site or directory. Neither do Fullerton, Costa Mesa
 
 ## Orange County inside the Los Angeles belt
 
-The Los Angeles guide uses a wide belt: the Los Angeles basin and harbor cities, the San Fernando and Santa Clarita valleys, Palmdale, the Orange County own-site cities, the Inland Empire, and a few edge cities. That belt is 35 of the 42 California centers that publish a city. See [Best FBA prep centers and 3PLs in Los Angeles](/blog/best-fba-prep-centers-in-los-angeles/).
+The Los Angeles guide uses a wide belt: the Los Angeles basin and harbor cities, the San Fernando and Santa Clarita valleys, Palmdale, the Orange County own-site cities, the Inland Empire, and a few edge cities. That belt is 36 of the 43 California centers that publish a city. See [Best FBA prep centers and 3PLs in Los Angeles](/blog/best-fba-prep-centers-in-los-angeles/).
 
-Orange County is three of those 35. The Inland Empire cities in the belt are ten: Riverside has four, Ontario has two, and Fontana, Jurupa Valley, Moreno Valley, and Rancho Cucamonga have one each. The city of Los Angeles has three. The other 19 are basin, valley, and edge cities, from Gardena, Carson, Compton, and Vernon to Chatsworth, Palmdale, and Temecula. 3 + 10 + 3 + 19 = 35. [3PLCity](/prep-centers/3plcity/) is the Gardena row people find under a "3PL" search. Gardena is in Los Angeles County, not Orange County.
+Orange County is three of those 36. The Inland Empire cities in the belt are eleven: Riverside has five, Ontario has two, and Fontana, Jurupa Valley, Moreno Valley, and Rancho Cucamonga have one each. The city of Los Angeles has three. The other 19 are basin, valley, and edge cities, from Gardena, Carson, Compton, and Vernon to Chatsworth, Palmdale, and Temecula. 3 + 11 + 3 + 19 = 36. [3PLCity](/prep-centers/3plcity/) is the Gardena row people find under a "3PL" search. Gardena is in Los Angeles County, not Orange County.
 
-That is the difference. A search for an Orange County 3PL finds a short list of three own-site rows. The broader Southern California search finds 35, and most of them are north or east of the county line. If the freight is already moving through the Inland Empire, a Riverside or Ontario row may be the shorter drive. This directory does not price that drive. Ask a carrier. Those rows are written up in [Best FBA prep centers and 3PLs in the Inland Empire](/blog/best-fba-prep-centers-in-inland-empire/), which counts eleven because it adds Temecula to the ten.
+That is the difference. A search for an Orange County 3PL finds a short list of three own-site rows. The broader Southern California search finds 36, and most of them are north or east of the county line. If the freight is already moving through the Inland Empire, a Riverside or Ontario row may be the shorter drive. This directory does not price that drive. Ask a carrier. Those rows are written up in [Best FBA prep centers and 3PLs in the Inland Empire](/blog/best-fba-prep-centers-in-inland-empire/), which counts twelve because it adds Temecula to the eleven.
 
-California has 57 listings in total: 42 with a city on the site, one own-site address with no city saved, and 14 from a third-party directory. [Delta Prep Solutions](/prep-centers/delta-prep-solutions/) is the no-city row. It is not counted here.
+California has 58 listings in total: 43 with a city on the site, one own-site address with no city saved, and 14 from a third-party directory. [Delta Prep Solutions](/prep-centers/delta-prep-solutions/) is the no-city row. It is not counted here.
 
 ## The three own-site centers
 

@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "FBA prep center near me: when location matters and how to search"
-description: "How to find an FBA prep center near you: when distance should decide it, when it should not, and how to read 439 listings by state and city."
+description: "How to find an FBA prep center near you: when distance should decide it, when it should not, and how to read 441 listings by state and city."
 date: 2026-12-28 09:40:00 -0800
-lastmod: 2026-12-28
+lastmod: 2026-12-30
 permalink: /blog/fba-prep-center-near-me/
 section: blog
 wide: true
@@ -40,7 +40,7 @@ This is about location only. Fees, labels, minimums, and test shipments are in [
 
 **The freight is heavy.** Pallets and containers make each leg expensive. A center on the route from the supplier can beat one in your city, even if you never see it.
 
-**The goods land at a port.** The first truck move is from the terminal to the prep dock. Get that dray quoted to two cities before you compare prep fees. In this directory, 270 listings mention imports, and 210 of those publish a city. The mention does not make a center your customs broker. See [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
+**The goods land at a port.** The first truck move is from the terminal to the prep dock. Get that dray quoted to two cities before you compare prep fees. In this directory, 272 listings mention imports, and 212 of those publish a city. The mention does not make a center your customs broker. See [FBA prep centers for imports](/blog/fba-prep-center-for-imports/).
 
 **You want to inspect the work.** A first visit shows you the dock, the storage, and who answers the door. That matters most with fragile, high-value, or complicated products. Ask before you turn up.
 
@@ -83,7 +83,7 @@ A tax-free address does not make your Amazon sales tax-free, and the extra freig
 
 ## How to search this directory by location
 
-The directory has 439 listings in 40 states. It has state pages and no city pages, and it does not detect where you are.
+The directory has 441 listings in 40 states. It has state pages and no city pages, and it does not detect where you are.
 
 1. **Open the [state index](/fba-prep-centers/)** and choose the state where the goods start.
 2. **Search a city on the [home page](/).** Type "Riverside" or "Brooklyn Park" in the search box. The search also matches directory-supplied locations, so a result is not yet a confirmed address.
@@ -95,17 +95,17 @@ The directory has 439 listings in 40 states. It has state pages and no city page
 
 | How the location is known | Listings | How to use it |
 | --- | --- | --- |
-| Own-site address, city saved | 302 | Start here, then confirm the receiving street |
+| Own-site address, city saved | 304 | Start here, then confirm the receiving street |
 | Own-site address, no city saved | 7 | Ask for the city and street |
 | Third-party directory only | 130 | A lead until the center gives an address |
 
-302 + 7 + 130 = 439.
+304 + 7 + 130 = 441.
 
-The two sources do not always agree. [Ships A Lot](/prep-centers/ships-a-lot/) publishes Olive Branch, Mississippi, and a directory lists it in Post Falls, Idaho. [Green Wave Electronics](/prep-centers/green-wave-electronics/) is filed under Atlanta from its own site, and a directory says Reno, Nevada. In both cases the site shows addresses in more than one state. So do 38 listings in all. The nearest office may not be the building that gets your cartons.
+The two sources do not always agree. [Ships A Lot](/prep-centers/ships-a-lot/) publishes Olive Branch, Mississippi, and a directory lists it in Post Falls, Idaho. [Green Wave Electronics](/prep-centers/green-wave-electronics/) is filed under Atlanta from its own site, and a directory says Reno, Nevada. In both cases the site shows addresses in more than one state. So do 40 listings in all. The nearest office may not be the building that gets your cartons.
 
 ### Expect one name, not ten
 
-The 302 centers with a city are spread over 224 cities. Of those, 182 have a single center. The most in any one city is seven, in Fort Lauderdale. Miami and Billings have six each. If your city shows one center, that is the normal result here. If it shows none, widen the search to the metro area.
+The 304 centers with a city are spread over 225 cities. Of those, 183 have a single center. The most in any one city is seven, in Fort Lauderdale. Miami and Billings have six each. If your city shows one center, that is the normal result here. If it shows none, widen the search to the metro area.
 
 ## State pages and guides
 
@@ -113,7 +113,7 @@ The state page has every listing. The guide separates the own-site cities from t
 
 | State page | Listings | City on site | Guide |
 | --- | --- | --- | --- |
-| [California](/fba-prep-centers/california/) | 57 | 42 | [California guide](/blog/best-fba-prep-centers-in-california/) |
+| [California](/fba-prep-centers/california/) | 58 | 43 | [California guide](/blog/best-fba-prep-centers-in-california/) |
 | [Delaware](/fba-prep-centers/delaware/) | 11 | 9 | [Delaware guide](/blog/best-fba-prep-centers-in-delaware/) |
 | [Florida](/fba-prep-centers/florida/) | 56 | 42 | [Florida guide](/blog/best-fba-prep-centers-in-florida/) |
 | [Georgia](/fba-prep-centers/georgia/) | 14 | 9 | [Georgia guide](/blog/best-fba-prep-centers-in-georgia/) |
@@ -135,7 +135,7 @@ The state page has every listing. The guide separates the own-site cities from t
 | [Virginia](/fba-prep-centers/virginia/) | 11 | 9 | [Virginia guide](/blog/best-fba-prep-centers-in-virginia/) |
 | [Wisconsin](/fba-prep-centers/wisconsin/) | 6 | 4 | [Wisconsin guide](/blog/best-fba-prep-centers-in-wisconsin/) |
 
-Another 19 states have listings and no guide yet: [Alabama](/fba-prep-centers/alabama/), [Arizona](/fba-prep-centers/arizona/), [Colorado](/fba-prep-centers/colorado/), [Connecticut](/fba-prep-centers/connecticut/), [Idaho](/fba-prep-centers/idaho/), [Iowa](/fba-prep-centers/iowa/), [Kansas](/fba-prep-centers/kansas/), [Kentucky](/fba-prep-centers/kentucky/), [Louisiana](/fba-prep-centers/louisiana/), [Maryland](/fba-prep-centers/maryland/), [Massachusetts](/fba-prep-centers/massachusetts/), [Mississippi](/fba-prep-centers/mississippi/), [Missouri](/fba-prep-centers/missouri/), [Oklahoma](/fba-prep-centers/oklahoma/), [Rhode Island](/fba-prep-centers/rhode-island/), [South Carolina](/fba-prep-centers/south-carolina/), [Tennessee](/fba-prep-centers/tennessee/), [Washington](/fba-prep-centers/washington/), and [West Virginia](/fba-prep-centers/west-virginia/). Together they have 40 listings, 30 with a city. Louisiana is the only one with no own-site city.
+Another 19 states have listings and no guide yet: [Alabama](/fba-prep-centers/alabama/), [Arizona](/fba-prep-centers/arizona/), [Colorado](/fba-prep-centers/colorado/), [Connecticut](/fba-prep-centers/connecticut/), [Idaho](/fba-prep-centers/idaho/), [Iowa](/fba-prep-centers/iowa/), [Kansas](/fba-prep-centers/kansas/), [Kentucky](/fba-prep-centers/kentucky/), [Louisiana](/fba-prep-centers/louisiana/), [Maryland](/fba-prep-centers/maryland/), [Massachusetts](/fba-prep-centers/massachusetts/), [Mississippi](/fba-prep-centers/mississippi/), [Missouri](/fba-prep-centers/missouri/), [Oklahoma](/fba-prep-centers/oklahoma/), [Rhode Island](/fba-prep-centers/rhode-island/), [South Carolina](/fba-prep-centers/south-carolina/), [Tennessee](/fba-prep-centers/tennessee/), [Washington](/fba-prep-centers/washington/), and [West Virginia](/fba-prep-centers/west-virginia/). Together they have 41 listings, 31 with a city. Louisiana is the only one with no own-site city.
 
 ## Metro guides
 

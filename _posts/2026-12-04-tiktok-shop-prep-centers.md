@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "How to read a TikTok Shop prep mention"
-description: "148 listings mention TikTok Shop, and 116 publish a city. TikTok’s US packaging page, updated 09/03/2026, still holds the seller responsible for the pack."
+description: "149 listings mention TikTok Shop, and 117 publish a city. TikTok’s US packaging page, updated 09/03/2026, still holds the seller responsible for the pack."
 date: 2026-12-04 11:40:00 -0800
-lastmod: 2026-12-14
+lastmod: 2026-12-30
 permalink: /blog/tiktok-shop-prep-centers/
 section: blog
 crumbs:
@@ -14,12 +14,12 @@ faqs:
   - q: "Does a TikTok badge mean the center is Fulfilled by TikTok?"
     a: "No. The badge means the website mentioned TikTok Shop. TikTok’s US packaging page says sellers on Fulfilled by TikTok are not subject to those packaging rules, and sellers who use a third-party fulfillment provider stay responsible for the pack."
   - q: "How many listings mention TikTok Shop?"
-    a: "148 of 440. One hundred sixteen publish a city on the center’s own site. Thirty-two are a state from a third-party directory. Three of the 148 do not mention FBA prep."
+    a: "149 of 441. One hundred seventeen publish a city on the center’s own site. Thirty-two are a state from a third-party directory. Three of the 149 do not mention FBA prep."
   - q: "Can the prep center put a pamphlet in the TikTok order?"
     a: "TikTok’s US page says not to include unauthorized marketing materials, and not to include inserts that ask for or incentivize a review. A prep center that packs the order has to follow that. The seller is still the one TikTok holds responsible."
 ---
 
-**148 of the 440 listings mention TikTok Shop.** One hundred sixteen of those publish a city on the center’s own site. None of the TikTok rows is an own-site address with the city missing. Thirty-two are a browsing state from a third-party directory. Three of the 148 do not mention FBA prep. The badge is a sentence on a public page, checked November 24, 2026 or December 2, 2026. It is not an audit of a TikTok warehouse, and it is not enrollment in Fulfilled by TikTok.
+**149 of the 441 listings mention TikTok Shop.** One hundred seventeen of those publish a city on the center’s own site. None of the TikTok rows is an own-site address with the city missing. Thirty-two are a browsing state from a third-party directory. Three of the 149 do not mention FBA prep. The badge is a sentence on a public page, checked November 24, 2026 or December 2, 2026. It is not an audit of a TikTok warehouse, and it is not enrollment in Fulfilled by TikTok.
 
 The filter is [TikTok Shop prep centers](/services/tiktok-shop/). This page is how to read it.
 
@@ -49,7 +49,7 @@ The materials table on the same page mentions a Singapore baseline of two to thr
 
 The same page tells sellers to pick a carton with as little empty space as possible, to tape it shut, and to protect anything that can break, leak, or spoil. It does not publish a prep-center price for that work. If the center’s site shows one TikTok price and one FBA price, treat them as different lines until the invoice says otherwise. A TikTok order packed with a review card, a pamphlet, or a product the buyer did not order is on the prohibited list on this page, even when the center was trying to be helpful.
 
-## Where the 116 cities are
+## Where the 117 cities are
 
 Own-site rows that publish a city and mention TikTok: California 23, Florida 19, Texas 10, New Jersey 6, Delaware 5, and Illinois, Nevada, Pennsylvania, and Utah 4 each. Indiana and Michigan have 3. Montana has 3.
 
@@ -78,4 +78,4 @@ Then ask, against the September 3, 2026 page:
 3. If the item is a dangerous good, is the outer pack corrugated, and have you read TikTok’s dangerous-goods page rather than our hazmat badge? Our badge is explained in [hazmat FBA prep centers](/blog/hazmat-fba-prep-centers/).
 4. Who owns the inventory while it sits in the building? TikTok’s page allows a third-party packer when the seller keeps ownership.
 
-FBA carton rules, if the same unit also goes to Amazon, are a second spec. They are in [Amazon FBA prep requirements](/blog/amazon-fba-prep-requirements/). Choosing the building is [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). How the 148 flags were saved is on [about](/about/).
+FBA carton rules, if the same unit also goes to Amazon, are a second spec. They are in [Amazon FBA prep requirements](/blog/amazon-fba-prep-requirements/). Choosing the building is [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). How the 149 flags were saved is on [about](/about/).

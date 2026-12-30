@@ -3,7 +3,7 @@ layout: post
 title: "Amazon SIPP and FBA prep"
 description: "Ships in Product Packaging can discount an FBA fee on a certified item. It does not cancel the 2026 prep cutoff, and the unit still needs a scannable label."
 date: 2026-12-03 21:00:00 -0800
-lastmod: 2026-12-03
+lastmod: 2026-12-30
 permalink: /blog/amazon-sipp-fba-prep/
 section: blog
 crumbs:
@@ -66,6 +66,6 @@ Use the center for the inbound job you can describe. Use Seller Central for the 
 - If the overview still requires a bag or bubble for this ASIN, do that and keep the label scannable. SIPP is not a reason to skip it.
 - Do not treat "SIPP" as a service flag you can shop for on this directory. The directory’s service badges are FBA prep, imports, hazmat, and the rest. There is no SIPP badge, because the sites were not scored for a certification they cannot grant.
 
-Centers that mention ordinary FBA prep are on [Amazon FBA prep centers](/services/fba-prep/). 425 of the 440 listings have that mention. How to choose among them, after you know the pack spec, is [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). What the per-unit fragments are worth, and what they are not, is [what FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/).
+Centers that mention ordinary FBA prep are on [Amazon FBA prep centers](/services/fba-prep/). 427 of the 441 listings have that mention. How to choose among them, after you know the pack spec, is [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). What the per-unit fragments are worth, and what they are not, is [what FBA prep costs in 2026](/blog/fba-prep-cost-per-unit/).
 
 The discount range on the SIPP page is an Amazon fulfillment-fee discount. It is not a prep-center discount. A center that charges $1.20 to receive and label a unit is not "more expensive than SIPP." The two numbers are different bills.

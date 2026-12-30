@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in Oregon"
 description: "Oregon has 15 FBA prep listings and nine with a city. Portland and Hillsboro are four of them. Adrian and Sisters are not the Portland metro."
 date: 2026-12-03 17:40:00 -0800
-lastmod: 2026-12-28
+lastmod: 2026-12-30
 permalink: /blog/best-fba-prep-centers-in-oregon/
 section: blog
 wide: true
@@ -73,7 +73,7 @@ HexPrep is a Hillsboro directory lead, separate from MKZ and Pacific Prep Servic
 
 ## Oregon next to California
 
-Sellers compare Oregon with California because the Tax Foundation’s January 1, 2026 table shows Oregon at 0% state and 0% local general sales tax, and California is not in that set. That comparison is in the tax-free guide, and it is not tax advice. The prep-center map is separate: California has 41 centers that publish a city, and the Los Angeles–area belt inside that is 34. Those articles are [Best FBA prep centers in California](/blog/best-fba-prep-centers-in-california/) and [Best FBA prep centers and 3PLs in Los Angeles](/blog/best-fba-prep-centers-in-los-angeles/).
+Sellers compare Oregon with California because the Tax Foundation’s January 1, 2026 table shows Oregon at 0% state and 0% local general sales tax, and California is not in that set. That comparison is in the tax-free guide, and it is not tax advice. The prep-center map is separate: California has 43 centers that publish a city, and the Los Angeles–area belt inside that is 36. Those articles are [Best FBA prep centers in California](/blog/best-fba-prep-centers-in-california/) and [Best FBA prep centers and 3PLs in Los Angeles](/blog/best-fba-prep-centers-in-los-angeles/).
 
 A container that has to move from the Los Angeles–Long Beach area to Portland to chase the tax rate is a freight decision. This directory does not publish a drayage price. Get one before you treat the tax line as the whole cost. The same caution is in the tax-free article.
 
