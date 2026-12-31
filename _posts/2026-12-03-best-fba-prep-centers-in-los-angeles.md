@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers and 3PLs in Los Angeles"
 description: "Three prep centers publish Los Angeles as their city. A wider LA and Inland Empire belt has 36. Compared here, not ranked."
 date: 2026-12-03 14:40:00 -0800
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 permalink: /blog/best-fba-prep-centers-in-los-angeles/
 section: blog
 wide: true
@@ -27,7 +27,7 @@ Three prep centers in this directory publish **Los Angeles** as the city on thei
 
 There is no `/fba-prep-centers/los-angeles/` page. The full index is [FBA prep centers in California](/fba-prep-centers/california/). The statewide write-up, including the cities this page leaves out, is [Best FBA prep centers in California](/blog/best-fba-prep-centers-in-california/).
 
-Public pages were checked November 24, 2026 or December 2, 2026. Abanro Inc. in Irvine was checked December 18, 2026, when it was added. This is not a ranking. Listings are not endorsements, not paid placements, and not Amazon.
+Public pages were checked November 24, 2026 or December 2, 2026. Abanro Inc. in Irvine was checked December 18, 2026, when it was added. [Ship Depot](/prep-centers/ship-depot/) in Palmdale was rechecked on December 30, 2026. The warehouse excerpt records 114 Grand Cypress Ave, Palmdale, CA 93551. The saved city stays Palmdale. This is not a ranking. Listings are not endorsements, not paid placements, and not Amazon.
 
 ## Prep center and 3PL are not two lists
 

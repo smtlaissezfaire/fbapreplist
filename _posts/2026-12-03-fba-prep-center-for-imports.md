@@ -3,7 +3,7 @@ layout: post
 title: "FBA prep centers for imports"
 description: "272 listings mention import prep, and 212 publish a city. The flag is not a customs license. Where those centers sit, and what to ask first."
 date: 2026-12-03 19:40:00 -0800
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 permalink: /blog/fba-prep-center-for-imports/
 section: blog
 crumbs:
@@ -55,7 +55,7 @@ These counts are centers that both publish a city on their own site and mention 
 | New York | 6 |
 | Oregon | 6 |
 
-California’s 39 is not "Los Angeles." The Los Angeles–area belt defined in [Best FBA prep centers and 3PLs in Los Angeles](/blog/best-fba-prep-centers-in-los-angeles/) is 36 centers, and 32 of those 36 mention imports. The state article is [Best FBA prep centers in California](/blog/best-fba-prep-centers-in-california/).
+California’s 39 is not "Los Angeles." The Los Angeles–area belt defined in [Best FBA prep centers and 3PLs in Los Angeles](/blog/best-fba-prep-centers-in-los-angeles/) is 36 centers, and 32 of those 36 mention imports. [Ship Depot](/prep-centers/ship-depot/) in Palmdale was rechecked on December 30, 2026. The import flag stays on that row: the site mentions container pickup from the Ports of LA and Long Beach, plus container unloading and transloading in Palmdale. The state article is [Best FBA prep centers in California](/blog/best-fba-prep-centers-in-california/).
 
 Florida’s 33 is not "Miami." The South Florida cluster in [Best FBA prep centers and 3PLs in Miami](/blog/best-fba-prep-centers-in-miami/) is 27 centers, and 23 of those 27 mention imports. The rest of the state’s own-site cities are in [Best FBA prep centers in Florida](/blog/best-fba-prep-centers-in-florida/).
 
