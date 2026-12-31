@@ -3,7 +3,7 @@ layout: post
 title: "How to read a Walmart WFS prep mention"
 description: "84 listings mention Walmart WFS, and 60 of those publish a city. Every one of the 84 also mentions FBA. The badge is not a Walmart label job."
 date: 2026-12-04 11:00:00 -0800
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 permalink: /blog/walmart-wfs-prep-centers/
 section: blog
 crumbs:
@@ -39,7 +39,7 @@ Two more sentences on that page are easy to misread as a prep-center promise. It
 
 ## Where the 60 cities sit
 
-These are own-site rows that publish a city and mention WFS. Florida has 9, Texas 7, California 6, Delaware 5, Illinois 4, Montana 4, New Jersey 4, New York 3, and Pennsylvania 3. Georgia and Oregon have 2 each.
+These are own-site rows that publish a city and mention WFS. Florida has 9, Texas 7, California 6, Delaware 5, Illinois 4, Montana 4, New Jersey 4, New York 3, and Pennsylvania 3. Georgia and Oregon have 2 each. [Ship Depot](/prep-centers/ship-depot/) in Palmdale was rechecked on December 30, 2026. The checked pages mention Walmart Marketplace and Walmart orders. They do not mention WFS, so that listing is not one of the 84.
 
 Inside the guides that already exist, the counts are smaller than the state totals, because a state total is not a metro. Houston’s ten own-site centers include six with a WFS mention: Prep Service Texas, Ecomlabs, PrepFlow Prime, Global Partner Warehouse, PNP Line, and Prep Prime. See [Best FBA prep centers and 3PLs in Houston](/blog/best-fba-prep-centers-in-houston/). Delaware has five of its nine: Dollan, Prep Center Tax Free, Urva, Sales in USA, and Shipo. See [Best FBA prep centers in Delaware](/blog/best-fba-prep-centers-in-delaware/). Ohio has one, [365PrepCenter LLC](/prep-centers/365prepcenter-llc/) in Lebanon. Indiana has two, [Pegasus Prep](/prep-centers/pegasus-prep/) in Fort Wayne and [NOW Fulfillment](/prep-centers/now-fulfillment/) in Liberty Center. Virginia has two, [PrepToShip](/prep-centers/preptoship/) in Alexandria and [ASAP 3PL](/prep-centers/asap-3pl/) in Lorton. Michigan has one, [Encore Business Group](/prep-centers/encore-business-group/) in Kentwood. See [Best FBA prep centers in Michigan](/blog/best-fba-prep-centers-in-michigan/). None of the six North Carolina centers with a city, and none of the six Utah centers with a city, mentions WFS. Pattern is a Lehi directory lead with a WFS flag, and it is not one of Utah’s two own-site Lehi rows. Those guides are [North Carolina](/blog/best-fba-prep-centers-in-north-carolina/) and [Utah](/blog/best-fba-prep-centers-in-utah/).
 

@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "FBA prep center storage and warehousing: how to read the storage flag"
-description: "399 of 441 listings mention storage. Only 28 saved a fee or minimum line that says storage. Free days, pallet rates, and FBA limits are separate."
+description: "399 of 441 listings mention storage. Only 29 saved a fee or minimum line that says storage. Free days, pallet rates, and FBA limits are separate."
 date: 2026-12-21 09:40:00 -0800
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 permalink: /blog/fba-prep-center-storage-and-warehousing/
 section: blog
 wide: true
@@ -15,7 +15,7 @@ faqs:
   - q: "What does the storage badge on a listing mean?"
     a: "It means the center’s own pages mentioned storage when they were checked. It is not a confirmed rate, a free-day window, or space available this month. 399 of the 441 listings have it."
   - q: "How many prep centers publish a storage price?"
-    a: "28 listings saved a pricing, minimum, or setup fragment that contains the word storage. 23 of those are own-site rows and five are directory leads. The other 371 storage rows did not save a storage line, so ask for the rate in writing."
+    a: "29 listings saved a pricing, minimum, or setup fragment that contains the word storage. 24 of those are own-site rows and five are directory leads. The other 370 storage rows did not save a storage line, so ask for the rate in writing."
   - q: "Does prep center storage replace FBA storage?"
     a: "No. Prep center storage is a contract with the center. Amazon’s storage fees, aged inventory surcharge, and FBA capacity limits are set by Amazon for units in its network. Many sellers use the prep center to hold the extra units while FBA holds what will sell soon. Check Amazon’s current numbers in Seller Central."
 ---
@@ -69,9 +69,9 @@ Three days, seven days, and 14 days. All three were checked November 24, 2026. A
 
 ## How storage fees are written
 
-28 listings saved a pricing, minimum, or setup fragment that contains the word storage. 23 are own-site rows. Five are directory leads. All 28 also have the storage flag. That leaves 371 storage rows with no saved storage line. The unit is different almost every time.
+29 listings saved a pricing, minimum, or setup fragment that contains the word storage. 24 are own-site rows. Five are directory leads. All 29 also have the storage flag. That leaves 370 storage rows with no saved storage line. The unit is different almost every time.
 
-**Per pallet or carton, per month.** [Abanro Inc.](/prep-centers/abanro-inc/) in Irvine, California, from [abanro.com/no-minimums](https://abanro.com/no-minimums/){:rel="nofollow noopener" target="_blank"}, checked December 18, 2026: "Pallet storage starts from $49 a month and carton storage from $8 a month."
+**Per pallet or carton, per month.** [Abanro Inc.](/prep-centers/abanro-inc/) in Irvine, California, from [abanro.com/no-minimums](https://abanro.com/no-minimums/){:rel="nofollow noopener" target="_blank"}, checked December 18, 2026: "Pallet storage starts from $49 a month and carton storage from $8 a month." [Ship Depot](/prep-centers/ship-depot/) in Palmdale, California, from [shipdepot.com/pricing](https://shipdepot.com/pricing/){:rel="nofollow noopener" target="_blank"}, checked December 30, 2026: "Pallet storage is from $25 per pallet per month."
 
 **A per-unit label on a pallet line.** [Shipo](/prep-centers/shipo/) in Wilmington, Delaware, from [shipousa.com](https://shipousa.com/){:rel="nofollow noopener" target="_blank"}: "$0.18 / unit Storage (pallet) per active pallet, per month". The line says per unit and per active pallet. Ask which one the invoice uses.
 

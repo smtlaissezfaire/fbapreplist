@@ -3,7 +3,7 @@ layout: post
 title: "Best FBA prep centers in California"
 description: "58 California prep centers in this directory, 43 with a city on their own site. A comparison by city and service mention, not a numbered ranking."
 date: 2026-12-02 12:20:00 -0800
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 permalink: /blog/best-fba-prep-centers-in-california/
 section: blog
 wide: true
@@ -25,7 +25,7 @@ faqs:
 
 This directory lists **58** prep centers under California. **43** of them publish a US city on their own website. **One**, Delta Prep Solutions, has an address on its site and no city saved. **14** are filed under California only because a third-party directory named the state, and the listing says so. Use the 43 when you need a city you can read on the company’s site. Use the state page for the rest, and get a street address from the center before you ship.
 
-Public pages were checked November 24, 2026 or December 2, 2026. [Abanro Inc.](/prep-centers/abanro-inc/) in Irvine was added from an owner listing request and checked December 18, 2026. [Cura Resource Group (Riverside)](/prep-centers/cura-resource-group-riverside/) was added from an owner listing request and checked December 30, 2026. This is not a ranking. There is no number-one center here, no star rating, and no review we collected. Listings are not endorsements, not paid placements, and not Amazon. The full index is [FBA prep centers in California](/fba-prep-centers/california/).
+Public pages were checked November 24, 2026 or December 2, 2026. [Abanro Inc.](/prep-centers/abanro-inc/) in Irvine was added from an owner listing request and checked December 18, 2026. [Cura Resource Group (Riverside)](/prep-centers/cura-resource-group-riverside/) was added from an owner listing request and checked December 30, 2026. [Ship Depot](/prep-centers/ship-depot/) in Palmdale was rechecked on December 30, 2026. This is not a ranking. There is no number-one center here, no star rating, and no review we collected. Listings are not endorsements, not paid placements, and not Amazon. The full index is [FBA prep centers in California](/fba-prep-centers/california/).
 
 ## Where the 43 centers with a city actually are
 
@@ -62,6 +62,7 @@ Among the 43 with a city on the site, the service flags (a flag means the site m
 - [The Three Logistics](/prep-centers/the-three-logistics/) in Riverside: "$0.25 per unit received for individual unit shipments No setup fees." Also "$2.20 Per Unit" for a label plus bag or box, and "$2.65 Per Unit" for label plus bubble wrap.
 - [ASTORAGEHUB](/prep-centers/astorage/) in Riverside: "$1 / unit labeling (includes visual inspection and reporting)."
 - [A&M Prep Services](/prep-centers/a-m-prep-services/) in South Gate: "$1.25 per unit Service Includes Receiving Our Receiving team is responsible for verifying the accuracy of all inbound shipments." and "$0.50 per unit This service is for items that do not require any labels to be attached to the physical product but, do require packing or…"
+- [Ship Depot](/prep-centers/ship-depot/) in Palmdale, checked December 30, 2026: "Amazon FBA prep starts at $1.00 per unit." and "Pallet storage is from $25 per pallet per month." The warehouse excerpt records 114 Grand Cypress Ave, Palmdale, CA 93551. The saved city stays Palmdale.
 
 Do not average these. The [pricing guide](/blog/fba-prep-cost-per-unit/) explains why. Get a written card for your SKU.
 
