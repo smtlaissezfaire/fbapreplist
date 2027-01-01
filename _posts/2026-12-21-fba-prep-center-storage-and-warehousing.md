@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "FBA prep center storage and warehousing: how to read the storage flag"
-description: "399 of 441 listings mention storage. Only 29 saved a fee or minimum line that says storage. Free days, pallet rates, and FBA limits are separate."
+description: "400 of 442 listings mention storage. Only 29 saved a fee or minimum line that says storage. Free days, pallet rates, and FBA limits are separate."
 date: 2026-12-21 09:40:00 -0800
 lastmod: 2026-12-31
 permalink: /blog/fba-prep-center-storage-and-warehousing/
@@ -13,14 +13,14 @@ crumbs:
   - { label: Storage, url: /blog/fba-prep-center-storage-and-warehousing/ }
 faqs:
   - q: "What does the storage badge on a listing mean?"
-    a: "It means the center’s own pages mentioned storage when they were checked. It is not a confirmed rate, a free-day window, or space available this month. 399 of the 441 listings have it."
+    a: "It means the center’s own pages mentioned storage when they were checked. It is not a confirmed rate, a free-day window, or space available this month. 400 of the 442 listings have it."
   - q: "How many prep centers publish a storage price?"
-    a: "29 listings saved a pricing, minimum, or setup fragment that contains the word storage. 24 of those are own-site rows and five are directory leads. The other 370 storage rows did not save a storage line, so ask for the rate in writing."
+    a: "29 listings saved a pricing, minimum, or setup fragment that contains the word storage. 24 of those are own-site rows and five are directory leads. The other 371 storage rows did not save a storage line, so ask for the rate in writing."
   - q: "Does prep center storage replace FBA storage?"
     a: "No. Prep center storage is a contract with the center. Amazon’s storage fees, aged inventory surcharge, and FBA capacity limits are set by Amazon for units in its network. Many sellers use the prep center to hold the extra units while FBA holds what will sell soon. Check Amazon’s current numbers in Seller Central."
 ---
 
-**399 of the 441 listings mention storage.** 292 of those take the state from an address on the center’s own site. 287 of the 292 publish a city, and five have an own-site address with no city saved. 107 are a browsing state from a third-party directory. This is not a ranking. The badge is a word on a public page, checked November 24, 2026 or December 2, 2026, or on a later date for a few owner updates. It is not a count of empty racks.
+**400 of the 442 listings mention storage.** 292 of those take the state from an address on the center’s own site. 287 of the 292 publish a city, and five have an own-site address with no city saved. 107 are a browsing state from a third-party directory. One more uses a city from an owner listing request. This is not a ranking. The badge is a word on a public page, checked November 24, 2026 or December 2, 2026, or on a later date for a few owner updates. It is not a count of empty racks.
 
 The filter is [prep centers with storage](/services/storage/). This page is how to read it.
 
@@ -28,11 +28,11 @@ The filter is [prep centers with storage](/services/storage/). This page is how 
 
 Y in the storage column means the center’s pages mentioned storage. A blank means the check did not find the word. A blank is not proof the center refuses storage. The flag does not say whether storage is a few free days after receiving, a monthly pallet rate, or a warehouse the center runs for other customers.
 
-Storage is the second most common service mention, after FBA prep. 427 listings mention FBA prep, 399 mention storage, 398 mention kitting, and 393 mention FBM or direct-to-consumer fulfillment. 389 rows mention both FBA and storage. 38 FBA rows have no storage mention. 42 listings have no storage mention at all: 19 own-site rows and 23 directory leads.
+Storage is the second most common service mention, after FBA prep. 428 listings mention FBA prep, 400 mention storage, 399 mention kitting, and 394 mention FBM or direct-to-consumer fulfillment. 390 rows mention both FBA and storage. 38 FBA rows have no storage mention. 42 listings have no storage mention at all: 19 own-site rows and 23 directory leads.
 
 Ten rows mention storage and do not mention FBA. Five are own-site rows: [Ecom Prep'n Pack](/prep-centers/ecom-prep-n-pack/) and [Medallion Fulfillment & Logistics](/prep-centers/medallion-fulfillment-logistics/) in Chatsworth, California, [Network Prep](/prep-centers/network-prep/) in Lafayette, Oregon, [Fulfillville](/prep-centers/fulfillville/) in Philadelphia, and [Noah's Ark Fulfillment Warehouse LLC](/prep-centers/noah-s-ark-fulfillment-warehouse-llc/) in Herndon, Virginia. Five are directory leads: [AZK Prep Center](/prep-centers/azk-prep-center/) (Illinois), [Max Prep](/prep-centers/max-prep/) (Montana), [Fast Prep Center](/prep-centers/fast-prep-center/) and [PETANI Logistics](/prep-centers/petani-logistics/) (Texas), and [Nimbl](/prep-centers/nimbl/) (Utah). If the job is an FBA inbound, a storage mention without an FBA mention is the wrong starting row.
 
-## Where the 399 are
+## Where the 400 are
 
 39 of the 40 states in the directory have at least one storage row. Mississippi is the exception. Its only listing, [Ships A Lot](/prep-centers/ships-a-lot/) in Olive Branch, has no storage mention.
 
@@ -69,7 +69,7 @@ Three days, seven days, and 14 days. All three were checked November 24, 2026. A
 
 ## How storage fees are written
 
-29 listings saved a pricing, minimum, or setup fragment that contains the word storage. 24 are own-site rows. Five are directory leads. All 29 also have the storage flag. That leaves 370 storage rows with no saved storage line. The unit is different almost every time.
+29 listings saved a pricing, minimum, or setup fragment that contains the word storage. 24 are own-site rows. Five are directory leads. All 29 also have the storage flag. That leaves 371 storage rows with no saved storage line. The unit is different almost every time.
 
 **Per pallet or carton, per month.** [Abanro Inc.](/prep-centers/abanro-inc/) in Irvine, California, from [abanro.com/no-minimums](https://abanro.com/no-minimums/){:rel="nofollow noopener" target="_blank"}, checked December 18, 2026: "Pallet storage starts from $49 a month and carton storage from $8 a month." [Ship Depot](/prep-centers/ship-depot/) in Palmdale, California, from [shipdepot.com/pricing](https://shipdepot.com/pricing/){:rel="nofollow noopener" target="_blank"}, checked December 30, 2026: "Pallet storage is from $25 per pallet per month."
 
@@ -111,7 +111,7 @@ That is why sellers pair the two. The prep center holds the case packs or pallet
 
 Two cautions apply. First, every replenishment trip from the center is another prep and shipping job. Ask whether the per-unit prep fee applies again when stored units go out later. Second, ask when the free days start. If the clock starts at receiving, late inbound paperwork uses up the window before prep begins.
 
-If the stored units also ship to customers directly, read [FBM and DTC fulfillment](/blog/fbm-fulfillment-prep-centers/). 367 of the 393 FBM rows also mention storage. If the stored units come back from Amazon, read [FBA removal orders and returns](/blog/fba-removal-orders-and-returns/). 255 of the 257 returns rows mention storage. If the units are a container, read [FBA prep centers for imports](/blog/fba-prep-center-for-imports/). 262 of the 272 import rows mention storage.
+If the stored units also ship to customers directly, read [FBM and DTC fulfillment](/blog/fbm-fulfillment-prep-centers/). 368 of the 394 FBM rows also mention storage. If the stored units come back from Amazon, read [FBA removal orders and returns](/blog/fba-removal-orders-and-returns/). 256 of the 258 returns rows mention storage. If the units are a container, read [FBA prep centers for imports](/blog/fba-prep-center-for-imports/). 262 of the 272 import rows mention storage.
 
 ## What to ask a provider
 
@@ -124,4 +124,4 @@ If the stored units also ship to customers directly, read [FBM and DTC fulfillme
 
 The last question matters in this file. The Orange County guide has an Irvine row whose saved address is a corporate office. See [Best FBA prep centers and 3PLs in Orange County](/blog/best-fba-prep-centers-in-orange-county/). Every Wisconsin row mentions storage, and only one own-site row saved a price. See [Best FBA prep centers in Wisconsin](/blog/best-fba-prep-centers-in-wisconsin/).
 
-The rest of the vetting list is [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). If you are deciding whether to keep inventory in your own garage instead, read [FBA prep center vs DIY](/blog/fba-prep-center-vs-diy/). How the 399 flags were saved is on [about](/about/).
+The rest of the vetting list is [how to choose an FBA prep center](/blog/how-to-choose-an-fba-prep-center/). If you are deciding whether to keep inventory in your own garage instead, read [FBA prep center vs DIY](/blog/fba-prep-center-vs-diy/). How the 400 flags were saved is on [about](/about/).
