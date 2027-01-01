@@ -12,6 +12,7 @@ require "json"
 # - Excerpts stay verbatim and are labeled as fragments from the center's site.
 # - Address city/state renders only when both hq_city and hq_state exist.
 # - A filtering state that comes from a directory listing is labeled third-party.
+# - An owner-submitted city is labeled when the site names the state and not the city.
 module FBAPrepList
   STATES = {
     "AL" => "Alabama",
@@ -240,7 +241,14 @@ module FBAPrepList
     end
 
     def location_copy(center)
-      if center["show_address"]
+      if center["show_address"] && center["state_basis"] == "owner submission"
+        note = if center["state_name"]
+                 "City from the owner listing request. The center's website names #{center['state_name']} and does not name a city."
+               else
+                 "City from the owner listing request. The center's website does not name a city."
+               end
+        ["#{center['hq_city']}, #{center['hq_state']}", note, "Owner-submitted city"]
+      elsif center["show_address"]
         ["#{center['hq_city']}, #{center['hq_state']}", nil, nil]
       elsif center["state_name"] && center["state_basis"] == "directory listing"
         note = if center["listed_location"]
@@ -334,6 +342,7 @@ module FBAPrepList
         slug = slugify(name)
         own = list.count { |c| c["state_basis"] == "own site" }
         directory = list.count { |c| c["state_basis"] == "directory listing" }
+        owner = list.count { |c| c["state_basis"] == "owner submission" }
         {
           "code" => code,
           "name" => name,
@@ -342,6 +351,7 @@ module FBAPrepList
           "count" => list.size,
           "own_count" => own,
           "directory_count" => directory,
+          "owner_count" => owner,
           "centers" => list.sort_by { |c| [c["hq_city"] ? c["hq_city"].downcase : "~", c["name"].downcase] }
         }
       end
@@ -543,12 +553,19 @@ module FBAPrepList
       noun = count == 1 ? "center" : "centers"
       verb = count == 1 ? "is" : "are"
       lede = "#{count} #{noun} in this directory #{verb} listed in #{state['name']}."
+      owner_count = state["owner_count"].to_i
       if state["own_count"].positive? && state["directory_count"].positive?
         lede += " For #{state['own_count']}, that state comes from an address on the center's website. For #{state['directory_count']}, it comes from a third-party directory listing because no US address was found on the site."
-      elsif state["directory_count"].positive?
+      elsif state["directory_count"].positive? && owner_count.zero?
         lede += " That state comes from a third-party directory listing for every center in this list, because no US address was found on the site."
-      elsif state["own_count"].positive?
+      elsif state["own_count"].positive? && owner_count.zero?
         lede += " That state comes from an address on the center's website for every center in this list."
+      elsif state["own_count"].positive?
+        lede += " For #{state['own_count']}, that state comes from an address on the center's website."
+      end
+      if owner_count.positive?
+        noun = owner_count == 1 ? "listing" : "listings"
+        lede += " For #{owner_count} #{noun}, the city comes from an owner listing request because the center's website names the state and does not name a city."
       end
       title = "FBA prep centers in #{state['name']}"
       description = "#{count} Amazon FBA prep #{noun} in #{state['name']}. Listings are compiled from public websites, checked #{checked_label}."

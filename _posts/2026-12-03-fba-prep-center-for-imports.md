@@ -19,7 +19,7 @@ faqs:
     a: "Usually no, and this directory does not tell you which of the 272 have agreed to be. The forwarder or the seller is the party that typically files the entry. Get that answer in writing from the people who will actually file, not from a badge on a directory row."
 ---
 
-**272 of the 441 prep-center listings mention international or import work. 212 of those 272 publish a city on the center’s own site.** Fifty-nine are a browsing state from a third-party directory. One has an own-site address with no city saved. The badge is a sentence we found on a public page. It is not a customs-broker license, not a drayage quote, and not a promise that the building can take a floor-loaded container.
+**272 of the 442 prep-center listings mention international or import work. 212 of those 272 publish a city on the center’s own site.** Fifty-nine are a browsing state from a third-party directory. One has an own-site address with no city saved. The badge is a sentence we found on a public page. It is not a customs-broker license, not a drayage quote, and not a promise that the building can take a floor-loaded container.
 
 The filter for every row with the mention is [international and import prep](/services/international-import/). This article is how to read that filter. It is not a ranking of the 272.
 
